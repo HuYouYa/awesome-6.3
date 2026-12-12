@@ -46,3 +46,12 @@
 | **Strata** · Thomas Ricouard · 交互 3D 前端 | [官方成片与提示词](https://developers.openai.com/showcase/strata)（展示页，不是试玩入口） | 镜头从质子内部一路拉到芯片、电路板、机柜和数据中心。可以对照页面里的四段提示，看它怎么把不同尺度的场景接成一镜到底。 |
 
 这一栏优先收录作者公开的体验网址；没有可核实的体验页时，优先链接小红书原视频，同时注明「仅视频」。上述两例来自开发者发布页和官方展示页，不是小红书笔记。
+
+
+## 小红书实作精选
+
+| 作品 | 体验 / 原帖 | 看点 |
+| --- | --- | --- |
+| **海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) | 已核实体验页可打开。Three.js / WebGL 2：按 F 离开车厢自由飞行，按 T 切换落日。使用 6.3 来自作者说明，源码公开。 |
+| **单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) | 有氮气加速、超车特效和时速表。39.5 KB 和不到 10 分钟是作者自报，未核实独立试玩页。 |
+| **梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) | 6.3 持续模式接手优化岩层与积雪。底模先用 6.2 做过，不是从零生成；未核实独立试玩页。 |
