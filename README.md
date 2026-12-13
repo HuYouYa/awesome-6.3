@@ -88,7 +88,7 @@
 
 | 作品 · 作者 | 原始出处 | 看点 · 可复现性 |
 | --- | --- | --- |
-| 紫藤秘境花园 · 云川 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) | 看发光紫藤和蝴蝶粒子轨迹。作者用 Three.js、Blender 并多轮调整光照；未核实公开体验页。 |
+| 紫藤秘境花园 · 云川 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) · [6 秒原帖片段](demos/xhs-wisteria-garden.mp4) | 看发光紫藤和蝴蝶粒子轨迹。作者用 Three.js、Blender 并多轮调整光照；未核实公开体验页。 |
 | 互动 3D 历史帆船 · 一画 | [小红书原视频与提示词](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) | 看帆、索具和水面倒影。作者给出提示词，可尝试复做；未核实公开体验页。 |
 | 春日动画 · Cat3795 | [作者帖：成片、提示词与 ZIP](https://linux.do/t/topic/3349216) | 六段日漫风春景，以代码输出成片。附件为作者公开，未独立运行。 |
 | Fuzz Jam 毛球乐队 · 早睡 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) | 五种声音可调音高、编排节奏并导出 WAV。作者公开提交的提示词；未核实公开体验页。 |
