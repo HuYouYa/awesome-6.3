@@ -2,6 +2,20 @@
 
 只收录 GPT‑6.3 Astra 正式发布后有具体成果、能追到原始出处的案例。按方向和复现证据筛选；有可靠新增或更正才更新，不提交空记录。
 
+## 6 秒演示
+
+录屏来自作者公开的体验页。点击动图打开 MP4，也可以直接进入作品体验。
+
+| 海上列车 · Beyond the Blue | 浮生一隅 |
+| --- | --- |
+| [![列车驶过海上高架，晴空切换为落日](demos/beyond-the-blue.webp)](demos/beyond-the-blue.mp4) | [![湖心亭倒映在水面上，飞鸟掠过](demos/guizang-isle.webp)](demos/guizang-isle.mp4) |
+| [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) | [在线体验](https://guizang-isle.op7418.chatgpt.site/) |
+
+| Zen 日式庭院 | Slopwater |
+| --- | --- |
+| [![镜头绕过樱树、茶屋和红桥](demos/zen-hanami.webp)](demos/zen-hanami.mp4) | [![小潜艇穿过鱼群和发光珊瑚](demos/slopwater.webp)](demos/slopwater.mp4) |
+| [在线逛庭院](https://zen-hanami.pages.dev/) | [在线驾驶潜艇](https://games.tslop.org/slopwater/) |
+
 ## 精选案例
 
 | 案例 | 方向 | 最值得看 | 证据与复现 |
@@ -52,7 +66,7 @@
 
 | 作品 | 体验 / 原帖 | 看点 |
 | --- | --- | --- |
-| **海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) | 已核实体验页可打开。Three.js / WebGL 2：按 F 离开车厢自由飞行，按 T 切换落日。使用 6.3 来自作者说明，源码公开。 |
+| **海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) · [6 秒录屏](demos/beyond-the-blue.mp4) | 已核实体验页可打开。Three.js / WebGL 2：按 F 离开车厢自由飞行，按 T 切换落日。使用 6.3 来自作者说明，源码公开。 |
 | **单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) | 有氮气加速、超车特效和时速表。39.5 KB 和不到 10 分钟是作者自报，未核实独立试玩页。 |
 | **梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) | 6.3 持续模式接手优化岩层与积雪。底模先用 6.2 做过，不是从零生成；未核实独立试玩页。 |
 
@@ -63,12 +77,12 @@
 
 | 作品 · 作者 | 体验与出处 | 打开后看什么 · 复现线索 |
 | --- | --- | --- |
-| Infinite Ascent · April Zhu（AI says） | [体验](https://april-zhu.com/infiniteascent) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d45a9000000001b029113) | 绕古树走螺旋阶梯找发光雕像，切换雨雪或萤火虫。作者称场景、音效和配乐均由代码生成，未用 Blender；未核实公开源码。 |
-| Slopwater · Theo | [体验](https://games.tslop.org/slopwater/) · [作者原帖](https://x.com/theo/status/2131472985521607127) | 驾驶小型潜艇探索水下。原帖确认使用 6.3，未公开完整制作流程。 |
-| Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) | 泡茶、喂鱼、划船、切换季节，交互以作者展示为准；未核实公开源码。 |
-| 浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) | 看中式岛景的光影。作者称使用自写 WebGL 2 渲染器与 GLSL，未用 Blender；交互未实测。 |
+| Infinite Ascent · April Zhu（AI says） | [体验](https://april-zhu.com/infiniteascent) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d45a9000000001b029113) · [6 秒录屏](demos/infinite-ascent.mp4) | 绕古树走螺旋阶梯找发光雕像，切换雨雪或萤火虫。作者称场景、音效和配乐均由代码生成，未用 Blender；未核实公开源码。 |
+| Slopwater · Theo | [体验](https://games.tslop.org/slopwater/) · [作者原帖](https://x.com/theo/status/2131472985521607127) · [6 秒录屏](demos/slopwater.mp4) | 驾驶小型潜艇探索水下。原帖确认使用 6.3，未公开完整制作流程。 |
+| Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) · [6 秒录屏](demos/zen-hanami.mp4) | 泡茶、喂鱼、划船、切换季节，交互以作者展示为准；未核实公开源码。 |
+| 浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) · [6 秒录屏](demos/guizang-isle.mp4) | 看中式岛景的光影。作者称使用自写 WebGL 2 渲染器与 GLSL，未用 Blender；交互未实测。 |
 | Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) | 同一提示词生成三个单文件 HTML 平台游戏。报告公开提示词，也说明了为什么等飞蛾落地后再取灯才能正确测试。 |
-| Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) | 在废弃泳池按 G 比较反弹光开关差异，F 开手电。未核实公开源码。 |
+| Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) · [6 秒录屏](demos/afterlight.mp4) | 在废弃泳池按 G 比较反弹光开关差异，F 开手电。未核实公开源码。 |
 
 ## 12 月 12 日补录：视频与制作材料
 
