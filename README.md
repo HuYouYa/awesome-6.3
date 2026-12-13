@@ -57,7 +57,7 @@
 | 作品 | 入口 | 打开后重点看哪里 |
 | --- | --- | --- |
 | **Aftershock** · Matt Shumer · 网页沙盒游戏 | [浏览器试玩](https://www.spawn.co/@mattshumer/aftershock) | 建筑不是固定背景，物体和场景会随互动发生变化。作者称 GPT‑6.3 Astra 生成了初版，当前试玩版已有后续迭代，不等于原始单次生成。 |
-| **Strata** · Thomas Ricouard · 交互 3D 前端 | [官方成片与提示词](https://developers.openai.com/showcase/strata)（展示页，不是试玩入口） | 镜头从质子内部一路拉到芯片、电路板、机柜和数据中心。可以对照页面里的四段提示，看它怎么把不同尺度的场景接成一镜到底。 |
+| **Strata** · Thomas Ricouard · 交互 3D 前端 | [官方成片与提示词](https://developers.openai.com/showcase/strata)（展示页，不是试玩入口） · [6 秒速览 · 2×](demos/strata.mp4) | 镜头从质子内部一路拉到芯片、电路板、机柜和数据中心。可以对照页面里的四段提示，看它怎么把不同尺度的场景接成一镜到底。 |
 
 这一栏优先收录作者公开的体验网址；没有可核实的体验页时，优先链接小红书原视频，同时注明「仅视频」。上述两例来自开发者发布页和官方展示页，不是小红书笔记。
 
@@ -81,7 +81,7 @@
 | Slopwater · Theo | [体验](https://games.tslop.org/slopwater/) · [作者原帖](https://x.com/theo/status/2131472985521607127) · [6 秒录屏](demos/slopwater.mp4) | 驾驶小型潜艇探索水下。原帖确认使用 6.3，未公开完整制作流程。 |
 | Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) · [6 秒录屏](demos/zen-hanami.mp4) | 泡茶、喂鱼、划船、切换季节，交互以作者展示为准；未核实公开源码。 |
 | 浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) · [6 秒录屏](demos/guizang-isle.mp4) | 看中式岛景的光影。作者称使用自写 WebGL 2 渲染器与 GLSL，未用 Blender；交互未实测。 |
-| Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) | 同一提示词生成三个单文件 HTML 平台游戏。报告公开提示词，也说明了为什么等飞蛾落地后再取灯才能正确测试。 |
+| Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) · [版本 1 的 6 秒录屏](demos/mothlight.mp4) | 同一提示词生成三个单文件 HTML 平台游戏。报告公开提示词，也说明了为什么等飞蛾落地后再取灯才能正确测试。 |
 | Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) · [6 秒录屏](demos/afterlight.mp4) | 在废弃泳池按 G 比较反弹光开关差异，F 开手电。未核实公开源码。 |
 
 ## 12 月 12 日补录：视频与制作材料
