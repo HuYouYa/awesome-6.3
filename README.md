@@ -55,3 +55,29 @@
 | **海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) | 已核实体验页可打开。Three.js / WebGL 2：按 F 离开车厢自由飞行，按 T 切换落日。使用 6.3 来自作者说明，源码公开。 |
 | **单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) | 有氮气加速、超车特效和时速表。39.5 KB 和不到 10 分钟是作者自报，未核实独立试玩页。 |
 | **梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) | 6.3 持续模式接手优化岩层与积雪。底模先用 6.2 做过，不是从零生成；未核实独立试玩页。 |
+
+
+## 12 月 12 日补录：可在线体验
+
+以下为已核对体验入口的作品，不代表完成试玩。模型与制作过程按作者披露记录。
+
+| 作品 · 作者 | 体验与出处 | 打开后看什么 · 复现线索 |
+| --- | --- | --- |
+| Infinite Ascent · April Zhu（AI says） | [体验](https://april-zhu.com/infiniteascent) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d45a9000000001b029113) | 绕古树走螺旋阶梯找发光雕像，切换雨雪或萤火虫。作者称场景、音效和配乐均由代码生成，未用 Blender；未核实公开源码。 |
+| Slopwater · Theo | [体验](https://games.tslop.org/slopwater/) · [作者原帖](https://x.com/theo/status/2131472985521607127) | 驾驶小型潜艇探索水下。原帖确认使用 6.3，未公开完整制作流程。 |
+| Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) | 泡茶、喂鱼、划船、切换季节，交互以作者展示为准；未核实公开源码。 |
+| 浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) | 看中式岛景的光影。作者称使用自写 WebGL 2 渲染器与 GLSL，未用 Blender；交互未实测。 |
+| Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) | 同一提示词生成三个单文件 HTML 平台游戏。报告公开提示词，也说明了为什么等飞蛾落地后再取灯才能正确测试。 |
+| Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) | 在废弃泳池按 G 比较反弹光开关差异，F 开手电。未核实公开源码。 |
+
+## 12 月 12 日补录：视频与制作材料
+
+| 作品 · 作者 | 原始出处 | 看点 · 可复现性 |
+| --- | --- | --- |
+| 紫藤秘境花园 · 云川 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) | 看发光紫藤和蝴蝶粒子轨迹。作者用 Three.js、Blender 并多轮调整光照；未核实公开体验页。 |
+| 互动 3D 历史帆船 · 一画 | [小红书原视频与提示词](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) | 看帆、索具和水面倒影。作者给出提示词，可尝试复做；未核实公开体验页。 |
+| 春日动画 · Cat3795 | [作者帖：成片、提示词与 ZIP](https://linux.do/t/topic/3349216) | 六段日漫风春景，以代码输出成片。附件为作者公开，未独立运行。 |
+| Fuzz Jam 毛球乐队 · 早睡 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) | 五种声音可调音高、编排节奏并导出 WAV。作者公开提交的提示词；未核实公开体验页。 |
+| 纸间星旅 · touchwoods | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) | 看狐狸经过风车草地的低多边形立体绘本效果。作者自述约 22 分钟，置顶提示词截图；未核实公开体验页或源码。 |
+| 十款 3D 浏览器游戏 · 安安的游戏 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) | 《回声旅馆》按 Q 切换年代，《翻滚急件》扫码将手机当手柄。作者称用 Codex 的 6.3 Astra 制作；暂无公开试玩或源码。 |
+| 成龙历险记 3D 同人游戏 · yangle | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) | 看符咒特效、骨骼动画和碰撞。作者调整提示词、提供三张 AI 参考图，自述约两小时将 Three.js 原型打包进不到 40 MB 的 HTML；尚无公开试玩或源码。 |
