@@ -64,11 +64,15 @@
 
 ## 小红书实作精选
 
+| 单文件 HTML 赛车 | 梅里雪山翼装飞行 |
+| --- | --- |
+| [![霓虹公路上的氮气加速和超车](demos/xhs-html-racing.webp)](demos/xhs-html-racing.mp4) | [![翼装飞行穿过雪山，画面显示速度和高度](demos/xhs-meili-wingsuit.webp)](demos/xhs-meili-wingsuit.mp4) |
+
 | 作品 | 体验 / 原帖 | 看点 |
 | --- | --- | --- |
 | **海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) · [6 秒录屏](demos/beyond-the-blue.mp4) | 已核实体验页可打开。Three.js / WebGL 2：按 F 离开车厢自由飞行，按 T 切换落日。使用 6.3 来自作者说明，源码公开。 |
-| **单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) | 有氮气加速、超车特效和时速表。39.5 KB 和不到 10 分钟是作者自报，未核实独立试玩页。 |
-| **梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) | 6.3 持续模式接手优化岩层与积雪。底模先用 6.2 做过，不是从零生成；未核实独立试玩页。 |
+| **单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) · [6 秒原帖片段](demos/xhs-html-racing.mp4) | 有氮气加速、超车特效和时速表。39.5 KB 和不到 10 分钟是作者自报，未核实独立试玩页。 |
+| **梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) · [6 秒原帖片段](demos/xhs-meili-wingsuit.mp4) | 6.3 持续模式接手优化岩层与积雪。底模先用 6.2 做过，不是从零生成；未核实独立试玩页。 |
 
 
 ## 12 月 12 日补录：可在线体验
@@ -89,9 +93,9 @@
 | 作品 · 作者 | 原始出处 | 看点 · 可复现性 |
 | --- | --- | --- |
 | 紫藤秘境花园 · 云川 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) · [6 秒原帖片段](demos/xhs-wisteria-garden.mp4) | 看发光紫藤和蝴蝶粒子轨迹。作者用 Three.js、Blender 并多轮调整光照；未核实公开体验页。 |
-| 互动 3D 历史帆船 · 一画 | [小红书原视频与提示词](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) | 看帆、索具和水面倒影。作者给出提示词，可尝试复做；未核实公开体验页。 |
+| 互动 3D 历史帆船 · 一画 | [小红书原视频与提示词](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) · [6 秒原帖片段](demos/xhs-historical-sailboat.mp4) | 看帆、索具和水面倒影。作者给出提示词，可尝试复做；未核实公开体验页。 |
 | 春日动画 · Cat3795 | [作者帖：成片、提示词与 ZIP](https://linux.do/t/topic/3349216) | 六段日漫风春景，以代码输出成片。附件为作者公开，未独立运行。 |
-| Fuzz Jam 毛球乐队 · 早睡 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) | 五种声音可调音高、编排节奏并导出 WAV。作者公开提交的提示词；未核实公开体验页。 |
-| 纸间星旅 · touchwoods | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) | 看狐狸经过风车草地的低多边形立体绘本效果。作者自述约 22 分钟，置顶提示词截图；未核实公开体验页或源码。 |
-| 十款 3D 浏览器游戏 · 安安的游戏 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) | 《回声旅馆》按 Q 切换年代，《翻滚急件》扫码将手机当手柄。作者称用 Codex 的 6.3 Astra 制作；暂无公开试玩或源码。 |
-| 成龙历险记 3D 同人游戏 · yangle | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) | 看符咒特效、骨骼动画和碰撞。作者调整提示词、提供三张 AI 参考图，自述约两小时将 Three.js 原型打包进不到 40 MB 的 HTML；尚无公开试玩或源码。 |
+| Fuzz Jam 毛球乐队 · 早睡 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) · [6 秒原帖片段（含声音）](demos/xhs-fuzz-jam.mp4) | 五种声音可调音高、编排节奏并导出 WAV。作者公开提交的提示词；未核实公开体验页。 |
+| 纸间星旅 · touchwoods | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) · [6 秒原帖片段](demos/xhs-paper-stars.mp4) | 看狐狸经过风车草地的低多边形立体绘本效果。作者自述约 22 分钟，置顶提示词截图；未核实公开体验页或源码。 |
+| 十款 3D 浏览器游戏 · 安安的游戏 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) · [6 秒原帖片段](demos/xhs-ten-browser-games.mp4) | 《回声旅馆》按 Q 切换年代，《翻滚急件》扫码将手机当手柄。作者称用 Codex 的 6.3 Astra 制作；暂无公开试玩或源码。 |
+| 成龙历险记 3D 同人游戏 · yangle | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) · [6 秒原帖片段](demos/xhs-jackie-chan-adventures.mp4) | 看符咒特效、骨骼动画和碰撞。作者调整提示词、提供三张 AI 参考图，自述约两小时将 Three.js 原型打包进不到 40 MB 的 HTML；尚无公开试玩或源码。 |
