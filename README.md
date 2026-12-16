@@ -2,7 +2,18 @@
 
 只收录 GPT‑6.3 Astra 正式发布后有具体成果、能追到原始出处的案例。按方向和复现证据筛选；有可靠新增或更正才更新，不提交空记录。
 
-[查看小以 12 月 13 日补录的 11 个案例](#dec13-cases)
+[12 月 16 日新增 52 例](cases-2026-12-16.md) · [12 月 13 日补录 11 例](#dec13-cases)
+
+## 12 月 16 日更新 · 小以收集
+
+[城市与校园漫游 13](cases-2026-12-16.md#places) · [游戏与驾驶 13](cases-2026-12-16.md#games) · [交互建模与光影 8](cases-2026-12-16.md#interactive) · [短片与音视频处理 14](cases-2026-12-16.md#film) · [数学与机器人实验 4](cases-2026-12-16.md#research)
+
+| Le Pli · 把巴黎街道折到头顶 | Pelagia · 会发声的水母 |
+| --- | --- |
+| [![巴黎街道从地面往上翻折](demos/le-pli.webp)](demos/le-pli.mp4) | [![水母随鼠标游动，触须跟随身体摆动](demos/pelagia.webp)](demos/pelagia.mp4) |
+| [实录 MP4](demos/le-pli.mp4) · [按 F 折叠街道](https://reivorien.github.io/le-pli/) | [实录 MP4](demos/pelagia.mp4) · [按 M 体验声音](https://pelagia.caseyjhand.com/) |
+
+[查看全部 52 个案例及视频](cases-2026-12-16.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
 
 <a name="dec13-cases"></a>
 
@@ -20,7 +31,7 @@
 | **霓虹高架跑酷** · 阳阳 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ca4e4000000001203bacd) | 冲上倾斜高架时镜头跟着侧翻，角色拖出蓝色尾迹。作者称用 GPT‑6.3 Astra 和 Three.js 约 19 分钟写出原型，未用外部素材。原帖给了提示词链接，链接可用性待确认。 |
 | **向阳街** · 程大可（AI版） | [6 秒原帖片段](demos/xhs-xiangyang-street.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1d6ac0000000001203d1e7) | 从跳房子格子走进小卖部，再找到五毛一局的街机。作者用同一套 WebGL 场景做网页操作录屏和单独渲染的特写，原帖有整理后的提示词与迭代说明。 |
 | **河口湖旅行照变成 3D 场景** · 超大杯芒果冰 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1e129b000000000f02ad19) | 同一处湖景切换季节、时间和天气。作者把旧照片交给 Astra，用 Blender 搭景，再让多个子代理找出不自然的地方并迭代。原帖评论有提示词，未核实工程和体验页。 |
-| **日本高圆寺站台** | [小红书原视频 · 0:08 起](https://www.xiaohongshu.com/explore/6b1d6ef6000000000902f915) | 看夕阳下的贩卖机、站台屏蔽门和电子到站牌。作者称用 GPT‑6.3 Astra（max）不到 40 分钟做出；未核实试玩页或源码。 |
+| <a name="koenji"></a>**日本高圆寺站台** · norio | [百年切换实录](demos/koenji.mp4) · [小红书原视频 · 0:08 起](https://www.xiaohongshu.com/explore/6b1d6ef6000000000902f915) | 按 T 从 2026 年的夕阳站台切到 2126 年，看同一排贩卖机和屏蔽门被绿植覆盖。作者称原型用 GPT‑6.3 Astra（max）不到 40 分钟做出。[网页漫游](https://norio.github.io/tokyo-platform/) · [MIT 源码](https://github.com/norio/tokyo-platform) |
 | **《秦皇岛》纯代码 MV** | [小红书原片 · 1:10 起，建议开声音](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) | 小号响起时，海浪、镜头和光线一起变化。作者用 Astra 分析前奏，以 Three.js 和 GLSL 写出灯塔与海浪，并亲自调整了两轮着色器。4K / 60 fps 为作者报告的导出规格。 |
 | **《最后一羽》** | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cf5e00000000029010e0f) | 沿红瓦屋顶跑跳，按住空格滑翔，跟着金鸟去钟楼。作者称 Astra 调用本地 Blender，约半小时做出初版，人物动作帧也由模型生成。未核实公开工程或试玩页。 |
 | **灯塔下的五层堡垒** · Missmo | [6 秒原帖片段](demos/xhs-lighthouse-fortress.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1dc80a000000001600a939) | 从岛上灯塔坐电梯到温室和图书馆，最底层有海底地铁。作者称用 Astra 重做已有场景的材质和光影，未用 Blender 或现成 3D 模型。 |
@@ -113,7 +124,7 @@
 | Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) · [6 秒录屏](demos/zen-hanami.mp4) | 泡茶、喂鱼、划船、切换季节，交互以作者展示为准；未核实公开源码。 |
 | 浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) · [6 秒录屏](demos/guizang-isle.mp4) | 看中式岛景的光影。作者称使用自写 WebGL 2 渲染器与 GLSL，未用 Blender；交互未实测。 |
 | Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) · [版本 1 的 6 秒录屏](demos/mothlight.mp4) | 同一提示词生成三个单文件 HTML 平台游戏。报告公开提示词，也说明了为什么等飞蛾落地后再取灯才能正确测试。 |
-| Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) · [6 秒录屏](demos/afterlight.mp4) | 在废弃泳池按 G 比较反弹光开关差异，F 开手电。未核实公开源码。 |
+| <a name="afterlight"></a>Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) · [6 秒录屏](demos/afterlight.mp4) | 在[彩窗泳池](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=iris)对照天窗图案、水中倒影和地面投影。按 G 比较反弹光，F 开手电。[技术拆解与提示词](https://developers.openai.com/blog/building-afterlight-with-astra#what-you-can-try-today)说明了固定日光的预计算和移动光源的实时近似。未核实完整源码。 |
 
 ## 12 月 12 日补录：视频与制作材料
 
