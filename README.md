@@ -2,19 +2,23 @@
 
 精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
 
-[扩展案例合集（52 例）](cases-2026-12-16.md) · [社区精选实作（11 例）](#dec13-cases) · [深度案例拆解](#case-notes)
+[新增案例（12 例）](cases-2026-12-19.md) · [扩展案例合集（52 例）](cases-2026-12-16.md) · [社区精选实作（11 例）](#dec13-cases) · [深度案例拆解](#case-notes)
 
 <a name="gallery"></a>
 
-## 52 个动态演示
+## 62 个动态演示
 
-[城市与风景 12](#preview-worlds) · [驾驶与飞行 10](#preview-motion) · [游戏与叙事 10](#preview-games) · [交互与创作 8](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 6](#preview-science)
+[城市与风景 14](#preview-worlds) · [驾驶与飞行 12](#preview-motion) · [游戏与叙事 12](#preview-games) · [交互与创作 10](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 8](#preview-science)
 
-页面动图自动循环播放，**点击图片**观看视频，**点击作品名**查看详细介绍、试玩入口与源码。
+页面动图自动循环播放，**点击图片**查看演示，**点击作品名**查看详细介绍、试玩入口与源码。
 
 <a name="preview-worlds"></a>
 
 ### 城市与风景
+
+| [西湖初雪](cases-2026-12-19.md#case-xihu) · 雪中从断桥望向白堤 | [港科大（广州）](cases-2026-12-19.md#case-hkust) · 同一路段对比两版跑姿 |
+| :---: | :---: |
+| [![西湖初雪 · 雪中从断桥望向白堤](demos/xihu.webp)](demos/xihu.mp4) | [![港科大（广州） · 同一路段对比两版跑姿](demos/hkust.webp)](https://raw.githubusercontent.com/moyitech/hkust-gz-digital-twin/main/docs/running-comparison.mp4) |
 
 | [Le Pli](cases-2026-12-16.md#case-le-pli) · 巴黎街道向头顶折叠 | [高圆寺站台](#case-koenji) · 同一机位跨越一百年 |
 | :---: | :---: |
@@ -46,6 +50,10 @@
 
 ### 驾驶与飞行
 
+| [Echo Seven](cases-2026-12-19.md#case-echo-seven) · 从南极冰原起飞 | [Tailfin](cases-2026-12-19.md#case-tailfin) · 在云层间切换飞行视角 |
+| :---: | :---: |
+| [![Echo Seven · 从南极冰原起飞](demos/echo-seven.webp)](demos/echo-seven.mp4) | [![Tailfin · 在云层间切换飞行视角](demos/tailfin.webp)](https://github.com/felixpy/tailfin/blob/main/docs/media/tailfin.webp) |
+
 | [Nordring](cases-2026-12-16.md#case-nordring) · 从斯帕赛道发车 | [STRADA](cases-2026-12-16.md#case-strada) · 从山湖驶入森林 |
 | :---: | :---: |
 | [![Nordring · 从斯帕赛道发车](demos/nordring.webp)](demos/nordring.mp4) | [![STRADA · 从山湖驶入森林](demos/strada.webp)](demos/strada.mp4) |
@@ -72,6 +80,10 @@
 
 ### 游戏与叙事
 
+| [Starglade](cases-2026-12-19.md#case-starglade) · 同一角色切换三套造型 | [Les Catalan Rooms](cases-2026-12-19.md#case-catalan) · 外婆家的圣诞夜录像 |
+| :---: | :---: |
+| [![Starglade · 同一角色切换三套造型](demos/starglade.webp)](demos/starglade.mp4) | [![Les Catalan Rooms · 外婆家的圣诞夜录像](demos/catalan.webp)](demos/catalan.mp4) |
+
 | [Mossmere](cases-2026-12-16.md#case-mossmere) · 云鲸飞过微缩小镇 | [一村灯火](cases-2026-12-16.md#case-village-lights) · 林家村从秋日走入冬夜 |
 | :---: | :---: |
 | [![Mossmere · 云鲸飞过微缩小镇](demos/mossmere.webp)](https://raw.githubusercontent.com/emollick/mossmere/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-sky-and-interiors.mp4) | [![一村灯火 · 林家村从秋日走入冬夜](demos/village-lights.webp)](https://github.com/ki123-gif/a-game/blob/main/%E4%B8%80%E6%9D%91%E7%81%AF%E7%81%AB-%E9%A2%84%E5%91%8A%E7%89%87.mp4) |
@@ -97,6 +109,10 @@
 <a name="preview-interactive"></a>
 
 ### 交互与创作
+
+| [Meridian](cases-2026-12-19.md#case-meridian) · 玻璃穹顶下的机械地球 | [Crush It All](cases-2026-12-19.md#case-crush) · 液压机把跑车压成薄片 |
+| :---: | :---: |
+| [![Meridian · 玻璃穹顶下的机械地球](demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4) | [![Crush It All · 液压机把跑车压成薄片](demos/crush.webp)](demos/crush.mp4) |
 
 | [Pelagia](cases-2026-12-16.md#case-pelagia) · 让发光水母跟随鼠标游动 | [一日陶坊](cases-2026-12-16.md#case-kiln) · 陶轮上的器型与釉色 |
 | :---: | :---: |
@@ -140,6 +156,10 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 ### 科学与实验
 
+| [LightCone](cases-2026-12-19.md#case-lightcone) · 回看湖边的第二个清晨 | [Opensky](cases-2026-12-19.md#case-opensky) · 用语音核对相机评论 |
+| :---: | :---: |
+| [![LightCone · 回看湖边的第二个清晨](demos/lightcone.webp)](demos/lightcone.mp4) | [![Opensky · 用语音核对相机评论](demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4) |
+
 | [安提基特拉机械](cases-2026-12-16.md#case-antikythera) · 十九年月相与齿轮分解 | [Strata](#case-strata) · 从微观尺度拉远到数据中心 |
 | :---: | :---: |
 | [![安提基特拉机械 · 十九年月相与齿轮分解](demos/antikythera.webp)](demos/antikythera.mp4) | [![Strata · 从微观尺度拉远到数据中心](demos/strata.webp)](demos/strata.mp4) |
@@ -153,6 +173,12 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 | [![最小模数 · 枚举三十五种取法](demos/minimum-modulus.webp)](demos/minimum-modulus.mp4) | [![Sheehan 特例 · 完全图的十二条回路](demos/sheehan-k5.webp)](demos/sheehan-k5.mp4) |
 
 [回到动图目录](#gallery)
+
+## 新增案例（12 例）
+
+[湖山与校园 2](cases-2026-12-19.md#places) · [飞行模拟与探险 2](cases-2026-12-19.md#flight) · [游戏与叙事 2](cases-2026-12-19.md#games) · [交互建模与光影 3](cases-2026-12-19.md#interactive) · [智能体与数学研究 3](cases-2026-12-19.md#research)
+
+[查看全部 12 例](cases-2026-12-19.md) · [悟空的 44 个部件如何组装](cases-2026-12-19.md#case-wukong) · [Doosung Park 如何使用 Astra 证明主定理](cases-2026-12-19.md#case-pullbacks)
 
 ## 扩展案例合集（52 例）
 
