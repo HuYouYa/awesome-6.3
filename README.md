@@ -2,13 +2,13 @@
 
 精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
 
-[新增案例（12 例）](cases-2026-12-19.md) · [扩展案例合集（52 例）](cases-2026-12-16.md) · [社区精选实作（11 例）](#dec13-cases) · [深度案例拆解](#case-notes)
+[新增案例（16 例）](cases-2026-12-19.md) · [扩展案例合集（52 例）](cases-2026-12-16.md) · [社区精选实作（11 例）](#dec13-cases) · [深度案例拆解](#case-notes)
 
 <a name="gallery"></a>
 
-## 62 个动态演示
+## 64 个动态演示
 
-[城市与风景 14](#preview-worlds) · [驾驶与飞行 12](#preview-motion) · [游戏与叙事 12](#preview-games) · [交互与创作 10](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 8](#preview-science)
+[城市与风景 14](#preview-worlds) · [驾驶与飞行 12](#preview-motion) · [游戏与叙事 14](#preview-games) · [交互与创作 10](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 8](#preview-science)
 
 页面动图自动循环播放，**点击图片**查看演示，**点击作品名**查看详细介绍、试玩入口与源码。
 
@@ -80,6 +80,10 @@
 
 ### 游戏与叙事
 
+| [Crossfall](cases-2026-12-19.md#case-crossfall) · 从黄昏广场打到沙城 | [Crush It All](cases-2026-12-19.md#case-crush) · 液压机把跑车压成薄片 |
+| :---: | :---: |
+| [![Crossfall · 从黄昏广场打到沙城](demos/crossfall.webp)](https://raw.githubusercontent.com/jinkgames/crossfall/main/play/Crossfall.mp4) | [![Crush It All · 液压机把跑车压成薄片](demos/crush.webp)](demos/crush.mp4) |
+
 | [Starglade](cases-2026-12-19.md#case-starglade) · 同一角色切换三套造型 | [Les Catalan Rooms](cases-2026-12-19.md#case-catalan) · 外婆家的圣诞夜录像 |
 | :---: | :---: |
 | [![Starglade · 同一角色切换三套造型](demos/starglade.webp)](demos/starglade.mp4) | [![Les Catalan Rooms · 外婆家的圣诞夜录像](demos/catalan.webp)](demos/catalan.mp4) |
@@ -110,9 +114,9 @@
 
 ### 交互与创作
 
-| [Meridian](cases-2026-12-19.md#case-meridian) · 玻璃穹顶下的机械地球 | [Crush It All](cases-2026-12-19.md#case-crush) · 液压机把跑车压成薄片 |
+| [Open Grand](cases-2026-12-19.md#case-open-grand) · 看琴槌击弦和音板振动 | [Meridian](cases-2026-12-19.md#case-meridian) · 玻璃穹顶下的机械地球 |
 | :---: | :---: |
-| [![Meridian · 玻璃穹顶下的机械地球](demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4) | [![Crush It All · 液压机把跑车压成薄片](demos/crush.webp)](demos/crush.mp4) |
+| [![Open Grand · 看琴槌击弦和音板振动](demos/open-grand.webp)](demos/open-grand.mp4) | [![Meridian · 玻璃穹顶下的机械地球](demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4) |
 
 | [Pelagia](cases-2026-12-16.md#case-pelagia) · 让发光水母跟随鼠标游动 | [一日陶坊](cases-2026-12-16.md#case-kiln) · 陶轮上的器型与釉色 |
 | :---: | :---: |
@@ -174,11 +178,11 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 [回到动图目录](#gallery)
 
-## 新增案例（12 例）
+## 新增案例（16 例）
 
-[湖山与校园 2](cases-2026-12-19.md#places) · [飞行模拟与探险 2](cases-2026-12-19.md#flight) · [游戏与叙事 2](cases-2026-12-19.md#games) · [交互建模与光影 3](cases-2026-12-19.md#interactive) · [智能体与数学研究 3](cases-2026-12-19.md#research)
+[湖山与校园 2](cases-2026-12-19.md#places) · [飞行模拟与探险 2](cases-2026-12-19.md#flight) · [游戏与叙事 5](cases-2026-12-19.md#games) · [交互建模与光影 3](cases-2026-12-19.md#interactive) · [代码短片 1](cases-2026-12-19.md#film) · [智能体与数学研究 3](cases-2026-12-19.md#research)
 
-[查看全部 12 例](cases-2026-12-19.md) · [悟空的 44 个部件如何组装](cases-2026-12-19.md#case-wukong) · [Doosung Park 如何使用 Astra 证明主定理](cases-2026-12-19.md#case-pullbacks)
+[Wildheart 变身冒险](cases-2026-12-19.md#case-wildheart) · [XCM Ink 水墨转场](cases-2026-12-19.md#case-xcm-ink) · [查看全部 16 例](cases-2026-12-19.md) · [悟空的 44 个部件如何组装](cases-2026-12-19.md#case-wukong) · [Doosung Park 如何使用 Astra 证明主定理](cases-2026-12-19.md#case-pullbacks)
 
 ## 扩展案例合集（52 例）
 
