@@ -4,19 +4,23 @@
 
 A curated collection of real-world projects built with GPT‑6.3 Astra—spanning 3D worlds, browser games, interactive shaders, code-driven short films, and research experiments. Every entry links to the original post, demo video, or live playable build.
 
-[Featured Showcase (16)](docs/cases-featured.en.md) · [Extended Casebook (52)](docs/cases-collection.en.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
+[Featured Showcase (29)](docs/cases-featured.en.md) · [Extended Casebook (52)](docs/cases-collection.en.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
 
 <a name="gallery"></a>
 
-## 64 Animated Previews
+## 76 Animated Previews
 
-[Worlds & Landscapes 14](#preview-worlds) · [Driving & Flight 12](#preview-motion) · [Games & Narrative 14](#preview-games) · [Interactive & Creative 10](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 8](#preview-science)
+[Worlds & Landscapes 16](#preview-worlds) · [Driving & Flight 14](#preview-motion) · [Games & Narrative 18](#preview-games) · [Interactive & Creative 12](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 10](#preview-science)
 
 Previews loop automatically. **Click any preview** to watch the demo, or **click the title** for project details, playable links, and source code.
 
 <a name="preview-worlds"></a>
 
 ### Worlds & Landscapes
+
+| [Mont-Saint-Michel](docs/cases-featured.en.md#case-mont-saint-michel) · Take control of the camera over the bay | [Chicago Cityscape](docs/cases-featured.en.md#case-chicago) · From the lakeshore at sunset to the river at twilight |
+| :---: | :---: |
+| [![Mont-Saint-Michel · Take control of the camera over the bay](demos/mont-saint-michel.webp)](demos/mont-saint-michel.mp4) | [![Chicago Cityscape · From the lakeshore at sunset to the river at twilight](demos/chicago.webp)](demos/chicago.mp4) |
 
 | [West Lake First Snow](docs/cases-featured.en.md#case-xihu) · Looking toward Bai Causeway in snow | [HKUST (Guangzhou)](docs/cases-featured.en.md#case-hkust) · Side-by-side running gait comparison |
 | :---: | :---: |
@@ -52,6 +56,10 @@ Previews loop automatically. **Click any preview** to watch the demo, or **click
 
 ### Driving & Flight
 
+| [Last Light · Afterburn](docs/cases-featured.en.md#case-last-light) · A storm fills the cockpit windows | [Astra Boy · Sky Circuit](docs/cases-featured.en.md#case-astra-boy) · Unfold wings at the edge of a floating island |
+| :---: | :---: |
+| [![Last Light · Afterburn · A storm fills the cockpit windows](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · Unfold wings at the edge of a floating island](demos/astra-boy.webp)](demos/astra-boy.mp4) |
+
 | [Echo Seven](docs/cases-featured.en.md#case-echo-seven) · Taking off over Antarctic ice | [Tailfin](docs/cases-featured.en.md#case-tailfin) · Switching flight cameras through clouds |
 | :---: | :---: |
 | [![Echo Seven · Taking off over Antarctic ice](demos/echo-seven.webp)](demos/echo-seven.mp4) | [![Tailfin · Switching flight cameras through clouds](demos/tailfin.webp)](https://github.com/felixpy/tailfin/blob/main/docs/media/tailfin.webp) |
@@ -81,6 +89,14 @@ Previews loop automatically. **Click any preview** to watch the demo, or **click
 <a name="preview-games"></a>
 
 ### Games & Narrative
+
+| [Skybound Press (云上活字局)](docs/cases-featured.en.md#case-skybound-press) · Collect ink drops on wooden type blocks | [Asterwind Online](docs/cases-featured.en.md#case-asterwind) · Compare five classes and their abilities |
+| :---: | :---: |
+| [![Skybound Press (云上活字局) · Collect ink drops on wooden type blocks](demos/skybound-press.webp)](demos/skybound-press.mp4) | [![Asterwind Online · Compare five classes and their abilities](demos/asterwind.webp)](demos/asterwind.mp4) |
+
+| [Day of the Tentacle 3D · Edison Mansion](docs/cases-featured.en.md#case-edison-mansion) · Compare the remastered mansion with its 3D counterpart | [Infinite Walk](docs/cases-featured.en.md#case-infinite-walk) · Impossible stairs unfold into a map |
+| :---: | :---: |
+| [![Day of the Tentacle 3D · Edison Mansion · Compare the remastered mansion with its 3D counterpart](demos/edison-mansion.webp)](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4) | [![Infinite Walk · Impossible stairs unfold into a map](demos/infinite-walk.webp)](https://codexarcade.com/assets/previews/infinite-walk-story.mp4) |
 
 | [Crossfall](docs/cases-featured.en.md#case-crossfall) · From dusk plaza to desert fort | [Crush It All](docs/cases-featured.en.md#case-crush) · Flattening a sports car under a press |
 | :---: | :---: |
@@ -115,6 +131,10 @@ Previews loop automatically. **Click any preview** to watch the demo, or **click
 <a name="preview-interactive"></a>
 
 ### Interactive & Creative
+
+| [Open House](docs/cases-featured.en.md#case-open-house) · From the living room through the kitchen to the deck | [Handcraft](docs/cases-featured.en.md#case-handcraft) · Fingers close and the wrist yields under load |
+| :---: | :---: |
+| [![Open House · From the living room through the kitchen to the deck](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · Fingers close and the wrist yields under load](demos/handcraft.webp)](demos/handcraft.mp4) |
 
 | [Open Grand](docs/cases-featured.en.md#case-open-grand) · Piano hammers & vibrating soundboard | [Meridian](docs/cases-featured.en.md#case-meridian) · Clockwork Earth under a glass dome |
 | :---: | :---: |
@@ -162,6 +182,10 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 ### Science & Experiments
 
+| [BX3D · River Fork](docs/cases-featured.en.md#case-bx3d) · Rounding a hillside on the NES | [Press It All](docs/cases-featured.en.md#case-crush) · Glass shatters under the press in slow motion |
+| :---: | :---: |
+| [![BX3D · River Fork · Rounding a hillside on the NES](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · Glass shatters under the press in slow motion](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
+
 | [LightCone](docs/cases-featured.en.md#case-lightcone) · Replaying a second dawn by the lake | [Opensky](docs/cases-featured.en.md#case-opensky) · Voice assistant fact-checking camera reviews |
 | :---: | :---: |
 | [![LightCone · Replaying a second dawn by the lake](demos/lightcone.webp)](demos/lightcone.mp4) | [![Opensky · Voice assistant fact-checking camera reviews](demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4) |
@@ -180,11 +204,13 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 [Back to Gallery](#gallery)
 
-## Featured Showcase (16 Cases)
+## Featured Showcase (29 Cases)
 
-[Lakes & Campuses 2](docs/cases-featured.en.md#places) · [Flight Sims & Expeditions 2](docs/cases-featured.en.md#flight) · [Games & Narrative 5](docs/cases-featured.en.md#games) · [Interactive 3D & Shaders 3](docs/cases-featured.en.md#interactive) · [Code-Driven Film 1](docs/cases-featured.en.md#film) · [Agents & Math Research 3](docs/cases-featured.en.md#research)
+[Cities, Landscapes & Architecture 5](docs/cases-featured.en.md#places) · [Flight Sims & Expeditions 4](docs/cases-featured.en.md#flight) · [Games & Narrative 11](docs/cases-featured.en.md#games) · [Interactive 3D & Shaders 4](docs/cases-featured.en.md#interactive) · [Code-Driven Film 2](docs/cases-featured.en.md#film) · [Agents & Math Research 3](docs/cases-featured.en.md#research)
 
-[Wildheart Shapeshifting Adventure](docs/cases-featured.en.md#case-wildheart) · [XCM Ink Brush Transition](docs/cases-featured.en.md#case-xcm-ink) · [Browse All 16 Cases](docs/cases-featured.en.md) · [How Wukong's 44 Parts Assemble](docs/cases-featured.en.md#case-wukong) · [Proving the Main Theorem in Motivic Cohomology](docs/cases-featured.en.md#case-pullbacks)
+[The Wandering Earth II · Space Elevator](docs/cases-featured.en.md#case-space-elevator) · [From Reference Video to Unity RPG](docs/cases-featured.en.md#case-unity-rpg)
+
+[Wildheart Shapeshifting Adventure](docs/cases-featured.en.md#case-wildheart) · [XCM Ink Brush Transition](docs/cases-featured.en.md#case-xcm-ink) · [Browse All 29 Cases](docs/cases-featured.en.md) · [How Wukong's 44 Parts Assemble](docs/cases-featured.en.md#case-wukong) · [Proving the Main Theorem in Motivic Cohomology](docs/cases-featured.en.md#case-pullbacks)
 
 ## Extended Casebook (52 Cases)
 

@@ -4,19 +4,23 @@
 
 精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
 
-[精选案例集（16 例）](docs/cases-featured.md) · [扩展案例合集（52 例）](docs/cases-collection.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
+[精选案例集（29 例）](docs/cases-featured.md) · [扩展案例合集（52 例）](docs/cases-collection.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
 
 <a name="gallery"></a>
 
-## 64 个动态演示
+## 76 个动态演示
 
-[城市与风景 14](#preview-worlds) · [驾驶与飞行 12](#preview-motion) · [游戏与叙事 14](#preview-games) · [交互与创作 10](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 8](#preview-science)
+[城市与风景 16](#preview-worlds) · [驾驶与飞行 14](#preview-motion) · [游戏与叙事 18](#preview-games) · [交互与创作 12](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 10](#preview-science)
 
 页面动图自动循环播放，**点击图片**观看演示，**点击作品名**查看详细介绍、试玩入口与源码。
 
 <a name="preview-worlds"></a>
 
 ### 城市与风景
+
+| [圣米歇尔山](docs/cases-featured.md#case-mont-saint-michel) · 从海湾全景切到自由视角 | [芝加哥漫游](docs/cases-featured.md#case-chicago) · 从日落时的湖岸飞到入夜的芝加哥河 |
+| :---: | :---: |
+| [![圣米歇尔山 · 从海湾全景切到自由视角](demos/mont-saint-michel.webp)](demos/mont-saint-michel.mp4) | [![芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河](demos/chicago.webp)](demos/chicago.mp4) |
 
 | [西湖初雪](docs/cases-featured.md#case-xihu) · 雪中从断桥望向白堤 | [港科大（广州）](docs/cases-featured.md#case-hkust) · 同一路段对比两版跑姿 |
 | :---: | :---: |
@@ -52,6 +56,10 @@
 
 ### 驾驶与飞行
 
+| [Last Light · Afterburn](docs/cases-featured.md#case-last-light) · 驾驶舱外的风暴之眼 | [Astra Boy · Sky Circuit](docs/cases-featured.md#case-astra-boy) · 从浮岛边缘展翼起飞 |
+| :---: | :---: |
+| [![Last Light · Afterburn · 驾驶舱外的风暴之眼](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · 从浮岛边缘展翼起飞](demos/astra-boy.webp)](demos/astra-boy.mp4) |
+
 | [Echo Seven](docs/cases-featured.md#case-echo-seven) · 从南极冰原起飞 | [Tailfin](docs/cases-featured.md#case-tailfin) · 在云层间切换飞行视角 |
 | :---: | :---: |
 | [![Echo Seven · 从南极冰原起飞](demos/echo-seven.webp)](demos/echo-seven.mp4) | [![Tailfin · 在云层间切换飞行视角](demos/tailfin.webp)](https://github.com/felixpy/tailfin/blob/main/docs/media/tailfin.webp) |
@@ -81,6 +89,14 @@
 <a name="preview-games"></a>
 
 ### 游戏与叙事
+
+| [云上活字局](docs/cases-featured.md#case-skybound-press) · 踩着梨木活字收集墨滴 | [Asterwind Online](docs/cases-featured.md#case-asterwind) · 切换五种职业查看造型与技能 |
+| :---: | :---: |
+| [![云上活字局 · 踩着梨木活字收集墨滴](demos/skybound-press.webp)](demos/skybound-press.mp4) | [![Asterwind Online · 切换五种职业查看造型与技能](demos/asterwind.webp)](demos/asterwind.mp4) |
+
+| [爱迪生大宅 3D](docs/cases-featured.md#case-edison-mansion) · 上下对照重制版与 3D 大宅 | [Infinite Walk](docs/cases-featured.md#case-infinite-walk) · 红伞穿过错视楼梯，城市缩成地图 |
+| :---: | :---: |
+| [![爱迪生大宅 3D · 上下对照重制版与 3D 大宅](demos/edison-mansion.webp)](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4) | [![Infinite Walk · 红伞穿过错视楼梯，城市缩成地图](demos/infinite-walk.webp)](https://codexarcade.com/assets/previews/infinite-walk-story.mp4) |
 
 | [Crossfall](docs/cases-featured.md#case-crossfall) · 从黄昏广场打到沙城 | [Crush It All](docs/cases-featured.md#case-crush) · 液压机把跑车压成薄片 |
 | :---: | :---: |
@@ -115,6 +131,10 @@
 <a name="preview-interactive"></a>
 
 ### 交互与创作
+
+| [Open House](docs/cases-featured.md#case-open-house) · 从客厅穿过厨房走到露台 | [Handcraft](docs/cases-featured.md#case-handcraft) · 手指握紧提手，手腕随重量下沉 |
+| :---: | :---: |
+| [![Open House · 从客厅穿过厨房走到露台](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · 手指握紧提手，手腕随重量下沉](demos/handcraft.webp)](demos/handcraft.mp4) |
 
 | [Open Grand](docs/cases-featured.md#case-open-grand) · 看琴槌击弦和音板振动 | [Meridian](docs/cases-featured.md#case-meridian) · 玻璃穹顶下的机械地球 |
 | :---: | :---: |
@@ -162,6 +182,10 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 ### 科学与实验
 
+| [BX3D · River Fork](docs/cases-featured.md#case-bx3d) · 在 NES 上绕过河岸山坡 | [Press It All](docs/cases-featured.md#case-crush) · 慢看液压板下的玻璃碎裂 |
+| :---: | :---: |
+| [![BX3D · River Fork · 在 NES 上绕过河岸山坡](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · 慢看液压板下的玻璃碎裂](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
+
 | [LightCone](docs/cases-featured.md#case-lightcone) · 回看湖边的第二个清晨 | [Opensky](docs/cases-featured.md#case-opensky) · 用语音核对相机评论 |
 | :---: | :---: |
 | [![LightCone · 回看湖边的第二个清晨](demos/lightcone.webp)](demos/lightcone.mp4) | [![Opensky · 用语音核对相机评论](demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4) |
@@ -180,11 +204,13 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 [回到动图目录](#gallery)
 
-## 精选案例集（16 例）
+## 精选案例集（29 例）
 
-[湖山与校园 2](docs/cases-featured.md#places) · [飞行模拟与探险 2](docs/cases-featured.md#flight) · [游戏与叙事 5](docs/cases-featured.md#games) · [交互建模与光影 3](docs/cases-featured.md#interactive) · [代码短片 1](docs/cases-featured.md#film) · [智能体与数学研究 3](docs/cases-featured.md#research)
+[城市、风景与建筑 5](docs/cases-featured.md#places) · [飞行模拟与探险 4](docs/cases-featured.md#flight) · [游戏与叙事 11](docs/cases-featured.md#games) · [交互建模与光影 4](docs/cases-featured.md#interactive) · [代码短片 2](docs/cases-featured.md#film) · [智能体与数学研究 3](docs/cases-featured.md#research)
 
-[Wildheart 变身冒险](docs/cases-featured.md#case-wildheart) · [XCM Ink 水墨转场](docs/cases-featured.md#case-xcm-ink) · [查看全部 16 例](docs/cases-featured.md) · [悟空的 44 个部件如何组装](docs/cases-featured.md#case-wukong) · [用 Astra 证明动机上同调主定理](docs/cases-featured.md#case-pullbacks)
+[《流浪地球 2》太空电梯](docs/cases-featured.md#case-space-elevator) · [从参考视频到 Unity 角色扮演原型](docs/cases-featured.md#case-unity-rpg)
+
+[Wildheart 变身冒险](docs/cases-featured.md#case-wildheart) · [XCM Ink 水墨转场](docs/cases-featured.md#case-xcm-ink) · [查看全部 29 例](docs/cases-featured.md) · [悟空的 44 个部件如何组装](docs/cases-featured.md#case-wukong) · [用 Astra 证明动机上同调主定理](docs/cases-featured.md#case-pullbacks)
 
 ## 扩展案例合集（52 例）
 

@@ -2,7 +2,7 @@
 
 **简体中文** | [English](cases-collection.en.md)
 
-[返回主页](../README.md) · [精选案例集（16 例）](cases-featured.md) · [按题材浏览动图](../README.md#gallery)
+[返回主页](../README.md) · [精选案例集（29 例）](cases-featured.md) · [按题材浏览动图](../README.md#gallery)
 
 [城市与校园漫游 13](#places) · [游戏与驾驶 13](#games) · [交互建模与光影 8](#interactive) · [短片与音视频处理 14](#film) · [数学与机器人实验 4](#research)
 
@@ -101,4 +101,4 @@
 | <a name="case-sheehan-k5"></a>**Octopus 数学实验 · Sheehan 特例** | [![Sheehan 特例 · 完全图的十二条回路](../demos/sheehan-k5.webp)](../demos/sheehan-k5.mp4)<br>[自制示意](../demos/sheehan-k5.mp4) | 动画列出五点完全图的 12 条无向哈密顿回路，项目给出了树宽至多 4 的四正则图特例，并完成了 46 项 Lean 形式化核验（含 31 项新条目与 15 项旧条目补完）。 [实验报告](https://octopus-os.si/experiments/math-2/) · [证明与代码](https://github.com/octopus-sios/math-killer) |
 | <a name="case-evo-rua"></a>**双臂机器人 · EVO-RUA** | [![EVO-RUA · 双臂机器人分拣传送带物品](../demos/evo-rua.webp)](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4)<br>[传送带回放](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4) | 先放过第一件物品，再从移动的传送带上精准挑出同款。项目公开了 40 份三视角实测回放与完整源码。 [小红书视频](https://www.xiaohongshu.com/explore/6b20b7f40000000006026ddd) · [源码与回放](https://github.com/Ru-hulu/EVO-RUA#robodojo-bimanual-showcase) |
 
-[回到首页画廊](../README.md#gallery) · [浏览精选案例集（16 例）](cases-featured.md)
+[回到首页画廊](../README.md#gallery) · [浏览精选案例集（29 例）](cases-featured.md)
