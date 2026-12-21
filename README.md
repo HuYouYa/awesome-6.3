@@ -4,19 +4,23 @@
 
 精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
 
-[精选案例集（29 例）](docs/cases-featured.md) · [扩展案例合集（52 例）](docs/cases-collection.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
+[精选案例集（37 例）](docs/cases-featured.md) · [扩展案例合集（52 例）](docs/cases-collection.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
 
 <a name="gallery"></a>
 
-## 76 个动态演示
+## 82 个动态演示
 
-[城市与风景 16](#preview-worlds) · [驾驶与飞行 14](#preview-motion) · [游戏与叙事 18](#preview-games) · [交互与创作 12](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 10](#preview-science)
+[城市与风景 18](#preview-worlds) · [驾驶与飞行 16](#preview-motion) · [游戏与叙事 20](#preview-games) · [交互与创作 12](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 10](#preview-science)
 
 页面动图自动循环播放，**点击图片**观看演示，**点击作品名**查看详细介绍、试玩入口与源码。
 
 <a name="preview-worlds"></a>
 
 ### 城市与风景
+
+| [日月潭](docs/cases-featured.md#case-sun-moon-lake) · 从湖面上空降到码头登船 | [Voidbloom](docs/cases-featured.md#case-voidbloom) · 穿过浮岛瀑布与发光树林 |
+| :---: | :---: |
+| [![日月潭 · 从湖面上空降到码头登船](demos/sun-moon-lake.webp)](demos/sun-moon-lake.mp4) | [![Voidbloom · 穿过浮岛瀑布与发光树林](demos/voidbloom.webp)](demos/voidbloom.mp4) |
 
 | [圣米歇尔山](docs/cases-featured.md#case-mont-saint-michel) · 从海湾全景切到自由视角 | [芝加哥漫游](docs/cases-featured.md#case-chicago) · 从日落时的湖岸飞到入夜的芝加哥河 |
 | :---: | :---: |
@@ -56,6 +60,10 @@
 
 ### 驾驶与飞行
 
+| [SuperSmashKart](docs/cases-featured.md#case-supersmashkart) · 从潟湖冲入水下赛道 | [−34° Endless Rally](docs/cases-featured.md#case-endless-rally) · 车灯照亮雪夜林道 |
+| :---: | :---: |
+| [![SuperSmashKart · 从潟湖冲入水下赛道](demos/supersmashkart.webp)](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4) | [![−34° Endless Rally · 车灯照亮雪夜林道](demos/endless-rally.webp)](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/) |
+
 | [Last Light · Afterburn](docs/cases-featured.md#case-last-light) · 驾驶舱外的风暴之眼 | [Astra Boy · Sky Circuit](docs/cases-featured.md#case-astra-boy) · 从浮岛边缘展翼起飞 |
 | :---: | :---: |
 | [![Last Light · Afterburn · 驾驶舱外的风暴之眼](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · 从浮岛边缘展翼起飞](demos/astra-boy.webp)](demos/astra-boy.mp4) |
@@ -89,6 +97,10 @@
 <a name="preview-games"></a>
 
 ### 游戏与叙事
+
+| [Duskward](docs/cases-featured.md#case-duskward) · 镜骑士对决中的光环与剑光 | [Rage Room](docs/cases-featured.md#case-rage-room) · 穿过涂满喷漆的公寓 |
+| :---: | :---: |
+| [![Duskward · 镜骑士对决中的光环与剑光](demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/) | [![Rage Room · 穿过涂满喷漆的公寓](demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm) |
 
 | [云上活字局](docs/cases-featured.md#case-skybound-press) · 踩着梨木活字收集墨滴 | [Asterwind Online](docs/cases-featured.md#case-asterwind) · 切换五种职业查看造型与技能 |
 | :---: | :---: |
@@ -204,13 +216,13 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 [回到动图目录](#gallery)
 
-## 精选案例集（29 例）
+## 精选案例集（37 例）
 
-[城市、风景与建筑 5](docs/cases-featured.md#places) · [飞行模拟与探险 4](docs/cases-featured.md#flight) · [游戏与叙事 11](docs/cases-featured.md#games) · [交互建模与光影 4](docs/cases-featured.md#interactive) · [代码短片 2](docs/cases-featured.md#film) · [智能体与数学研究 3](docs/cases-featured.md#research)
+[城市、风景与建筑 6](docs/cases-featured.md#places) · [驾驶、飞行与探险 6](docs/cases-featured.md#flight) · [游戏与叙事 15](docs/cases-featured.md#games) · [交互建模与光影 5](docs/cases-featured.md#interactive) · [代码短片 2](docs/cases-featured.md#film) · [智能体与数学研究 3](docs/cases-featured.md#research)
 
-[《流浪地球 2》太空电梯](docs/cases-featured.md#case-space-elevator) · [从参考视频到 Unity 角色扮演原型](docs/cases-featured.md#case-unity-rpg)
+[森语旅人](docs/cases-featured.md#case-whisperwood) · [十米之外](docs/cases-featured.md#case-beyond-ten-metres) · [《流浪地球 2》太空电梯](docs/cases-featured.md#case-space-elevator) · [从参考视频到 Unity 角色扮演原型](docs/cases-featured.md#case-unity-rpg)
 
-[Wildheart 变身冒险](docs/cases-featured.md#case-wildheart) · [XCM Ink 水墨转场](docs/cases-featured.md#case-xcm-ink) · [查看全部 29 例](docs/cases-featured.md) · [悟空的 44 个部件如何组装](docs/cases-featured.md#case-wukong) · [用 Astra 证明动机上同调主定理](docs/cases-featured.md#case-pullbacks)
+[Wildheart 变身冒险](docs/cases-featured.md#case-wildheart) · [XCM Ink 水墨转场](docs/cases-featured.md#case-xcm-ink) · [查看全部 37 例](docs/cases-featured.md) · [悟空的 44 个部件如何组装](docs/cases-featured.md#case-wukong) · [用 Astra 证明动机上同调主定理](docs/cases-featured.md#case-pullbacks)
 
 ## 扩展案例合集（52 例）
 

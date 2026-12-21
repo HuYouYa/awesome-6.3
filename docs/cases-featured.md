@@ -1,10 +1,10 @@
-# GPT‑6.3 Astra 精选案例集（29 例）
+# GPT‑6.3 Astra 精选案例集（37 例）
 
 **简体中文** | [English](cases-featured.en.md)
 
 [返回首页](../README.md) · [浏览动图](../README.md#gallery) · [扩展案例合集（52 例）](cases-collection.md)
 
-[城市、风景与建筑 5](#places) · [飞行模拟与探险 4](#flight) · [游戏与叙事 11](#games) · [交互建模与光影 4](#interactive) · [代码短片 2](#film) · [智能体与数学研究 3](#research)
+[城市、风景与建筑 6](#places) · [驾驶、飞行与探险 6](#flight) · [游戏与叙事 15](#games) · [交互建模与光影 5](#interactive) · [代码短片 2](#film) · [智能体与数学研究 3](#research)
 
 想直接上手试玩，可以先去[西湖泛舟](https://fanhhh1103.github.io/west-lake-first-snow/)，或跟着 [Echo Seven](https://echo-seven-seven.vercel.app/Echo-Seven-3D.html) 飞越南极；想拆开看实现细节，可以下载 [Meridian 的机械地球模型](https://github.com/oofangoo/Meridian#downloads)，或对照[港科大校园里的两版跑步动作](#case-hkust)。
 
@@ -12,10 +12,11 @@
 
 <a name="places"></a>
 
-## 城市、风景与建筑 · 5 例
+## 城市、风景与建筑 · 6 例
 
 | 作品 | 演示与原文 | 亮点与链接 |
 | --- | --- | --- |
+| <a name="case-sun-moon-lake"></a>**日月潭** · Ryo Lu | [![日月潭 · 从湖面上空降到码头登船](../demos/sun-moon-lake.webp)](../demos/sun-moon-lake.mp4)<br>[网页实录](../demos/sun-moon-lake.mp4) | Ryo Lu 把湖景屏保扩成了可以四处走动的场景。在标题页拖动时间滑块，选好光线再开始游戏。走到码头，按 E 自己驾船，按 F 搭渡轮，或留在岸边按 Q 抛竿。 [湖畔漫游](https://lake.ryo.lu/) · [作者演示](https://x.com/ryolu_/status/2134499713105920390) |
 | <a name="case-mont-saint-michel"></a>**圣米歇尔山** · Romain Huet · OpenAI | [![圣米歇尔山 · 从海湾全景切到自由视角](../demos/mont-saint-michel.webp)](../demos/mont-saint-michel.mp4)<br>[网页实录](../demos/mont-saint-michel.mp4) | 先看短片，在「The Bay」点「Take the camera」接管镜头。用方向键靠近修道院，留意从 Blender 预渲染画面切到实时 3D 时，水面倒影和建筑轮廓怎样衔接。 [在线漫游](https://mont-saint-michel.openai.chatgpt.site/?tide=grande&view=3d) · [视频 02:52](https://www.youtube.com/watch?v=rULRmRt6UT0&t=172s) · [作者原帖](https://x.com/romainhuet/status/2134115830837526898) |
 | <a name="case-chicago"></a>**芝加哥漫游** · chchaoo | [![芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河](../demos/chicago.webp)](../demos/chicago.mp4)<br>[网页实录](../demos/chicago.mp4) | 按 0 沿芝加哥河飞行，全程 3.02 公里。在 1.87 公里处停下，把时间调到「Twilight」，天气选「Snow」。保持机位不动，再切到雨天或湖雾，对照桥下的灯光倒影。 [沿河飞行](https://chchaoo.github.io/chicago-cityscape/) · [地图数据与渲染源码](https://github.com/chchaoo/chicago-cityscape#how-the-city-works) |
 | <a name="case-open-house"></a>**Open House** · darkcrow101 | [![Open House · 从客厅穿过厨房走到露台](../demos/open-house.webp)](../demos/open-house.mp4)<br>[网页实录](../demos/open-house.mp4) | 作者视频的前 15 秒，左侧是实拍，右侧是 Three.js 漫游。对照厨房台面下的阴影，再走到露台看室内外亮度变化。作者用 Blender Cycles 预先算好间接光照，由浏览器实时显示。 [室内漫游](https://tour.sozosozo.com/) · [实拍对照与制作笔记](https://www.reddit.com/r/ChatGPT/comments/1ypib7j/i_spent_the_last_week_trying_to_achieve/) |
@@ -24,10 +25,12 @@
 
 <a name="flight"></a>
 
-## 飞行模拟与探险 · 4 例
+## 驾驶、飞行与探险 · 6 例
 
 | 作品 | 演示与原文 | 亮点与链接 |
 | --- | --- | --- |
+| <a name="case-supersmashkart"></a>**SuperSmashKart** · LowWind423 | [![SuperSmashKart · 从潟湖冲入水下赛道](../demos/supersmashkart.webp)](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4)<br>[赛道视频](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4) | 选「Coral Reef」，穿过发光信标，在珊瑚间挑一条岔路。BridgeMind 最早用 Claude 做了一条赛道。作者接手后用 Astra 把赛道扩充到 17 条，又给其中 13 条布局相似的赛道加上岔路和高低差。 [在线竞速](https://shortgame.ai/g/supersmashkart?share=reddit) · [赛道与源码](https://github.com/MoLing14725/SuperSmashKart) · [开发复盘](https://www.reddit.com/r/aigamedev/comments/1ypxepj/i_built_a_multiplayer_kart_racing_game_with_astra/) |
+| <a name="case-endless-rally"></a>**−34° Endless Rally** · imperatoranton | [![−34° Endless Rally · 车灯照亮雪夜林道](../demos/endless-rally.webp)](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/)<br>[作者实机](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/) | 在 itch.io 点「Run game」，选择无尽拉力模式。按 W 给油，A 和 D 转向，S 刹车。坐在驾驶座上，靠车灯扫过雪堤的亮光判断下一个弯道。作者用 Astra 和 Three.js 做出了首版。 [在线驾驶](https://imperatoranton.itch.io/minus-34) |
 | <a name="case-last-light"></a>**Last Light · Afterburn** · PressTilde | [![Last Light · Afterburn · 驾驶舱外的风暴之眼](../demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4)<br>[作者视频](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | 点「Begin flight」，跟着无线电里 Kit 的指引穿过舰队和风暴。整段任务长 31 分钟，镜头始终留在驾驶舱。用 WASD 调整航向，Q 和 E 控制翻滚，需要浏览器支持 WebGL 2。 [开始飞行](https://bantam-admin.github.io/last-light/) · [作者手记](https://www.reddit.com/r/ChatGPT/comments/1ymoanc/last_light_i_tossed_a_prompt_at_astra_63/) · [源码](https://github.com/BANTAM-ADMIN/last-light) |
 | <a name="case-astra-boy"></a>**Astra Boy · Sky Circuit** · fal | [![Astra Boy · Sky Circuit · 从浮岛边缘展翼起飞](../demos/astra-boy.webp)](../demos/astra-boy.mp4)<br>[网页实录](../demos/astra-boy.mp4) | 在起点连按两次空格展开翅膀，对准远处的光环起飞。空中再按空格可以翻滚，航线共有八道门。制作视频里能看到翅膀如何绑定到角色骨架，再对照实机中的起飞动作。 [试玩](https://astraboy-sky-circuit.vercel.app/) · [骨骼绑定 02:56](https://www.youtube.com/watch?v=9Po8TjqUbg8&t=176s) · [实机 06:33](https://www.youtube.com/watch?v=9Po8TjqUbg8&t=393s) |
 | <a name="case-echo-seven"></a>**Echo Seven** · thatsavant | [![Echo Seven · 从南极冰原起飞](../demos/echo-seven.webp)](../demos/echo-seven.mp4)<br>[网页实录](../demos/echo-seven.mp4) | 选「Watch flight」跟着红色飞机滑过雪地跑道、掠过冰山；自己驾驶时可以转动机舱电台旋钮追踪信号。完整八章故事的场景、对白和 Three.js 代码全装进了一个约 26 MB 的单文件 HTML。 [在线体验](https://echo-seven-seven.vercel.app/Echo-Seven-3D.html) · [离线版与制作记录](https://github.com/thatsavant/echo-seven#get-started) |
@@ -35,10 +38,14 @@
 
 <a name="games"></a>
 
-## 游戏与叙事 · 11 例
+## 游戏与叙事 · 15 例
 
 | 作品 | 演示与原文 | 亮点与链接 |
 | --- | --- | --- |
+| <a name="case-whisperwood"></a>**森语旅人** · 睿奇 Re7 | [在线试玩](https://whisperwood-travelers.nano-live2d-studio.workers.dev/) | 在森荫镇绕到屋后，看屋顶逐渐变透明，四人小队仍留在视野里。按 2 去荧光林道，按 3 可直接挑战苍林鹿神。作者用 Astra 写 Godot 代码，用 Nano Banana 3 制作像素角色，再用 Blender 搭出立体场景。 [制作复盘](https://x.com/i/article/2133636970459066368) · [Godot 源码](https://github.com/Return7-T/whisperwood-travelers) |
+| <a name="case-duskward"></a>**Duskward** · MohmmedAshraf | [![Duskward · 镜骑士对决中的光环与剑光](../demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/)<br>[实机与制作说明](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/) | 选第 03 位首领 Morrow，点「Challenge」选职业。第三阶段可以留意竞技场翻转的镜头。作者沿用了原有的模型、动画和战斗系统，用 Astra 编写 Three.js 和 WebGPU 特效、着色器与过场镜头，用 Gemini 调整首领的追击和连招。 [挑战镜骑士](https://playduskward.com/) |
+| <a name="case-voidbloom"></a>**Voidbloom** · alwayspriyesh | [![Voidbloom · 穿过浮岛瀑布与发光树林](../demos/voidbloom.webp)](../demos/voidbloom.mp4)<br>[预告实录](../demos/voidbloom.mp4) | 跟着金色菱形走到浮岛边缘，站稳后按 R，让发光的桥向下一座岛延伸。按 J 或 K 切换观景点。作者公开了源码，也把多轮开发中用过的提示词整理成了一份复现指南。 [探索浮岛](https://alwayspriyesh.github.io/voidbloom/) · [游戏内预告](https://alwayspriyesh.github.io/voidbloom/?trailer=) · [源码与复现提示词](https://github.com/alwayspriyesh/voidbloom/blob/main/PROMPT.md) |
+| <a name="case-beyond-ten-metres"></a>**十米之外** · Tom Wang | [美区 App Store（iPhone、iPad）](https://apps.apple.com/us/app/beyond-ten-metres/id6848809890) | 想起桃婆婆，路边就会长出橘子树。切换到她的视角，老影院里的一颗蓝纽扣又牵出另一段故事。作者说初版从 Astra 持续模式里的一条提示词开始，现有 45 个可切换角色，每人都有两种结局。 [抖音原片](https://www.douyin.com/video/7721077270403616040) |
 | <a name="case-skybound-press"></a>**云上活字局** · cnedwin | [![云上活字局 · 踩着梨木活字收集墨滴](../demos/skybound-press.webp)](../demos/skybound-press.mp4)<br>[网页实录](../demos/skybound-press.mp4) | 用 WASD 和空格操纵小墨狸，在云海上方的梨木活字间跳跃，收集墨滴和印记，最后印出一张字笺。美术文档列出了 Astra 生成的角色骨架、木纹、立体墨字和界面。 [在线试玩](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [美术索引](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md) |
 | <a name="case-asterwind"></a>**Asterwind Online** · Julius Uy | [![Asterwind Online · 切换五种职业查看造型与技能](../demos/asterwind.webp)](../demos/asterwind.mp4)<br>[网页实录](../demos/asterwind.mp4) | 点「Start Adventure」可以预览八种职业。实录从骑士切到法师、游侠、吟游诗人和灵魂守护者，可以对照武器、服装与技能栏。作者视频还展示了浮岛世界中的自动寻路。 [查看职业](https://asterwind.uy.sg/) · [作者演示](https://www.reddit.com/r/ChatGPT/comments/1ymktu4/i_made_a_cozy_3d_mmorpg_with_gpt63_astra_it_runs/) |
 | <a name="case-edison-mansion"></a>**爱迪生大宅 3D** · Daniele Tortora (floroz) | [![爱迪生大宅 3D · 上下对照重制版与 3D 大宅](../demos/edison-mansion.webp)](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4)<br>[作者对比视频](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4) | 视频上方是《Day of the Tentacle》重制版，下方是玩家制作的 3D 场景。点落地钟的钟摆，找出通往实验室的暗道。原型开放了当代时间线的 18 个地点，开发手记记录了 Astra 如何分派任务。 [探索大宅](https://dott3d.danieletortora.com/) · [开发手记](https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/STORY.md) |
@@ -53,10 +60,11 @@
 
 <a name="interactive"></a>
 
-## 交互建模与光影 · 4 例
+## 交互建模与光影 · 5 例
 
 | 作品 | 演示与原文 | 亮点与链接 |
 | --- | --- | --- |
+| <a name="case-rage-room"></a>**Rage Room** · Linus Konetschnig | [![Rage Room · 穿过涂满喷漆的公寓](../demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm)<br>[公寓导览](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm) | 往桌子和杯子上喷一道连续的色带，再用斧头打碎杯子。看颜料如何跟着碎片移动，按 Esc 选「Undo」把杯子拼回去。作者用 Astra 将早期演示改写成 Three.js 和 Rapier 网页版。首次进房要加载约 125 MB，最多能撤销 16 次操作。 [进入房间](https://linuskon.github.io/rage-room/) · [作者原帖](https://x.com/Linus_K_AI/status/2134047048433365369) · [源码与本地运行](https://github.com/LinusKon/rage-room#run-locally) |
 | <a name="case-handcraft"></a>**Handcraft** · Kevin Ngo | [![Handcraft · 手指握紧提手，手腕随重量下沉](../demos/handcraft.webp)](../demos/handcraft.mp4)<br>[网页实录](../demos/handcraft.mp4) | 打开提箱动作，降到 0.5 倍速。先看手指怎样扣紧提手，再看箱子离地时手腕的变化。64 个动作都支持左右手，选「Export clip → Full interaction」可以把手和道具一起导出为 GLB。 [提箱动作](https://kevintngo.github.io/handcraft/#Case) · [接触与受力](https://github.com/kevintngo/handcraft#keep-the-weight-and-contact) · [作者原帖](https://x.com/kevin_t_ngo/status/2133386894805475346) |
 | <a name="case-open-grand"></a>**Open Grand** · o-zhu | [![Open Grand · 看琴槌击弦和音板振动](../demos/open-grand.webp)](../demos/open-grand.mp4)<br>[网页实录](../demos/open-grand.mp4) | 按空格播放德彪西《月光》，切到「Action」视角看琴槌击弦；回到「Piano」打开「Live soundboard」再选「Slow replay」，以 1/160 的慢速观察音板振动。全琴模拟 243 根琴弦，琴声由浏览器实时合成，振动波形由独立力学模型驱动。 [弹琴与拆解](https://open-grand.zhuou557737.chatgpt.site/?camera=exploded&piece=debussy&t=0) · [源码与离线版](https://github.com/o-zhu/open_grand#run-locally) · [作者演示](https://www.reddit.com/r/codex/comments/1yn491h/i_asked_63_astra_to_physically_simulate_a_concert/)<br>短片在 00:30 让巴赫赋格的第一个音叠上德彪西的尾音。琴槌、琴声与音板振动共用同一条乐谱时间轴。 [同步原理](https://github.com/o-zhu/open_grand/blob/main/docs/film.md#one-clock-for-each-performance) · [自行渲染](https://github.com/o-zhu/open_grand/blob/main/docs/film.md#render-your-own-version) |
 | <a name="case-meridian"></a>**Meridian** · oofangoo | [![Meridian · 玻璃穹顶下的机械地球](../demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4)<br>[作者短片 · 16 秒](https://oofangoo.github.io/Meridian/Meridian.mp4) | 先把 Clockwork 调到 0×，沿黄铜刻度细看地球海岸线；再切到雨景，点一下水里的灯影，看涟漪如何打散倒影。仓库还附带了可动画播放的 GLB 模型和离线版。 [月光机位](https://oofangoo.github.io/Meridian/?light=moonlight&view=3) · [雨中池畔](https://oofangoo.github.io/Meridian/?view=2&light=rain) · [模型与源码](https://github.com/oofangoo/Meridian#downloads) |

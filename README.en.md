@@ -4,19 +4,23 @@
 
 A curated collection of real-world projects built with GPT‑6.3 Astra—spanning 3D worlds, browser games, interactive shaders, code-driven short films, and research experiments. Every entry links to the original post, demo video, or live playable build.
 
-[Featured Showcase (29)](docs/cases-featured.en.md) · [Extended Casebook (52)](docs/cases-collection.en.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
+[Featured Showcase (37)](docs/cases-featured.en.md) · [Extended Casebook (52)](docs/cases-collection.en.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
 
 <a name="gallery"></a>
 
-## 76 Animated Previews
+## 82 Animated Previews
 
-[Worlds & Landscapes 16](#preview-worlds) · [Driving & Flight 14](#preview-motion) · [Games & Narrative 18](#preview-games) · [Interactive & Creative 12](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 10](#preview-science)
+[Worlds & Landscapes 18](#preview-worlds) · [Driving & Flight 16](#preview-motion) · [Games & Narrative 20](#preview-games) · [Interactive & Creative 12](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 10](#preview-science)
 
 Previews loop automatically. **Click any preview** to watch the demo, or **click the title** for project details, playable links, and source code.
 
 <a name="preview-worlds"></a>
 
 ### Worlds & Landscapes
+
+| [Sun Moon Lake](docs/cases-featured.en.md#case-sun-moon-lake) · Descend to the pier and board a boat | [Voidbloom](docs/cases-featured.en.md#case-voidbloom) · Fly past waterfalls and glowing trees |
+| :---: | :---: |
+| [![Sun Moon Lake · Descend to the pier and board a boat](demos/sun-moon-lake.webp)](demos/sun-moon-lake.mp4) | [![Voidbloom · Fly past waterfalls and glowing trees](demos/voidbloom.webp)](demos/voidbloom.mp4) |
 
 | [Mont-Saint-Michel](docs/cases-featured.en.md#case-mont-saint-michel) · Take control of the camera over the bay | [Chicago Cityscape](docs/cases-featured.en.md#case-chicago) · From the lakeshore at sunset to the river at twilight |
 | :---: | :---: |
@@ -56,6 +60,10 @@ Previews loop automatically. **Click any preview** to watch the demo, or **click
 
 ### Driving & Flight
 
+| [SuperSmashKart](docs/cases-featured.en.md#case-supersmashkart) · Dive from the lagoon into an underwater race | [−34° Endless Rally](docs/cases-featured.en.md#case-endless-rally) · Headlights pick out a snowy forest road |
+| :---: | :---: |
+| [![SuperSmashKart · Dive from the lagoon into an underwater race](demos/supersmashkart.webp)](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4) | [![−34° Endless Rally · Headlights pick out a snowy forest road](demos/endless-rally.webp)](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/) |
+
 | [Last Light · Afterburn](docs/cases-featured.en.md#case-last-light) · A storm fills the cockpit windows | [Astra Boy · Sky Circuit](docs/cases-featured.en.md#case-astra-boy) · Unfold wings at the edge of a floating island |
 | :---: | :---: |
 | [![Last Light · Afterburn · A storm fills the cockpit windows](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · Unfold wings at the edge of a floating island](demos/astra-boy.webp)](demos/astra-boy.mp4) |
@@ -89,6 +97,10 @@ Previews loop automatically. **Click any preview** to watch the demo, or **click
 <a name="preview-games"></a>
 
 ### Games & Narrative
+
+| [Duskward](docs/cases-featured.en.md#case-duskward) · A ring of light forms during the Mirror Knight duel | [Rage Room](docs/cases-featured.en.md#case-rage-room) · A tour of the spray-painted apartment |
+| :---: | :---: |
+| [![Duskward · A ring of light forms during the Mirror Knight duel](demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/) | [![Rage Room · A tour of the spray-painted apartment](demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm) |
 
 | [Skybound Press (云上活字局)](docs/cases-featured.en.md#case-skybound-press) · Collect ink drops on wooden type blocks | [Asterwind Online](docs/cases-featured.en.md#case-asterwind) · Compare five classes and their abilities |
 | :---: | :---: |
@@ -204,13 +216,13 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 [Back to Gallery](#gallery)
 
-## Featured Showcase (29 Cases)
+## Featured Showcase (37 Cases)
 
-[Cities, Landscapes & Architecture 5](docs/cases-featured.en.md#places) · [Flight Sims & Expeditions 4](docs/cases-featured.en.md#flight) · [Games & Narrative 11](docs/cases-featured.en.md#games) · [Interactive 3D & Shaders 4](docs/cases-featured.en.md#interactive) · [Code-Driven Film 2](docs/cases-featured.en.md#film) · [Agents & Math Research 3](docs/cases-featured.en.md#research)
+[Cities, Landscapes & Architecture 6](docs/cases-featured.en.md#places) · [Driving, Flight & Expeditions 6](docs/cases-featured.en.md#flight) · [Games & Narrative 15](docs/cases-featured.en.md#games) · [Interactive 3D & Shaders 5](docs/cases-featured.en.md#interactive) · [Code-Driven Film 2](docs/cases-featured.en.md#film) · [Agents & Math Research 3](docs/cases-featured.en.md#research)
 
-[The Wandering Earth II · Space Elevator](docs/cases-featured.en.md#case-space-elevator) · [From Reference Video to Unity RPG](docs/cases-featured.en.md#case-unity-rpg)
+[Whisperwood Travelers](docs/cases-featured.en.md#case-whisperwood) · [Beyond Ten Metres](docs/cases-featured.en.md#case-beyond-ten-metres) · [The Wandering Earth II · Space Elevator](docs/cases-featured.en.md#case-space-elevator) · [From Reference Video to Unity RPG](docs/cases-featured.en.md#case-unity-rpg)
 
-[Wildheart Shapeshifting Adventure](docs/cases-featured.en.md#case-wildheart) · [XCM Ink Brush Transition](docs/cases-featured.en.md#case-xcm-ink) · [Browse All 29 Cases](docs/cases-featured.en.md) · [How Wukong's 44 Parts Assemble](docs/cases-featured.en.md#case-wukong) · [Proving the Main Theorem in Motivic Cohomology](docs/cases-featured.en.md#case-pullbacks)
+[Wildheart Shapeshifting Adventure](docs/cases-featured.en.md#case-wildheart) · [XCM Ink Brush Transition](docs/cases-featured.en.md#case-xcm-ink) · [Browse All 37 Cases](docs/cases-featured.en.md) · [How Wukong's 44 Parts Assemble](docs/cases-featured.en.md#case-wukong) · [Proving the Main Theorem in Motivic Cohomology](docs/cases-featured.en.md#case-pullbacks)
 
 ## Extended Casebook (52 Cases)
 

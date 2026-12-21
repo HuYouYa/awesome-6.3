@@ -2,7 +2,7 @@
 
 [简体中文](cases-collection.md) | **English**
 
-[Back to Home](../README.en.md) · [Featured Showcase (29)](cases-featured.en.md) · [Animated Gallery](../README.en.md#gallery)
+[Back to Home](../README.en.md) · [Featured Showcase (37)](cases-featured.en.md) · [Animated Gallery](../README.en.md#gallery)
 
 [Cities & Campus Walks 13](#places) · [Games & Driving 13](#games) · [Interactive 3D & Lighting 8](#interactive) · [Short Films & AV Processing 14](#film) · [Math & Robotics 4](#research)
 
@@ -101,4 +101,4 @@ Clip attribution preserved per the [creator's license](https://github.com/VdustR
 | <a name="case-sheehan-k5"></a>**Octopus Math Experiments · Sheehan's Conjecture** | [![Sheehan's Conjecture · All 12 Hamiltonian cycles of K5](../demos/sheehan-k5.webp)](../demos/sheehan-k5.mp4)<br>[Visual Explainer](../demos/sheehan-k5.mp4) | Visualizes all 12 undirected Hamiltonian cycles of K₅. The project proves the case of 4-regular graphs with treewidth at most 4 and adds 46 Lean-verified entries (31 new results plus 15 completed proofs). [Experiment Report](https://octopus-os.si/experiments/math-2/) · [Proofs & Code](https://github.com/octopus-sios/math-killer) |
 | <a name="case-evo-rua"></a>**Bimanual Robot · EVO-RUA** | [![EVO-RUA · Bimanual robot sorting off a conveyor](../demos/evo-rua.webp)](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4)<br>[Conveyor Replay](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4) | Lets the first item pass, then picks the matching object cleanly off a moving conveyor belt. Ships with 40 three-camera evaluation replays and full source code. [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b20b7f40000000006026ddd) · [Source & Replays](https://github.com/Ru-hulu/EVO-RUA#robodojo-bimanual-showcase) |
 
-[Back to Gallery](../README.en.md#gallery) · [Browse Featured Showcase (29 Cases)](cases-featured.en.md)
+[Back to Gallery](../README.en.md#gallery) · [Browse Featured Showcase (37 Cases)](cases-featured.en.md)
