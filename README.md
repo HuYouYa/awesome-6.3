@@ -1,326 +1,326 @@
-# awesome-6.3 · GPT‑6.3 Astra 实战案例集
+# awesome-6.3 · GPT‑6.3 Astra Showcase
 
-**简体中文** | [English](README.en.md)
+**English** | [简体中文](README.zh-CN.md)
 
-精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
+Explore 3D worlds, browser games, interactive shaders, short films, and research projects built with GPT-6.3 Astra. Each entry links to the original post, a demo video, or a live project.
 
-[精选案例集（37 例）](docs/cases-featured.md) · [扩展案例合集（52 例）](docs/cases-collection.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
+[Featured Showcase (37)](docs/cases-featured.md) · [Extended Casebook (52)](docs/cases-collection.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
 
 <a name="gallery"></a>
 
-## 82 个动态演示
+## 82 Animated Previews
 
-[城市与风景 18](#preview-worlds) · [驾驶与飞行 16](#preview-motion) · [游戏与叙事 20](#preview-games) · [交互与创作 12](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 10](#preview-science)
+[Worlds & Landscapes 18](#preview-worlds) · [Driving & Flight 16](#preview-motion) · [Games & Narrative 20](#preview-games) · [Interactive & Creative 12](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 10](#preview-science)
 
-页面动图自动循环播放，**点击图片**观看演示，**点击作品名**查看详细介绍、试玩入口与源码。
+Previews loop automatically. **Click a preview** to watch the demo or **click a title** for project details, playable demos, and source code.
 
 <a name="preview-worlds"></a>
 
-### 城市与风景
+### Worlds & Landscapes
 
-| [日月潭](docs/cases-featured.md#case-sun-moon-lake) · 从湖面上空降到码头登船 | [Voidbloom](docs/cases-featured.md#case-voidbloom) · 穿过浮岛瀑布与发光树林 |
+| [Sun Moon Lake](docs/cases-featured.md#case-sun-moon-lake) · Descend to the pier and board a boat | [Voidbloom](docs/cases-featured.md#case-voidbloom) · Fly past waterfalls and glowing trees |
 | :---: | :---: |
-| [![日月潭 · 从湖面上空降到码头登船](demos/sun-moon-lake.webp)](demos/sun-moon-lake.mp4) | [![Voidbloom · 穿过浮岛瀑布与发光树林](demos/voidbloom.webp)](demos/voidbloom.mp4) |
+| [![Sun Moon Lake · Descend to the pier and board a boat](demos/sun-moon-lake.webp)](demos/sun-moon-lake.mp4) | [![Voidbloom · Fly past waterfalls and glowing trees](demos/voidbloom.webp)](demos/voidbloom.mp4) |
 
-| [圣米歇尔山](docs/cases-featured.md#case-mont-saint-michel) · 从海湾全景切到自由视角 | [芝加哥漫游](docs/cases-featured.md#case-chicago) · 从日落时的湖岸飞到入夜的芝加哥河 |
+| [Mont-Saint-Michel](docs/cases-featured.md#case-mont-saint-michel) · Take control of the camera over the bay | [Chicago Cityscape](docs/cases-featured.md#case-chicago) · From the lakeshore at sunset to the river at twilight |
 | :---: | :---: |
-| [![圣米歇尔山 · 从海湾全景切到自由视角](demos/mont-saint-michel.webp)](demos/mont-saint-michel.mp4) | [![芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河](demos/chicago.webp)](demos/chicago.mp4) |
+| [![Mont-Saint-Michel · Take control of the camera over the bay](demos/mont-saint-michel.webp)](demos/mont-saint-michel.mp4) | [![Chicago Cityscape · From the lakeshore at sunset to the river at twilight](demos/chicago.webp)](demos/chicago.mp4) |
 
-| [西湖初雪](docs/cases-featured.md#case-xihu) · 雪中从断桥望向白堤 | [港科大（广州）](docs/cases-featured.md#case-hkust) · 同一路段对比两版跑姿 |
+| [West Lake First Snow](docs/cases-featured.md#case-xihu) · Looking toward Bai Causeway in snow | [HKUST (Guangzhou)](docs/cases-featured.md#case-hkust) · Side-by-side running gait comparison |
 | :---: | :---: |
-| [![西湖初雪 · 雪中从断桥望向白堤](demos/xihu.webp)](demos/xihu.mp4) | [![港科大（广州） · 同一路段对比两版跑姿](demos/hkust.webp)](https://raw.githubusercontent.com/moyitech/hkust-gz-digital-twin/main/docs/running-comparison.mp4) |
+| [![West Lake First Snow · Looking toward Bai Causeway in snow](demos/xihu.webp)](demos/xihu.mp4) | [![HKUST (Guangzhou) · Side-by-side running gait comparison](demos/hkust.webp)](https://raw.githubusercontent.com/moyitech/hkust-gz-digital-twin/main/docs/running-comparison.mp4) |
 
-| [Le Pli](docs/cases-collection.md#case-le-pli) · 巴黎街道向头顶折叠 | [高圆寺站台](#case-koenji) · 同一机位跨越一百年 |
+| [Le Pli](docs/cases-collection.md#case-le-pli) · A Paris street folds overhead | [Koenji Station](#case-koenji) · One camera spanning a century |
 | :---: | :---: |
-| [![Le Pli · 巴黎街道向头顶折叠](demos/le-pli.webp)](demos/le-pli.mp4) | [![高圆寺站台 · 同一机位跨越一百年](demos/koenji.webp)](demos/koenji.mp4) |
+| [![Le Pli · A Paris street folds overhead](demos/le-pli.webp)](demos/le-pli.mp4) | [![Koenji Station · One camera spanning a century](demos/koenji.webp)](demos/koenji.mp4) |
 
-| [Porto Rosa](docs/cases-collection.md#case-porto-rosa) · 从棕榈大道飞到沙滩 | [LUNE](docs/cases-collection.md#case-lune) · 在同一条街切换世界 |
+| [Porto Rosa](docs/cases-collection.md#case-porto-rosa) · From palm boulevard to beach | [LUNE](docs/cases-collection.md#case-lune) · Switch worlds on the same street |
 | :---: | :---: |
-| [![Porto Rosa · 从棕榈大道飞到沙滩](demos/porto-rosa.webp)](demos/porto-rosa.mp4) | [![LUNE · 在同一条街切换世界](demos/lune.webp)](demos/lune.mp4) |
+| [![Porto Rosa · From palm boulevard to beach](demos/porto-rosa.webp)](demos/porto-rosa.mp4) | [![LUNE · Switch worlds on the same street](demos/lune.webp)](demos/lune.mp4) |
 
-| [海上列车](#case-beyond-the-blue) · 在车窗边看落日 | [泰坦尼克号](docs/cases-collection.md#case-titanic) · 右舷甲板与船舱地图 |
+| [Beyond the Blue](#case-beyond-the-blue) · Watching sunset from a sea train | [RMS Titanic](docs/cases-collection.md#case-titanic) · Starboard promenade & deck map |
 | :---: | :---: |
-| [![海上列车 · 在车窗边看落日](demos/beyond-the-blue.webp)](demos/beyond-the-blue.mp4) | [![泰坦尼克号 · 右舷甲板与船舱地图](demos/titanic.webp)](demos/titanic.mp4) |
+| [![Beyond the Blue · Watching sunset from a sea train](demos/beyond-the-blue.webp)](demos/beyond-the-blue.mp4) | [![RMS Titanic · Starboard promenade & deck map](demos/titanic.webp)](demos/titanic.mp4) |
 
-| [浮生一隅](#case-guizang-isle) · 湖心亭与水面倒影 | [Zen](#case-zen-hanami) · 日式庭院的樱树、茶屋和红桥 |
+| [Guizang Isle](#case-guizang-isle) · Lake pavilion and water reflections | [Zen](#case-zen-hanami) · Cherry trees, teahouse, and red bridge |
 | :---: | :---: |
-| [![浮生一隅 · 湖心亭与水面倒影](demos/guizang-isle.webp)](demos/guizang-isle.mp4) | [![Zen · 日式庭院的樱树、茶屋和红桥](demos/zen-hanami.webp)](demos/zen-hanami.mp4) |
+| [![Guizang Isle · Lake pavilion and water reflections](demos/guizang-isle.webp)](demos/guizang-isle.mp4) | [![Zen · Cherry trees, teahouse, and red bridge](demos/zen-hanami.webp)](demos/zen-hanami.mp4) |
 
-| [燕园飞书](docs/cases-collection.md#case-yanyuan) · 沿校园路线切换机位 | [Infinite Ascent](#case-infinite-ascent) · 沿古树的螺旋阶梯往上走 |
+| [Yanyuan Campus](docs/cases-collection.md#case-yanyuan) · Guided camera tour across campus | [Infinite Ascent](#case-infinite-ascent) · Climbing a spiral stair around an ancient tree |
 | :---: | :---: |
-| [![燕园飞书 · 沿校园路线切换机位](demos/yanyuan.webp)](demos/yanyuan.mp4) | [![Infinite Ascent · 沿古树的螺旋阶梯往上走](demos/infinite-ascent.webp)](demos/infinite-ascent.mp4) |
+| [![Yanyuan Campus · Guided camera tour across campus](demos/yanyuan.webp)](demos/yanyuan.mp4) | [![Infinite Ascent · Climbing a spiral stair around an ancient tree](demos/infinite-ascent.webp)](demos/infinite-ascent.mp4) |
 
-| [紫藤秘境花园](#case-xhs-wisteria-garden) · 蝴蝶飞过发光的花丛 | [Afterlight](#case-afterlight) · 废弃泳池里的反弹光 |
+| [Wisteria Secret Garden](#case-xhs-wisteria-garden) · Butterflies through glowing blooms | [Afterlight](#case-afterlight) · Bounce light in an abandoned pool |
 | :---: | :---: |
-| [![紫藤秘境花园 · 蝴蝶飞过发光的花丛](demos/xhs-wisteria-garden.webp)](demos/xhs-wisteria-garden.mp4) | [![Afterlight · 废弃泳池里的反弹光](demos/afterlight.webp)](demos/afterlight.mp4) |
+| [![Wisteria Secret Garden · Butterflies through glowing blooms](demos/xhs-wisteria-garden.webp)](demos/xhs-wisteria-garden.mp4) | [![Afterlight · Bounce light in an abandoned pool](demos/afterlight.webp)](demos/afterlight.mp4) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
 <a name="preview-motion"></a>
 
-### 驾驶与飞行
+### Driving & Flight
 
-| [SuperSmashKart](docs/cases-featured.md#case-supersmashkart) · 从潟湖冲入水下赛道 | [−34° Endless Rally](docs/cases-featured.md#case-endless-rally) · 车灯照亮雪夜林道 |
+| [SuperSmashKart](docs/cases-featured.md#case-supersmashkart) · Dive from the lagoon into an underwater race | [−34° Endless Rally](docs/cases-featured.md#case-endless-rally) · Headlights pick out a snowy forest road |
 | :---: | :---: |
-| [![SuperSmashKart · 从潟湖冲入水下赛道](demos/supersmashkart.webp)](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4) | [![−34° Endless Rally · 车灯照亮雪夜林道](demos/endless-rally.webp)](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/) |
+| [![SuperSmashKart · Dive from the lagoon into an underwater race](demos/supersmashkart.webp)](https://shortgame.ai/sg/videos/e10e56e6-cb97-4f22-91c9-f707d35c489e/4b691fb2-705a-4381-a081-d88dce592123.mp4) | [![−34° Endless Rally · Headlights pick out a snowy forest road](demos/endless-rally.webp)](https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/) |
 
-| [Last Light · Afterburn](docs/cases-featured.md#case-last-light) · 驾驶舱外的风暴之眼 | [Astra Boy · Sky Circuit](docs/cases-featured.md#case-astra-boy) · 从浮岛边缘展翼起飞 |
+| [Last Light · Afterburn](docs/cases-featured.md#case-last-light) · A storm fills the cockpit windows | [Astra Boy · Sky Circuit](docs/cases-featured.md#case-astra-boy) · Unfold wings at the edge of a floating island |
 | :---: | :---: |
-| [![Last Light · Afterburn · 驾驶舱外的风暴之眼](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · 从浮岛边缘展翼起飞](demos/astra-boy.webp)](demos/astra-boy.mp4) |
+| [![Last Light · Afterburn · A storm fills the cockpit windows](demos/last-light.webp)](https://raw.githubusercontent.com/BANTAM-ADMIN/last-light/main/Media/watchlight.mp4) | [![Astra Boy · Sky Circuit · Unfold wings at the edge of a floating island](demos/astra-boy.webp)](demos/astra-boy.mp4) |
 
-| [Echo Seven](docs/cases-featured.md#case-echo-seven) · 从南极冰原起飞 | [Tailfin](docs/cases-featured.md#case-tailfin) · 在云层间切换飞行视角 |
+| [Echo Seven](docs/cases-featured.md#case-echo-seven) · Taking off over Antarctic ice | [Tailfin](docs/cases-featured.md#case-tailfin) · Switching flight cameras through clouds |
 | :---: | :---: |
-| [![Echo Seven · 从南极冰原起飞](demos/echo-seven.webp)](demos/echo-seven.mp4) | [![Tailfin · 在云层间切换飞行视角](demos/tailfin.webp)](https://github.com/felixpy/tailfin/blob/main/docs/media/tailfin.webp) |
+| [![Echo Seven · Taking off over Antarctic ice](demos/echo-seven.webp)](demos/echo-seven.mp4) | [![Tailfin · Switching flight cameras through clouds](demos/tailfin.webp)](https://github.com/felixpy/tailfin/blob/main/docs/media/tailfin.webp) |
 
-| [Nordring](docs/cases-collection.md#case-nordring) · 从斯帕赛道发车 | [STRADA](docs/cases-collection.md#case-strada) · 从山湖驶入森林 |
+| [Nordring](docs/cases-collection.md#case-nordring) · Launching off the grid at Spa | [STRADA](docs/cases-collection.md#case-strada) · Driving from alpine lake into forest |
 | :---: | :---: |
-| [![Nordring · 从斯帕赛道发车](demos/nordring.webp)](demos/nordring.mp4) | [![STRADA · 从山湖驶入森林](demos/strada.webp)](demos/strada.mp4) |
+| [![Nordring · Launching off the grid at Spa](demos/nordring.webp)](demos/nordring.mp4) | [![STRADA · Driving from alpine lake into forest](demos/strada.webp)](demos/strada.mp4) |
 
-| [Pelican Vice](docs/cases-collection.md#case-pelican-vice) · 海滨大道骑车冲坡 | [Crumple Kings](docs/cases-collection.md#case-crumple-kings) · 多车碰撞与车身变形 |
+| [Pelican Vice](docs/cases-collection.md#case-pelican-vice) · Launching ramps down the boardwalk | [Crumple Kings](docs/cases-collection.md#case-crumple-kings) · Multi-car pileups & chassis deformation |
 | :---: | :---: |
-| [![Pelican Vice · 海滨大道骑车冲坡](demos/pelican-vice.webp)](demos/pelican-vice.mp4) | [![Crumple Kings · 多车碰撞与车身变形](demos/crumple-kings.webp)](https://briargames.com/media/crumple-kings-mobile-aabe5042246e6fcb.mp4) |
+| [![Pelican Vice · Launching ramps down the boardwalk](demos/pelican-vice.webp)](demos/pelican-vice.mp4) | [![Crumple Kings · Multi-car pileups & chassis deformation](demos/crumple-kings.webp)](https://briargames.com/media/crumple-kings-mobile-aabe5042246e6fcb.mp4) |
 
-| [Swingverse](docs/cases-collection.md#case-swingverse) · 曼哈顿楼宇间摆荡 | [长风](docs/cases-collection.md#case-changfeng) · 穿越雪山上空的圆环 |
+| [Swingverse](docs/cases-collection.md#case-swingverse) · Web-swinging through Manhattan | [Changfeng](docs/cases-collection.md#case-changfeng) · Flying through rings over snowy peaks |
 | :---: | :---: |
-| [![Swingverse · 曼哈顿楼宇间摆荡](demos/swingverse.webp)](demos/swingverse.mp4) | [![长风 · 穿越雪山上空的圆环](demos/changfeng.webp)](demos/changfeng.mp4) |
+| [![Swingverse · Web-swinging through Manhattan](demos/swingverse.webp)](demos/swingverse.mp4) | [![Changfeng · Flying through rings over snowy peaks](demos/changfeng.webp)](demos/changfeng.mp4) |
 
-| [单文件 HTML 赛车](#case-xhs-html-racing) · 霓虹赛道加速超车 | [梅里雪山](#case-xhs-meili-wingsuit) · 贴着雪峰翼装飞行 |
+| [Single-File HTML Racer](#case-xhs-html-racing) · Boosting down a neon track | [Meili Snow Mountain](#case-xhs-meili-wingsuit) · Wingsuit gliding past snow peaks |
 | :---: | :---: |
-| [![单文件 HTML 赛车 · 霓虹赛道加速超车](demos/xhs-html-racing.webp)](demos/xhs-html-racing.mp4) | [![梅里雪山 · 贴着雪峰翼装飞行](demos/xhs-meili-wingsuit.webp)](demos/xhs-meili-wingsuit.mp4) |
+| [![Single-File HTML Racer · Boosting down a neon track](demos/xhs-html-racing.webp)](demos/xhs-html-racing.mp4) | [![Meili Snow Mountain · Wingsuit gliding past snow peaks](demos/xhs-meili-wingsuit.webp)](demos/xhs-meili-wingsuit.mp4) |
 
-| [历史帆船](#case-xhs-historical-sailboat) · 帆索与海面倒影 | [Slopwater](#case-slopwater) · 潜艇穿过珊瑚和鱼群 |
+| [Historical Sailboat](#case-xhs-historical-sailboat) · Rigging, sails, and ocean reflections | [Slopwater](#case-slopwater) · Piloting a sub through coral and fish |
 | :---: | :---: |
-| [![历史帆船 · 帆索与海面倒影](demos/xhs-historical-sailboat.webp)](demos/xhs-historical-sailboat.mp4) | [![Slopwater · 潜艇穿过珊瑚和鱼群](demos/slopwater.webp)](demos/slopwater.mp4) |
+| [![Historical Sailboat · Rigging, sails, and ocean reflections](demos/xhs-historical-sailboat.webp)](demos/xhs-historical-sailboat.mp4) | [![Slopwater · Piloting a sub through coral and fish](demos/slopwater.webp)](demos/slopwater.mp4) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
 <a name="preview-games"></a>
 
-### 游戏与叙事
+### Games & Narrative
 
-| [Duskward](docs/cases-featured.md#case-duskward) · 镜骑士对决中的光环与剑光 | [Rage Room](docs/cases-featured.md#case-rage-room) · 穿过涂满喷漆的公寓 |
+| [Duskward](docs/cases-featured.md#case-duskward) · A ring of light forms during the Mirror Knight duel | [Rage Room](docs/cases-featured.md#case-rage-room) · A tour of the spray-painted apartment |
 | :---: | :---: |
-| [![Duskward · 镜骑士对决中的光环与剑光](demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/) | [![Rage Room · 穿过涂满喷漆的公寓](demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm) |
+| [![Duskward · A ring of light forms during the Mirror Knight duel](demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/) | [![Rage Room · A tour of the spray-painted apartment](demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm) |
 
-| [云上活字局](docs/cases-featured.md#case-skybound-press) · 踩着梨木活字收集墨滴 | [Asterwind Online](docs/cases-featured.md#case-asterwind) · 切换五种职业查看造型与技能 |
+| [Skybound Press (云上活字局)](docs/cases-featured.md#case-skybound-press) · Collect ink drops on wooden type blocks | [Asterwind Online](docs/cases-featured.md#case-asterwind) · Compare five classes and their abilities |
 | :---: | :---: |
-| [![云上活字局 · 踩着梨木活字收集墨滴](demos/skybound-press.webp)](demos/skybound-press.mp4) | [![Asterwind Online · 切换五种职业查看造型与技能](demos/asterwind.webp)](demos/asterwind.mp4) |
+| [![Skybound Press (云上活字局) · Collect ink drops on wooden type blocks](demos/skybound-press.webp)](demos/skybound-press.mp4) | [![Asterwind Online · Compare five classes and their abilities](demos/asterwind.webp)](demos/asterwind.mp4) |
 
-| [爱迪生大宅 3D](docs/cases-featured.md#case-edison-mansion) · 上下对照重制版与 3D 大宅 | [Infinite Walk](docs/cases-featured.md#case-infinite-walk) · 红伞穿过错视楼梯，城市缩成地图 |
+| [Day of the Tentacle 3D · Edison Mansion](docs/cases-featured.md#case-edison-mansion) · Compare the remastered mansion with its 3D counterpart | [Infinite Walk](docs/cases-featured.md#case-infinite-walk) · Impossible stairs unfold into a map |
 | :---: | :---: |
-| [![爱迪生大宅 3D · 上下对照重制版与 3D 大宅](demos/edison-mansion.webp)](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4) | [![Infinite Walk · 红伞穿过错视楼梯，城市缩成地图](demos/infinite-walk.webp)](https://codexarcade.com/assets/previews/infinite-walk-story.mp4) |
+| [![Day of the Tentacle 3D · Edison Mansion · Compare the remastered mansion with its 3D counterpart](demos/edison-mansion.webp)](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/media/Edison-Mansion-Comparison.mp4) | [![Infinite Walk · Impossible stairs unfold into a map](demos/infinite-walk.webp)](https://codexarcade.com/assets/previews/infinite-walk-story.mp4) |
 
-| [Crossfall](docs/cases-featured.md#case-crossfall) · 从黄昏广场打到沙城 | [Crush It All](docs/cases-featured.md#case-crush) · 液压机把跑车压成薄片 |
+| [Crossfall](docs/cases-featured.md#case-crossfall) · From dusk plaza to desert fort | [Crush It All](docs/cases-featured.md#case-crush) · Flattening a sports car under a press |
 | :---: | :---: |
-| [![Crossfall · 从黄昏广场打到沙城](demos/crossfall.webp)](https://raw.githubusercontent.com/jinkgames/crossfall/main/play/Crossfall.mp4) | [![Crush It All · 液压机把跑车压成薄片](demos/crush.webp)](demos/crush.mp4) |
+| [![Crossfall · From dusk plaza to desert fort](demos/crossfall.webp)](https://raw.githubusercontent.com/jinkgames/crossfall/main/play/Crossfall.mp4) | [![Crush It All · Flattening a sports car under a press](demos/crush.webp)](demos/crush.mp4) |
 
-| [Starglade](docs/cases-featured.md#case-starglade) · 同一角色切换三套造型 | [Les Catalan Rooms](docs/cases-featured.md#case-catalan) · 外婆家的圣诞夜录像 |
+| [Starglade](docs/cases-featured.md#case-starglade) · Three skins and worlds for one hero | [Les Catalan Rooms](docs/cases-featured.md#case-catalan) · Grandma's Christmas Eve VHS tape |
 | :---: | :---: |
-| [![Starglade · 同一角色切换三套造型](demos/starglade.webp)](demos/starglade.mp4) | [![Les Catalan Rooms · 外婆家的圣诞夜录像](demos/catalan.webp)](demos/catalan.mp4) |
+| [![Starglade · Three skins and worlds for one hero](demos/starglade.webp)](demos/starglade.mp4) | [![Les Catalan Rooms · Grandma's Christmas Eve VHS tape](demos/catalan.webp)](demos/catalan.mp4) |
 
-| [Mossmere](docs/cases-collection.md#case-mossmere) · 云鲸飞过微缩小镇 | [一村灯火](docs/cases-collection.md#case-village-lights) · 林家村从秋日走入冬夜 |
+| [Mossmere](docs/cases-collection.md#case-mossmere) · Cloud whales gliding over a miniature town | [Village Lights](docs/cases-collection.md#case-village-lights) · Lin Village from autumn into winter night |
 | :---: | :---: |
-| [![Mossmere · 云鲸飞过微缩小镇](demos/mossmere.webp)](https://raw.githubusercontent.com/emollick/mossmere/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-sky-and-interiors.mp4) | [![一村灯火 · 林家村从秋日走入冬夜](demos/village-lights.webp)](https://github.com/ki123-gif/a-game/blob/main/%E4%B8%80%E6%9D%91%E7%81%AF%E7%81%AB-%E9%A2%84%E5%91%8A%E7%89%87.mp4) |
+| [![Mossmere · Cloud whales gliding over a miniature town](demos/mossmere.webp)](https://raw.githubusercontent.com/emollick/mossmere/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-sky-and-interiors.mp4) | [![Village Lights · Lin Village from autumn into winter night](demos/village-lights.webp)](https://github.com/ki123-gif/a-game/blob/main/%E4%B8%80%E6%9D%91%E7%81%AF%E7%81%AB-%E9%A2%84%E5%91%8A%E7%89%87.mp4) |
 
-| [Mothlight](#case-mothlight) · 月夜里的平台跳跃 | [影子搭档](#case-shadow-partner) · 白猫与影子同步解谜 |
+| [Mothlight](#case-mothlight) · Moonlit browser platformer | [Shadow Partner](#case-shadow-partner) · White cat & delayed shadow puzzles |
 | :---: | :---: |
-| [![Mothlight · 月夜里的平台跳跃](demos/mothlight.webp)](demos/mothlight.mp4) | [![影子搭档 · 白猫与影子同步解谜](demos/shadow-partner.webp)](demos/shadow-partner.mp4) |
+| [![Mothlight · Moonlit browser platformer](demos/mothlight.webp)](demos/mothlight.mp4) | [![Shadow Partner · White cat & delayed shadow puzzles](demos/shadow-partner.webp)](demos/shadow-partner.mp4) |
 
-| [Hollow Wake 2.0](docs/cases-collection.md#case-hollow-wake) · 昏暗太空舱里的探索 | [Cinder Choir](docs/cases-collection.md#case-cinder-choir) · 落地冲击与残留的焦痕 |
+| [Hollow Wake 2.0](docs/cases-collection.md#case-hollow-wake) · Exploring a dimly lit space cabin | [Cinder Choir](docs/cases-collection.md#case-cinder-choir) · Ground-slam shockwaves & scorch marks |
 | :---: | :---: |
-| [![Hollow Wake 2.0 · 昏暗太空舱里的探索](demos/hollow-wake.webp)](demos/hollow-wake.mp4) | [![Cinder Choir · 落地冲击与残留的焦痕](demos/cinder-choir.webp)](demos/cinder-choir.mp4) |
+| [![Hollow Wake 2.0 · Exploring a dimly lit space cabin](demos/hollow-wake.webp)](demos/hollow-wake.mp4) | [![Cinder Choir · Ground-slam shockwaves & scorch marks](demos/cinder-choir.webp)](demos/cinder-choir.mp4) |
 
-| [Ashen Vow](docs/cases-collection.md#case-ashen-vow) · 庭院中的火圈与腾跃 | [成龙历险记](#case-xhs-jackie-chan-adventures) · 3D 同人游戏的动作与特效 |
+| [Ashen Vow](docs/cases-collection.md#case-ashen-vow) · Fire rings & acrobatics in a courtyard | [Jackie Chan Adventures 3D](#case-xhs-jackie-chan-adventures) · Talisman VFX & fan-game combat |
 | :---: | :---: |
-| [![Ashen Vow · 庭院中的火圈与腾跃](demos/ashen-vow.webp)](https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow-run.mp4) | [![成龙历险记 · 3D 同人游戏的动作与特效](demos/xhs-jackie-chan-adventures.webp)](demos/xhs-jackie-chan-adventures.mp4) |
+| [![Ashen Vow · Fire rings & acrobatics in a courtyard](demos/ashen-vow.webp)](https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow-run.mp4) | [![Jackie Chan Adventures 3D · Talisman VFX & fan-game combat](demos/xhs-jackie-chan-adventures.webp)](demos/xhs-jackie-chan-adventures.mp4) |
 
-| [向阳街](#case-xhs-xiangyang-street) · 从街边走进小卖部 | [十款浏览器游戏](#case-xhs-ten-browser-games) · 从回声旅馆到翻滚急件 |
+| [Xiangyang Street](#case-xhs-xiangyang-street) · Walking from the alley into a corner shop | [Ten Browser Games](#case-xhs-ten-browser-games) · From Echo Inn to phone-controlled delivery |
 | :---: | :---: |
-| [![向阳街 · 从街边走进小卖部](demos/xhs-xiangyang-street.webp)](demos/xhs-xiangyang-street.mp4) | [![十款浏览器游戏 · 从回声旅馆到翻滚急件](demos/xhs-ten-browser-games.webp)](demos/xhs-ten-browser-games.mp4) |
+| [![Xiangyang Street · Walking from the alley into a corner shop](demos/xhs-xiangyang-street.webp)](demos/xhs-xiangyang-street.mp4) | [![Ten Browser Games · From Echo Inn to phone-controlled delivery](demos/xhs-ten-browser-games.webp)](demos/xhs-ten-browser-games.mp4) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
 <a name="preview-interactive"></a>
 
-### 交互与创作
+### Interactive & Creative
 
-| [Open House](docs/cases-featured.md#case-open-house) · 从客厅穿过厨房走到露台 | [Handcraft](docs/cases-featured.md#case-handcraft) · 手指握紧提手，手腕随重量下沉 |
+| [Open House](docs/cases-featured.md#case-open-house) · From the living room through the kitchen to the deck | [Handcraft](docs/cases-featured.md#case-handcraft) · Fingers close and the wrist yields under load |
 | :---: | :---: |
-| [![Open House · 从客厅穿过厨房走到露台](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · 手指握紧提手，手腕随重量下沉](demos/handcraft.webp)](demos/handcraft.mp4) |
+| [![Open House · From the living room through the kitchen to the deck](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · Fingers close and the wrist yields under load](demos/handcraft.webp)](demos/handcraft.mp4) |
 
-| [Open Grand](docs/cases-featured.md#case-open-grand) · 看琴槌击弦和音板振动 | [Meridian](docs/cases-featured.md#case-meridian) · 玻璃穹顶下的机械地球 |
+| [Open Grand](docs/cases-featured.md#case-open-grand) · Piano hammers & vibrating soundboard | [Meridian](docs/cases-featured.md#case-meridian) · Clockwork Earth under a glass dome |
 | :---: | :---: |
-| [![Open Grand · 看琴槌击弦和音板振动](demos/open-grand.webp)](demos/open-grand.mp4) | [![Meridian · 玻璃穹顶下的机械地球](demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4) |
+| [![Open Grand · Piano hammers & vibrating soundboard](demos/open-grand.webp)](demos/open-grand.mp4) | [![Meridian · Clockwork Earth under a glass dome](demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4) |
 
-| [Pelagia](docs/cases-collection.md#case-pelagia) · 让发光水母跟随鼠标游动 | [一日陶坊](docs/cases-collection.md#case-kiln) · 陶轮上的器型与釉色 |
+| [Pelagia](docs/cases-collection.md#case-pelagia) · Glowing jellyfish following your cursor | [Kiln Studio](docs/cases-collection.md#case-kiln) · Wheel-thrown pottery shapes & glazes |
 | :---: | :---: |
-| [![Pelagia · 让发光水母跟随鼠标游动](demos/pelagia.webp)](demos/pelagia.mp4) | [![一日陶坊 · 陶轮上的器型与釉色](demos/kiln.webp)](demos/kiln.mp4) |
+| [![Pelagia · Glowing jellyfish following your cursor](demos/pelagia.webp)](demos/pelagia.mp4) | [![Kiln Studio · Wheel-thrown pottery shapes & glazes](demos/kiln.webp)](demos/kiln.mp4) |
 
-| [TreeGen Studio](docs/cases-collection.md#case-treegen) · 同一种橡树的不同树冠 | [Cloud Lab](docs/cases-collection.md#case-cloud-lab) · 穿过光照变化的云层 |
+| [TreeGen Studio](docs/cases-collection.md#case-treegen) · Procedural oak canopies from fresh seeds | [Cloud Lab](docs/cases-collection.md#case-cloud-lab) · Flying through dynamically lit clouds |
 | :---: | :---: |
-| [![TreeGen Studio · 同一种橡树的不同树冠](demos/treegen.webp)](demos/treegen.mp4) | [![Cloud Lab · 穿过光照变化的云层](demos/cloud-lab.webp)](https://cloud-lab-lovis.vercel.app/film.mp4) |
+| [![TreeGen Studio · Procedural oak canopies from fresh seeds](demos/treegen.webp)](demos/treegen.mp4) | [![Cloud Lab · Flying through dynamically lit clouds](demos/cloud-lab.webp)](https://cloud-lab-lovis.vercel.app/film.mp4) |
 
-| [Fuzz Jam](#case-xhs-fuzz-jam) · 毛球乐队的节奏编排 | [茜·蝶引月華](docs/cases-collection.md#case-akane) · 视线随蝴蝶移动 |
+| [Fuzz Jam](#case-xhs-fuzz-jam) · Rhythm sequencer with fuzzy bandmates | [Akane · 蝶引月華](docs/cases-collection.md#case-akane) · Eyes tracking a fluttering butterfly |
 | :---: | :---: |
-| [![Fuzz Jam · 毛球乐队的节奏编排](demos/xhs-fuzz-jam.webp)](demos/xhs-fuzz-jam.mp4) | [![茜·蝶引月華 · 视线随蝴蝶移动](demos/akane.webp)](demos/akane.mp4) |
+| [![Fuzz Jam · Rhythm sequencer with fuzzy bandmates](demos/xhs-fuzz-jam.webp)](demos/xhs-fuzz-jam.mp4) | [![Akane · 蝶引月華 · Eyes tracking a fluttering butterfly](demos/akane.webp)](demos/akane.mp4) |
 
 Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astra-akane](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
 
-| [灯塔下的五层堡垒](#case-xhs-lighthouse-fortress) · 从海岛深入地下 | [墨落成山](#case-open-shanshui) · 山峦切换四种画风 |
+| [Five-Story Lighthouse Fortress](#case-xhs-lighthouse-fortress) · Descending from island to subway | [OpenShanshui](#case-open-shanshui) · Mountains switching across four ink styles |
 | :---: | :---: |
-| [![灯塔下的五层堡垒 · 从海岛深入地下](demos/xhs-lighthouse-fortress.webp)](demos/xhs-lighthouse-fortress.mp4) | [![墨落成山 · 山峦切换四种画风](demos/open-shanshui.webp)](demos/open-shanshui.mp4) |
+| [![Five-Story Lighthouse Fortress · Descending from island to subway](demos/xhs-lighthouse-fortress.webp)](demos/xhs-lighthouse-fortress.mp4) | [![OpenShanshui · Mountains switching across four ink styles](demos/open-shanshui.webp)](demos/open-shanshui.mp4) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
 <a name="preview-films"></a>
 
-### 代码与短片
+### Code & Short Films
 
-| [圣家堂](docs/cases-collection.md#case-sagrada) · 塔顶十字架缓缓就位 | [江城子·密州出猎](docs/cases-collection.md#case-mizhou) · 从俯瞰切到随骑 |
+| [Sagrada Família](docs/cases-collection.md#case-sagrada) · Lowering the central tower cross | [Mizhou Ride](docs/cases-collection.md#case-mizhou) · Cutting from aerial view to horseback |
 | :---: | :---: |
-| [![圣家堂 · 塔顶十字架缓缓就位](demos/sagrada.webp)](https://sagrada.krish.sh/watch?frame=2314) | [![江城子·密州出猎 · 从俯瞰切到随骑](demos/mizhou.webp)](demos/mizhou.mp4) |
+| [![Sagrada Família · Lowering the central tower cross](demos/sagrada.webp)](https://sagrada.krish.sh/watch?frame=2314) | [![Mizhou Ride · Cutting from aerial view to horseback](demos/mizhou.webp)](demos/mizhou.mp4) |
 
-| [春日动画](#case-spring-animation) · 用代码串起日漫风春景 | [纸间星旅](#case-xhs-paper-stars) · 狐狸穿过立体绘本 |
+| [Spring Animation](#case-spring-animation) · Anime-style spring vignettes in code | [Paper Stars](#case-xhs-paper-stars) · A fox crossing a pop-up storybook |
 | :---: | :---: |
-| [![春日动画 · 用代码串起日漫风春景](demos/spring-animation.webp)](demos/spring-animation.mp4) | [![纸间星旅 · 狐狸穿过立体绘本](demos/xhs-paper-stars.webp)](demos/xhs-paper-stars.mp4) |
+| [![Spring Animation · Anime-style spring vignettes in code](demos/spring-animation.webp)](demos/spring-animation.mp4) | [![Paper Stars · A fox crossing a pop-up storybook](demos/xhs-paper-stars.webp)](demos/xhs-paper-stars.mp4) |
 
-| [C++ 动画风格库](docs/cases-collection.md#case-cpp-styles-113) · 第 113 号样片 | [Zero Likes](docs/cases-collection.md#case-zero-likes) · 鹈鹕骑车的局部形变 |
+| [C++ Animation Style Library](docs/cases-collection.md#case-cpp-styles-113) · Sample #113 | [Zero Likes](docs/cases-collection.md#case-zero-likes) · Local mesh warp of a cycling pelican |
 | :---: | :---: |
-| [![C++ 动画风格库 · 第 113 号样片](demos/cpp-styles-113.webp)](https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/skills/code-to-video-cpp/library/previews/113.mp4) | [![Zero Likes · 鹈鹕骑车的局部形变](demos/zero-likes.webp)](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#2d-animated-ai-mega-slop) |
+| [![C++ Animation Style Library · Sample #113](demos/cpp-styles-113.webp)](https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/skills/code-to-video-cpp/library/previews/113.mp4) | [![Zero Likes · Local mesh warp of a cycling pelican](demos/zero-likes.webp)](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#2d-animated-ai-mega-slop) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
 <a name="preview-science"></a>
 
-### 科学与实验
+### Science & Experiments
 
-| [BX3D · River Fork](docs/cases-featured.md#case-bx3d) · 在 NES 上绕过河岸山坡 | [Press It All](docs/cases-featured.md#case-crush) · 慢看液压板下的玻璃碎裂 |
+| [BX3D · River Fork](docs/cases-featured.md#case-bx3d) · Rounding a hillside on the NES | [Press It All](docs/cases-featured.md#case-crush) · Glass shatters under the press in slow motion |
 | :---: | :---: |
-| [![BX3D · River Fork · 在 NES 上绕过河岸山坡](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · 慢看液压板下的玻璃碎裂](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
+| [![BX3D · River Fork · Rounding a hillside on the NES](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · Glass shatters under the press in slow motion](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
 
-| [LightCone](docs/cases-featured.md#case-lightcone) · 回看湖边的第二个清晨 | [Opensky](docs/cases-featured.md#case-opensky) · 用语音核对相机评论 |
+| [LightCone](docs/cases-featured.md#case-lightcone) · Replaying a second dawn by the lake | [Opensky](docs/cases-featured.md#case-opensky) · Voice assistant fact-checking camera reviews |
 | :---: | :---: |
-| [![LightCone · 回看湖边的第二个清晨](demos/lightcone.webp)](demos/lightcone.mp4) | [![Opensky · 用语音核对相机评论](demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4) |
+| [![LightCone · Replaying a second dawn by the lake](demos/lightcone.webp)](demos/lightcone.mp4) | [![Opensky · Voice assistant fact-checking camera reviews](demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4) |
 
-| [安提基特拉机械](docs/cases-collection.md#case-antikythera) · 十九年月相与齿轮分解 | [Strata](#case-strata) · 从微观尺度拉远到数据中心 |
+| [Antikythera Mechanism](docs/cases-collection.md#case-antikythera) · 19-year lunar cycle & exploded gears | [Strata](#case-strata) · Continuous zoom from proton to data center |
 | :---: | :---: |
-| [![安提基特拉机械 · 十九年月相与齿轮分解](demos/antikythera.webp)](demos/antikythera.mp4) | [![Strata · 从微观尺度拉远到数据中心](demos/strata.webp)](demos/strata.mp4) |
+| [![Antikythera Mechanism · 19-year lunar cycle & exploded gears](demos/antikythera.webp)](demos/antikythera.mp4) | [![Strata · Continuous zoom from proton to data center](demos/strata.webp)](demos/strata.mp4) |
 
-| [EVO-RUA](docs/cases-collection.md#case-evo-rua) · 双臂机器人分拣传送带物品 | [Bang 猜想](docs/cases-collection.md#case-bang-planks) · 三条平行带覆盖椭圆 |
+| [EVO-RUA](docs/cases-collection.md#case-evo-rua) · Bimanual robot sorting off a conveyor | [Bang's Plank Problem](docs/cases-collection.md#case-bang-planks) · Three parallel strips covering an ellipse |
 | :---: | :---: |
-| [![EVO-RUA · 双臂机器人分拣传送带物品](demos/evo-rua.webp)](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4) | [![Bang 猜想 · 三条平行带覆盖椭圆](demos/bang-planks.webp)](demos/bang-planks.mp4) |
+| [![EVO-RUA · Bimanual robot sorting off a conveyor](demos/evo-rua.webp)](https://raw.githubusercontent.com/Ru-hulu/EVO-RUA/stable/docs/media/match_and_pick_from_conveyor.mp4) | [![Bang's Plank Problem · Three parallel strips covering an ellipse](demos/bang-planks.webp)](demos/bang-planks.mp4) |
 
-| [最小模数](docs/cases-collection.md#case-minimum-modulus) · 枚举三十五种取法 | [Sheehan 特例](docs/cases-collection.md#case-sheehan-k5) · 完全图的十二条回路 |
+| [Minimum Modulus](docs/cases-collection.md#case-minimum-modulus) · Enumerating all 35 combinations | [Sheehan's Conjecture (K₅)](docs/cases-collection.md#case-sheehan-k5) · All 12 Hamiltonian cycles of K₅ |
 | :---: | :---: |
-| [![最小模数 · 枚举三十五种取法](demos/minimum-modulus.webp)](demos/minimum-modulus.mp4) | [![Sheehan 特例 · 完全图的十二条回路](demos/sheehan-k5.webp)](demos/sheehan-k5.mp4) |
+| [![Minimum Modulus · Enumerating all 35 combinations](demos/minimum-modulus.webp)](demos/minimum-modulus.mp4) | [![Sheehan's Conjecture · All 12 Hamiltonian cycles of K5](demos/sheehan-k5.webp)](demos/sheehan-k5.mp4) |
 
-[回到动图目录](#gallery)
+[Back to Gallery](#gallery)
 
-## 精选案例集（37 例）
+## Featured Showcase (37 Cases)
 
-[城市、风景与建筑 6](docs/cases-featured.md#places) · [驾驶、飞行与探险 6](docs/cases-featured.md#flight) · [游戏与叙事 15](docs/cases-featured.md#games) · [交互建模与光影 5](docs/cases-featured.md#interactive) · [代码短片 2](docs/cases-featured.md#film) · [智能体与数学研究 3](docs/cases-featured.md#research)
+[Cities, Landscapes & Architecture 6](docs/cases-featured.md#places) · [Driving, Flight & Expeditions 6](docs/cases-featured.md#flight) · [Games & Narrative 15](docs/cases-featured.md#games) · [Interactive 3D & Shaders 5](docs/cases-featured.md#interactive) · [Code-Driven Film 2](docs/cases-featured.md#film) · [Agents & Math Research 3](docs/cases-featured.md#research)
 
-[森语旅人](docs/cases-featured.md#case-whisperwood) · [十米之外](docs/cases-featured.md#case-beyond-ten-metres) · [《流浪地球 2》太空电梯](docs/cases-featured.md#case-space-elevator) · [从参考视频到 Unity 角色扮演原型](docs/cases-featured.md#case-unity-rpg)
+[Whisperwood Travelers](docs/cases-featured.md#case-whisperwood) · [Beyond Ten Metres](docs/cases-featured.md#case-beyond-ten-metres) · [The Wandering Earth II · Space Elevator](docs/cases-featured.md#case-space-elevator) · [From Reference Video to Unity RPG](docs/cases-featured.md#case-unity-rpg)
 
-[Wildheart 变身冒险](docs/cases-featured.md#case-wildheart) · [XCM Ink 水墨转场](docs/cases-featured.md#case-xcm-ink) · [查看全部 37 例](docs/cases-featured.md) · [悟空的 44 个部件如何组装](docs/cases-featured.md#case-wukong) · [用 Astra 证明动机上同调主定理](docs/cases-featured.md#case-pullbacks)
+[Wildheart Shapeshifting Adventure](docs/cases-featured.md#case-wildheart) · [XCM Ink Brush Transition](docs/cases-featured.md#case-xcm-ink) · [Browse All 37 Cases](docs/cases-featured.md) · [How Wukong's 44 Parts Assemble](docs/cases-featured.md#case-wukong) · [Proving the Main Theorem in Motivic Cohomology](docs/cases-featured.md#case-pullbacks)
 
-## 扩展案例合集（52 例）
+## Extended Casebook (52 Cases)
 
-[城市与校园漫游 13](docs/cases-collection.md#places) · [游戏与驾驶 13](docs/cases-collection.md#games) · [交互建模与光影 8](docs/cases-collection.md#interactive) · [短片与音视频处理 14](docs/cases-collection.md#film) · [数学与机器人实验 4](docs/cases-collection.md#research)
+[Cities & Campus Walks 13](docs/cases-collection.md#places) · [Games & Driving 13](docs/cases-collection.md#games) · [Interactive 3D & Lighting 8](docs/cases-collection.md#interactive) · [Short Films & AV Processing 14](docs/cases-collection.md#film) · [Math & Robotics 4](docs/cases-collection.md#research)
 
-推荐上手试玩：[Le Pli（按 F 折叠街道）](https://reivorien.github.io/le-pli/) · [Pelagia（按 M 开启声音交互）](https://pelagia.caseyjhand.com/)
+Jump right in: [Le Pli (press F to fold Paris)](https://reivorien.github.io/le-pli/) · [Pelagia (press M for spatial audio)](https://pelagia.caseyjhand.com/)
 
-[查看全部 52 个案例及视频](docs/cases-collection.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
+[Browse All 52 Cases & Videos](docs/cases-collection.md) · [Koenji Station 100-Year Time-Shift Demo](demos/koenji.mp4) · [Afterlight Stained-Glass Pool Breakdown](#afterlight)
 
 <a name="community-picks"></a>
 
-## 社区精选实作
+## Community Picks
 
-| 作品 | 演示视频 | 亮点与链接 |
+| Project | Demo Video | Highlights & Links |
 | --- | --- | --- |
-| <a name="case-open-shanshui"></a>**《墨落成山》** · Flowith | [8 秒实录](demos/open-shanshui.mp4) | 按 F 进入自由飞行，按 1–4 切换水墨、青绿、泼彩和夜景四种画风。同一套场景既能在 Three.js 实时运行，也能用 Blender 渲染，由 Astra 与 Claude Opus 协作完成，Nano Banana 3 提供绘画素材。[在线体验](https://flowith-ai.github.io/OpenShanshui/examples/web/) · [源码与制作流程](https://github.com/flowith-ai/OpenShanshui) |
-| <a name="case-shadow-partner"></a>**《影子搭档》** · 追寻 | [第一关通关实录](demos/shadow-partner.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1eaf7f000000000c00f8a1) | 白猫进入日门时，延迟三步的影子需要刚好踩在月台上。作者与 GPT‑6.3 Astra 边试玩边迭代出的五款小游戏之一。[在线试玩](https://zhuixunzhe.github.io/ai-playground/echo/) · [五款游戏源码](https://github.com/ZhuiXunzhe/ai-playground) |
-| **霓虹高架跑酷** · 阳阳 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ca4e4000000001203bacd) | 冲上倾斜高架时镜头随之侧翻，角色拖出蓝色尾迹。用 GPT‑6.3 Astra + Three.js 约 19 分钟搭出原型，全程无外部素材，原帖附有提示词。 |
-| <a name="case-xhs-xiangyang-street"></a>**向阳街** · 程大可（AI版） | [6 秒原帖片段](demos/xhs-xiangyang-street.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1d6ac0000000001203d1e7) | 从跳房子格子走进小卖部，还能找到五毛一局的街机。基于同一套 WebGL 场景分别录制了网页操作与特写镜头，原帖整理了提示词和迭代过程。 |
-| **河口湖旅行照变成 3D 场景** · 超大杯芒果冰 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1e129b000000000f02ad19) | 同一处湖景可自由切换季节、时间与天气。把旧照片交给 Astra 在 Blender 里搭景，再通过多子代理反复检查穿帮并优化，评论区附有提示词。 |
-| <a name="case-koenji"></a><a name="koenji"></a>**日本高圆寺站台** · norio | [百年切换实录](demos/koenji.mp4) · [小红书原视频 · 0:08 起](https://www.xiaohongshu.com/explore/6b1d6ef6000000000902f915) | 按 T 从 2026 年的夕阳站台一键切到 2126 年，同一排贩卖机与屏蔽门被绿植吞没。使用 GPT‑6.3 Astra（max）不到 40 分钟做出原型。[网页漫游](https://norio.github.io/tokyo-platform/) · [MIT 源码](https://github.com/norio/tokyo-platform) |
-| **《秦皇岛》纯代码 MV** | [小红书原片 · 1:10 起，建议开声音](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) | 小号响起时，海浪、运镜和光线同步推进。由 Astra 分析前奏后用 Three.js 与 GLSL 写出灯塔和海浪，作者微调了两轮着色器，导出规格达 4K / 60 fps。 |
-| **《最后一羽》** | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cf5e00000000029010e0f) | 沿红瓦屋顶跑跳，按住空格滑翔，跟着金鸟飞向钟楼。Astra 调用本地 Blender 约半小时搭出初版，人物动作帧同样由模型直接生成。 |
-| <a name="case-xhs-lighthouse-fortress"></a>**灯塔下的五层堡垒** · Missmo | [6 秒原帖片段](demos/xhs-lighthouse-fortress.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1dc80a000000001600a939) | 从海岛灯塔乘电梯直下温室与图书馆，最底层还藏着海底地铁。纯代码重做原有场景的材质和光影，未依赖 Blender 或现成 3D 模型。 |
-| **SOLARIS PRESSING 黑胶唱机** · 硅星人 | [小红书原视频 · 对比 0:28 和 0:36](https://www.xiaohongshu.com/explore/6b1d0ce2000000002a00d4f5) | 同一张荧光绿唱片在复古唱片目录与电子派对海报风格间切换。支持拖动唱针、调节转速，还能在蓝图模式下拆解唱机结构。 |
-| **《口袋合成器》** | [小红书原视频 · 建议开声音](https://www.xiaohongshu.com/explore/6b1d29d0000000000401d3d7) | 小球弹过 12 个组件，每次碰撞同步触发动效与声音。用 Astra 做出的 12 秒无缝循环，原帖评论区公开了提示词。 |
+| <a name="case-open-shanshui"></a>**OpenShanshui (墨落成山)** · Flowith | [8s capture](demos/open-shanshui.mp4) | Press F for free flight and keys 1–4 to switch between ink wash, blue-green landscape, splash-ink, and night modes. The same scene runs live in Three.js and renders in Blender; built with Astra + Claude Opus and painted assets from Nano Banana 3. [Live Demo](https://flowith-ai.github.io/OpenShanshui/examples/web/) · [Source & Workflow](https://github.com/flowith-ai/OpenShanshui) |
+| <a name="case-shadow-partner"></a>**Shadow Partner (影子搭档)** · 追寻 | [Level 1 clear](demos/shadow-partner.mp4) · [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1eaf7f000000000c00f8a1) | As the white cat steps through the sun gate, its three-step-delayed shadow must land squarely on the moon platform. One of five mini-games built interactively with GPT‑6.3 Astra. [Play Online](https://zhuixunzhe.github.io/ai-playground/echo/) · [Source for All 5 Games](https://github.com/ZhuiXunzhe/ai-playground) |
+| **Neon Overpass Parkour (霓虹高架跑酷)** · 阳阳 | [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1ca4e4000000001203bacd) | The camera banks into the turn as you race up a tilted neon overpass leaving a blue trail. Built in ~19 minutes with GPT‑6.3 Astra and Three.js using zero external assets; prompt included in the original post. |
+| <a name="case-xhs-xiangyang-street"></a>**Xiangyang Street (向阳街)** · 程大可（AI版） | [6s clip](demos/xhs-xiangyang-street.mp4) · [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1d6ac0000000001203d1e7) | Walk from hopscotch chalk lines into a nostalgic neighborhood corner shop with a coin-op arcade cabinet. Both the browser playthrough and close-up renders come from the same WebGL scene, with prompts and iteration notes shared in the post. |
+| **Lake Kawaguchi Photo to 3D Scene (河口湖旅行照变成 3D 场景)** · 超大杯芒果冰 | [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1e129b000000000f02ad19) | Toggle seasons, time of day, and weather across the same lakeside view. Turned an old travel photo into a Blender scene with Astra, using sub-agents to inspect and fix visual glitches across iterations; prompt in comments. |
+| <a name="case-koenji"></a><a name="koenji"></a>**Koenji Station (日本高圆寺站台)** · norio | [100-year shift capture](demos/koenji.mp4) · [Xiaohongshu video (from 0:08)](https://www.xiaohongshu.com/explore/6b1d6ef6000000000902f915) | Press T to jump from a 2026 sunset train platform to 2126, watching the exact same vending machines and platform gates get reclaimed by greenery. Prototype built in under 40 minutes with GPT‑6.3 Astra (max). [Walk Around](https://norio.github.io/tokyo-platform/) · [MIT Source](https://github.com/norio/tokyo-platform) |
+| **Qinhuangdao Code-Only Music Video (《秦皇岛》纯代码 MV)** | [Xiaohongshu video (from 1:10, sound on)](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) | When the trumpet kicks in, ocean waves, camera motion, and lighting surge in sync. Astra analyzed the intro and coded the lighthouse and sea in Three.js + GLSL, followed by two rounds of shader tuning and a 4K / 60 fps export. |
+| **The Last Feather (《最后一羽》)** | [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1cf5e00000000029010e0f) | Leap across red-tiled roofs, hold Space to glide, and chase a golden bird toward the clock tower. Astra drove local Blender to build the first playable version in about half an hour, including model-generated character motion frames. |
+| <a name="case-xhs-lighthouse-fortress"></a>**Five-Story Lighthouse Fortress (灯塔下的五层堡垒)** · Missmo | [6s clip](demos/xhs-lighthouse-fortress.mp4) · [Xiaohongshu video](https://www.xiaohongshu.com/explore/6b1dc80a000000001600a939) | Ride an elevator down from an island lighthouse through a greenhouse and library all the way to an undersea metro station. Materials and lighting were rebuilt purely in code without Blender or premade 3D assets. |
+| **SOLARIS PRESSING Turntable (黑胶唱机)** · 硅星人 | [Xiaohongshu video (compare 0:28 & 0:36)](https://www.xiaohongshu.com/explore/6b1d0ce2000000002a00d4f5) | Watch a neon-green vinyl switch between a vintage record catalog look and an electronic club poster aesthetic. Drag the tonearm, adjust RPM, or open blueprint mode to inspect the deck internals. |
+| **Pocket Synth (《口袋合成器》)** | [Xiaohongshu video (sound on)](https://www.xiaohongshu.com/explore/6b1d29d0000000000401d3d7) | A bouncing ball ricochets across 12 modules, triggering tightly synced visuals and sound on every hit. Seamless 12-second loop built with Astra; prompt shared in the post comments. |
 
-小红书链接如在网页端打不开，用 App 打开或站内搜作品名即可。
+If a Xiaohongshu link doesn't load on desktop web, open it in the Xiaohongshu app or search the Chinese title inside the app.
 
 <a name="case-notes"></a>
 
-## 深度案例拆解
+## Deep Dives
 
-| 案例 | 方向 | 核心看点 | 类型 |
+| Case | Area | Standout Takeaway | Type |
 | --- | --- | --- | --- |
-| [《清明上河图》变成 Blender 三维场景](#cleanming-blender) | 3D / 代码生成视频 | 交付的是可自由换机位的完整三维场景，而不只是一段成片 | 社区实测 |
-| [从单机位视频估算网球三维轨迹](#tennis-3d) | 原生音视频理解 | 结合击球声与画面运动，输出俯视与侧视三维轨迹 | 官方演示 |
+| [Turning *Along the River During the Qingming Festival* into a Blender 3D Scene](#cleanming-blender) | 3D / Code-to-Video | Delivers a full multi-camera 3D scene rather than a single flat clip | Community Test |
+| [Estimating 3D Tennis Trajectories from a Single Camera](#tennis-3d) | Native Audio-Video Understanding | Combines racket-hit audio with motion to reconstruct top-down and side-view paths | Official Demo |
 
 <a name="cleanming-blender"></a>
 
-### 《清明上河图》变成 Blender 三维场景
+### Turning *Along the River During the Qingming Festival* into a Blender 3D Scene
 
-**数字生命卡兹克 · 社区实测**
+**Khazix (数字生命卡兹克) · Community Test**
 
-- **成果：** 借助持续模式将画作重建为可多机位拍摄的 Blender 三维场景，并直接输出渲染视频。
-- **亮点：** 成品是可编辑的完整工程，随时能重摆机位、调整灯光，制作过程中通过补充提示词完成了多轮修正。
-- **参考思路：** 想做类似项目，建议先拿一小段街景跑通「搭场景 → 试渲染 → 检查 → 修正」的闭环。
-- **出处：** [作者成片](https://x.com/Khazix0918/status/2131535183144996911) · [制作说明](https://x.com/khazix0918/status/2131543712190837060) · [制作过程摘录](https://www.xiaoyuzhoufm.com/podcast/6b16364df94ceb32acee41d1)
+- **What was built:** Used persistent mode to reconstruct the classic scroll painting into an editable Blender 3D scene and render multi-angle flythrough video.
+- **Why it stands out:** The deliverable is a live 3D project where you can freely reposition cameras and relight the street, refined over multiple follow-up prompts.
+- **Workflow tip:** Start with a small street block to close the loop on *build scene -> test render -> inspect -> refine* before scaling up.
+- **Sources:** [Final Render](https://x.com/Khazix0918/status/2131535183144996911) · [Making-of Notes](https://x.com/khazix0918/status/2131543712190837060) · [Process Excerpt](https://www.xiaoyuzhoufm.com/podcast/6b16364df94ceb32acee41d1)
 
 <a name="tennis-3d"></a>
 
-### 从单机位视频估算网球三维轨迹
+### Estimating 3D Tennis Trajectories from a Single Camera
 
-**OpenAI · 官方演示**
+**OpenAI · Official Demo**
 
-- **成果：** 仅凭单机位视频推算网球飞行轨迹，给出俯视、侧视路径以及过网高度。
-- **亮点：** 同时融合击球声和画面运动，将击球瞬间与空间轨迹精准对齐。
-- **看点：** 直观展示了原生音视频联合理解能力，无需多机位也能反推出空间轨迹。
-- **出处：** [官方交互视频 · 切换透视、俯视和球路叠加](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)
+- **What was built:** Estimates the full 3D ball trajectory—including top-down path, side profile, and net clearance height—from a single camera angle.
+- **Why it stands out:** Fuses racket-strike audio directly with visual motion to align impact timing with spatial depth.
+- **Highlight:** Shows native joint audio-video reasoning recovering 3D space without multi-camera rigs.
+- **Source:** [Interactive Official Demo (toggle perspective, top-down, and ball overlay)](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)
 
-## 收录方向
+## Focus Areas
 
-主要收录代码生成视频、Blender / WebGL / GLSL、长任务编码、科研实验与原生音视频理解等方向的实战作品。
+This list tracks real projects built in code-to-video, Blender / WebGL / GLSL, long-horizon coding, scientific experiments, and native audio-video reasoning.
 
-## 网页游戏与创意前端
+## Web Games & Creative Frontends
 
-| 作品 | 入口 | 体验看点 |
+| Project | Links | What to Look For |
 | --- | --- | --- |
-| **Aftershock** · Matt Shumer · 网页沙盒游戏 | [浏览器试玩](https://www.spawn.co/@mattshumer/aftershock) · [首发演示视频](https://x.com/mattshumer_/status/2131474253505573013) | 建筑不是静态贴图背景，场景与物体会随玩家互动实时破坏与变化。由 GPT‑6.3 Astra 搭出初版后持续打磨迭代。 |
-| <a name="case-strata"></a>**Strata** · Thomas Ricouard · 交互 3D 前端 | [官方成片与提示词](https://developers.openai.com/showcase/strata) · [6 秒速览 · 2×](demos/strata.mp4) | 镜头从质子内部一路拉远到芯片、电路板、机柜与数据中心，对照页面里的四段提示词，能清楚看到不同尺度是如何无缝衔接成一镜到底的。 |
+| **Aftershock** · Matt Shumer · Web Sandbox Game | [Play in Browser](https://www.spawn.co/@mattshumer/aftershock) · [Launch Demo Video](https://x.com/mattshumer_/status/2131474253505573013) | Buildings aren't static backdrops—structures and props break and react live as you interact. Initial build generated with GPT‑6.3 Astra and continuously iterated since. |
+| <a name="case-strata"></a>**Strata** · Thomas Ricouard · Interactive 3D Frontend | [Official Film & Prompts](https://developers.openai.com/showcase/strata) · [6s Preview (2×)](demos/strata.mp4) | A continuous zoom pulling back from inside a proton to silicon, circuit boards, server racks, and an entire data center. Read the four prompts on the page to see how each scale transition is stitched together. |
 
-## 小红书实作精选
+## Xiaohongshu Highlights
 
-| 作品 | 体验 / 原帖 | 亮点 |
+| Project | Play / Source | Highlights |
 | --- | --- | --- |
-| <a name="case-beyond-the-blue"></a>**海上列车 · Beyond the Blue** · 菜菜菜狗 · 交互前端 | [在线乘车](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [代码](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) · [6 秒录屏](demos/beyond-the-blue.mp4) | Three.js / WebGL 2 打造的海景列车：按 F 离开车厢自由飞行，按 T 切换落日氛围，已开源完整代码。 |
-| <a name="case-xhs-html-racing"></a>**单文件 HTML 赛车** · Update.（开发版） · 网页游戏 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) · [6 秒原帖片段](demos/xhs-html-racing.mp4) | 包含氮气加速、超车特效和完整时速表，整个项目仅 39.5 KB，不到 10 分钟即可成型。 |
-| <a name="case-xhs-meili-wingsuit"></a>**梅里雪山翼装飞行** · jojoIsWho · 3D 游戏原型 | [小红书原帖](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) · [6 秒原帖片段](demos/xhs-meili-wingsuit.mp4) | 在 6.2 底模基础上用 6.3 持续模式接手，重点打磨了岩层质感与积雪光影。 |
+| <a name="case-beyond-the-blue"></a>**Beyond the Blue (海上列车)** · 菜菜菜狗 · Interactive Frontend | [Ride the Train](https://tofeeqaroos76-coder.github.io/beyond-the-blue/) · [Source](https://github.com/tofeeqaroos76-coder/beyond-the-blue) · [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1c7da20000000006025312) · [6s Capture](demos/beyond-the-blue.mp4) | Ocean train crafted in Three.js / WebGL 2: press F to step outside into free flight and T to shift into sunset lighting. Full source is open. |
+| <a name="case-xhs-html-racing"></a>**Single-File HTML Racer (单文件 HTML 赛车)** · Update.（开发版） · Web Game | [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1cec0b0000000013005d44) · [6s Clip](demos/xhs-html-racing.mp4) | Nitro boost, overtake effects, and a live speedometer packed into a 39.5 KB single file built in under 10 minutes. |
+| <a name="case-xhs-meili-wingsuit"></a>**Meili Snow Mountain Wingsuit (梅里雪山翼装飞行)** · jojoIsWho · 3D Game Prototype | [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1d3457000000000e0007ff) · [6s Clip](demos/xhs-meili-wingsuit.mp4) | Handed an earlier 6.2 base prototype to 6.3 persistent mode to upgrade rock strata detail and alpine snow lighting. |
 
-## 可直接在线体验
+## Playable Right Now
 
-| 作品 · 作者 | 体验与出处 | 亮点与玩法 |
+| Project · Creator | Live Link & Source | Highlights & Controls |
 | --- | --- | --- |
-| <a name="case-infinite-ascent"></a>Infinite Ascent · April Zhu（AI says） | [体验](https://april-zhu.com/infiniteascent) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d45a9000000001b029113) · [6 秒录屏](demos/infinite-ascent.mp4) | 绕古树拾级而上寻找发光雕像，支持切换雨雪和萤火虫氛围。场景、音效与配乐全部由纯代码生成，未用 Blender。 |
-| <a name="case-slopwater"></a>Slopwater · Theo | [体验](https://games.tslop.org/slopwater/) · [作者原帖](https://x.com/theo/status/2131472985521607127) · [6 秒录屏](demos/slopwater.mp4) | 驾驶小型潜艇潜入海底，穿过珊瑚礁与鱼群自由探索。 |
-| <a name="case-zen-hanami"></a>Zen 日式庭院 · JamOld | [体验](https://zen-hanami.pages.dev/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) · [6 秒录屏](demos/zen-hanami.mp4) | 在樱花庭院中泡茶、喂鱼、划船，并可自由切换四季景色。 |
-| <a name="case-guizang-isle"></a>浮生一隅 · 歸藏 | [体验](https://guizang-isle.op7418.chatgpt.site/) · [小红书原帖](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [制作说明](https://x.com/op7418/status/2131590027503436112) · [6 秒录屏](demos/guizang-isle.mp4) | 中式湖心岛的光影与水面倒影质感出色，基于自写 WebGL 2 渲染器与 GLSL 实现，不依赖 Blender。 |
-| <a name="case-mothlight"></a>Mothlight · Kingy Labs | [体验三个版本与测试报告](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) · [版本 1 的 6 秒录屏](demos/mothlight.mp4) | 用同一段提示词生成的三个单文件 HTML 平台跳跃游戏。报告附带完整提示词，并拆解了飞蛾落地后再取灯的机制细节。 |
-| <a name="case-afterlight"></a><a name="afterlight"></a>Afterlight · Thomas Ricouard（OpenAI 开发者演示） | [体验](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [作者原帖](https://x.com/Dimillian/status/2131676819099361417) · [6 秒录屏](demos/afterlight.mp4) | 在[彩窗泳池](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=iris)里对照天窗图案、水中倒影与地面投影；按 G 对比反弹光效果，按 F 开启手电筒。[技术拆解与提示词](https://developers.openai.com/blog/building-afterlight-with-astra#what-you-can-try-today)详解了固定日光预计算与移动光源实时近似的实现思路。 |
+| <a name="case-infinite-ascent"></a>Infinite Ascent · April Zhu（AI says） | [Play](https://april-zhu.com/infiniteascent) · [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1d45a9000000001b029113) · [6s Capture](demos/infinite-ascent.mp4) | Follow a spiral staircase around an ancient tree to find glowing statues, with rain, snow, and firefly toggles. Scene, SFX, and soundtrack are all pure code with no Blender. |
+| <a name="case-slopwater"></a>Slopwater · Theo | [Play](https://games.tslop.org/slopwater/) · [Original Post](https://x.com/theo/status/2131472985521607127) · [6s Capture](demos/slopwater.mp4) | Pilot a mini submarine through coral reefs and schooling fish in a browser-native underwater world. |
+| <a name="case-zen-hanami"></a>Zen Japanese Garden · JamOld | [Play](https://zen-hanami.pages.dev/) · [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1d74cf00000000060260c1) · [6s Capture](demos/zen-hanami.mp4) | Brew tea, feed koi, row a boat, and cycle through all four seasons in a serene cherry-blossom garden. |
+| <a name="case-guizang-isle"></a>Guizang Isle (浮生一隅) · 歸藏 | [Play](https://guizang-isle.op7418.chatgpt.site/) · [Xiaohongshu Post](https://www.xiaohongshu.com/explore/6b1cbfee000000002a013cc3) · [Making-of Notes](https://x.com/op7418/status/2131590027503436112) · [6s Capture](demos/guizang-isle.mp4) | Atmospheric lighting and water reflections around a classical Chinese lake island—built with a custom WebGL 2 renderer and GLSL shaders, no Blender required. |
+| <a name="case-mothlight"></a>Mothlight · Kingy Labs | [Play All 3 Versions & Read Report](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight) · [Version 1 Capture (6s)](demos/mothlight.mp4) | Three standalone single-file HTML platformers generated from the exact same prompt. Includes the full prompt and design notes on the lantern-pickup mechanic. |
+| <a name="case-afterlight"></a><a name="afterlight"></a>Afterlight · Thomas Ricouard (OpenAI Developer Demo) | [Play](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) · [Original Post](https://x.com/Dimillian/status/2131676819099361417) · [6s Capture](demos/afterlight.mp4) | Start at the [stained-glass pool](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=iris) to inspect skylight patterns, water reflections, and floor caustics; press G to compare bounce lighting and F for a flashlight. The [technical breakdown & prompts](https://developers.openai.com/blog/building-afterlight-with-astra#what-you-can-try-today) walk through precomputed daylight plus real-time dynamic light approximation. |
 
-## 视频与制作过程分享
+## Videos & Making-Of Breakdowns
 
-| 作品 · 作者 | 出处与片段 | 亮点与制作说明 |
+| Project · Creator | Source & Clips | Highlights & Process |
 | --- | --- | --- |
-| <a name="case-xhs-wisteria-garden"></a>紫藤秘境花园 · 云川 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) · [6 秒原帖片段](demos/xhs-wisteria-garden.mp4) | 发光紫藤与蝴蝶粒子轨迹很有氛围感，结合 Three.js 与 Blender 并经过多轮光照调优。 |
-| <a name="case-xhs-historical-sailboat"></a>互动 3D 历史帆船 · 一画 | [小红书原视频与提示词](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) · [6 秒原帖片段](demos/xhs-historical-sailboat.mp4) | 船帆、索具结构与水面倒影细节丰富，原帖附有完整提示词可供参考复现。 |
-| <a name="case-spring-animation"></a>春日动画 · Cat3795 | [6 秒片段](demos/spring-animation.mp4) · [完整成片](https://i.yourimageshare.com/kvNfRdvYC2.mp4) · [作者原帖与源码](https://linux.do/t/topic/3349216) | 六段日漫风春日场景，直接通过代码渲染出完整动画成片，原帖公开了源码。 |
-| <a name="case-xhs-fuzz-jam"></a>Fuzz Jam 毛球乐队 · 早睡 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) · [6 秒原帖片段（含声音）](demos/xhs-fuzz-jam.mp4) | 内置五种音色，可自由调节音高、编排节奏并导出 WAV 音频，原帖公开了提示词。 |
-| <a name="case-xhs-paper-stars"></a>纸间星旅 · touchwoods | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) · [6 秒原帖片段](demos/xhs-paper-stars.mp4) | 小狐狸穿过风车草地的低多边形立体绘本效果，约 22 分钟完成，原帖置顶了提示词截图。 |
-| <a name="case-xhs-ten-browser-games"></a>十款 3D 浏览器游戏 · 安安的游戏 | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) · [6 秒原帖片段](demos/xhs-ten-browser-games.mp4) | 一口气做了十款玩法各异的 3D 网页游戏，如《回声旅馆》按 Q 切换年代、《翻滚急件》扫码把手机当手柄，均用 Codex 下的 6.3 Astra 完成。 |
-| <a name="case-xhs-jackie-chan-adventures"></a>成龙历险记 3D 同人游戏 · yangle | [小红书原视频](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) · [6 秒原帖片段](demos/xhs-jackie-chan-adventures.mp4) | 还原度很高的符咒特效、骨骼动画与物理碰撞。配合三张 AI 参考图与多轮提示词调优，约两小时将 Three.js 原型打包进不到 40 MB 的单文件 HTML。 |
+| <a name="case-xhs-wisteria-garden"></a>Wisteria Secret Garden (紫藤秘境花园) · 云川 | [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) · [6s Clip](demos/xhs-wisteria-garden.mp4) | Glowing wisteria vines and drifting butterfly particle trails, pairing Three.js with Blender across several lighting passes. |
+| <a name="case-xhs-historical-sailboat"></a>Interactive 3D Historical Sailboat (互动 3D 历史帆船) · 一画 | [Xiaohongshu Video & Prompt](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) · [6s Clip](demos/xhs-historical-sailboat.mp4) | Crisp sails, standing rigging, and sea reflections—complete prompt shared in the original post so you can try rebuilding it. |
+| <a name="case-spring-animation"></a>Spring Animation (春日动画) · Cat3795 | [6s Clip](demos/spring-animation.mp4) · [Full Video](https://i.yourimageshare.com/kvNfRdvYC2.mp4) · [Post & Source](https://linux.do/t/topic/3349216) | Six anime-inspired spring scenes rendered directly from code into a full short film, with source files shared in the thread. |
+| <a name="case-xhs-fuzz-jam"></a>Fuzz Jam (毛球乐队) · 早睡 | [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) · [6s Clip (with audio)](demos/xhs-fuzz-jam.mp4) | Five fuzzy voices with pitch controls, beat sequencing, and WAV export; prompt shared in the post. |
+| <a name="case-xhs-paper-stars"></a>Paper Stars (纸间星旅) · touchwoods | [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) · [6s Clip](demos/xhs-paper-stars.mp4) | Low-poly pop-up book aesthetic following a fox past windmill meadows, finished in ~22 minutes with prompt screenshots pinned in the post. |
+| <a name="case-xhs-ten-browser-games"></a>Ten 3D Browser Games (十款 3D 浏览器游戏) · 安安的游戏 | [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) · [6s Clip](demos/xhs-ten-browser-games.mp4) | Ten distinct 3D web games built with GPT‑6.3 Astra in Codex—including *Echo Inn* (press Q to switch eras) and *Tumble Express* (scan a QR code to use your phone as a gamepad). |
+| <a name="case-xhs-jackie-chan-adventures"></a>Jackie Chan Adventures 3D Fan Game (成龙历险记 3D 同人游戏) · yangle | [Xiaohongshu Video](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) · [6s Clip](demos/xhs-jackie-chan-adventures.mp4) | Talisman VFX, skeletal animation, and collision physics packed into a sub-40 MB standalone HTML prototype in about two hours using Three.js and three reference images. |
