@@ -8,13 +8,13 @@
 
 <a name="gallery"></a>
 
-## 分类画廊 · 112 个动态演示
+## 分类画廊 · 144 个动态演示
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 25</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 26</a></th>
-<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 22</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 29</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 32</a></th>
+<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 34</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-worlds.zh-CN.md"><img src="demos/chicago.webp" width="448" alt="芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河"></a><br><a href="docs/cases-featured.zh-CN.md#case-chicago">芝加哥漫游</a></td>
@@ -22,9 +22,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.zh-CN.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · 切换五种职业查看造型与技能"></a><br><a href="docs/cases-featured.zh-CN.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 17</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 9</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 13</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 21</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 13</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 15</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.zh-CN.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre 一平方米 · 拨动晾衣绳下的草叶"></a><br><a href="docs/cases-community.zh-CN.md#case-square-metre">一平方米</a></td>
@@ -87,7 +87,7 @@
 
 | 作品 | 入口 | 体验看点 |
 | --- | --- | --- |
-| <a name="case-index-h7"></a>**Aftershock** · Matt Shumer · 网页沙盒游戏 | [浏览器试玩](https://www.spawn.co/@mattshumer/aftershock) · [首发演示视频](https://x.com/mattshumer_/status/2131474253505573013) | 建筑不是静态贴图背景，场景与物体会随玩家互动实时破坏与变化。由 GPT‑6.3 Astra 搭出初版后持续打磨迭代。 · [反推提示词](docs/prompts.md#prompt-index-h7) |
+| <a name="case-index-h7"></a>**Aftershock** · Matt Shumer · 网页沙盒游戏 | [6 秒原帖录屏 · 无声](demos/post-aftershock.mp4) · [浏览器试玩](https://www.spawn.co/@mattshumer/aftershock) · [首发演示视频](https://x.com/mattshumer_/status/2131474253505573013) | 建筑不是静态贴图背景，场景与物体会随玩家互动实时破坏与变化。由 GPT‑6.3 Astra 搭出初版后持续打磨迭代。 · [反推提示词](docs/prompts.md#prompt-index-h7) |
 | <a name="case-strata"></a>**Strata** · Thomas Ricouard · 交互 3D 前端 | [官方成片与提示词](https://developers.openai.com/showcase/strata) · [6 秒速览 · 2×](demos/strata.mp4) | 镜头从质子内部一路拉远到芯片、电路板、机柜与数据中心，对照页面里的四段提示词，能清楚看到不同尺度是如何无缝衔接成一镜到底的。 · [作者提示词](docs/prompts.md#prompt-strata) |
 
 [↑ 返回顶部](#top)

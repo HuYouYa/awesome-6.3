@@ -2,11 +2,35 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　游戏与叙事　·　[English](gallery-games.md) · **简体中文**
 
-# 游戏与叙事 · 22
+# 游戏与叙事 · 34
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · **游戏与叙事** · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Aftershock](../README.zh-CN.md#case-index-h7)** | **[RUPTURE](cases-community.zh-CN.md#case-rupture)** |
+| :---: | :---: |
+| [![Aftershock · 街边建筑在冲击下崩塌](../demos/post-aftershock.webp)](../demos/post-aftershock.mp4)<br>街边建筑在冲击下崩塌 | [![RUPTURE · 雨夜球场里，碎片腾空而起](../demos/post-rupture.webp)](../demos/post-rupture.mp4)<br>雨夜球场里，碎片腾空而起 |
+
+| **[Night Rounds](cases-community.zh-CN.md#case-night-rounds)** | **[Last Relay](cases-community.zh-CN.md#case-last-relay)** |
+| :---: | :---: |
+| [![Night Rounds · 在昏暗的医院走廊搜索出口](../demos/post-night-rounds.webp)](../demos/post-night-rounds.mp4)<br>在昏暗的医院走廊搜索出口 | [![Last Relay · 手电照亮屋内散落的物品](../demos/post-last-relay.webp)](../demos/post-last-relay.mp4)<br>手电照亮屋内散落的物品 |
+
+| **[Rain Hollow](cases-community.zh-CN.md#case-rain-hollow)** | **[毛线世界](cases-community.zh-CN.md#case-woolen-world)** |
+| :---: | :---: |
+| [![Rain Hollow · 沿火光闯入地下城](../demos/post-rain-hollow.webp)](../demos/post-rain-hollow.mp4)<br>沿火光闯入地下城 | [![毛线世界 · 在毛毡山丘间跑向风车](../demos/post-woolen-world.webp)](../demos/post-woolen-world.mp4)<br>在毛毡山丘间跑向风车 |
+
+| **[星夜旅人](cases-community.zh-CN.md#case-starry-traveler)** | **[雾隐山门](cases-community.zh-CN.md#case-mist-gate)** |
+| :---: | :---: |
+| [![星夜旅人 · 从角色对白切到古蜀面具](../demos/post-starry-traveler.webp)](../demos/post-starry-traveler.mp4)<br>从角色对白切到古蜀面具 | [![雾隐山门 · 在石阶前闪避并反击](../demos/post-mist-gate.webp)](../demos/post-mist-gate.mp4)<br>在石阶前闪避并反击 |
+
+| **[五人制足球](cases-community.zh-CN.md#case-pitch-five)** | **[Ashen Bell III](cases-community.zh-CN.md#case-ashen-bell)** |
+| :---: | :---: |
+| [![五人制足球 · 从俯视球场切到脚下控球](../demos/post-pitch-five.webp)](../demos/post-pitch-five.mp4)<br>从俯视球场切到脚下控球 | [![Ashen Bell III · 骑马穿过中世纪街市](../demos/post-ashen-bell.webp)](../demos/post-ashen-bell.mp4)<br>骑马穿过中世纪街市 |
+
+| **[Ossaria II](cases-community.zh-CN.md#case-ossaria)** | **[Spellscape](cases-community.zh-CN.md#case-spellscape)** |
+| :---: | :---: |
+| [![Ossaria II · 俯视连招与范围攻击](../demos/post-ossaria.webp)](../demos/post-ossaria.mp4)<br>俯视连招与范围攻击 | [![Spellscape · 法术光束击碎场景](../demos/post-spellscape.webp)](../demos/post-spellscape.mp4)<br>法术光束击碎场景 |
 
 | **[The Long Way North](cases-community.zh-CN.md#case-long-way-north)** | **[紫禁城：尸变之夜 1.2.0](cases-community.zh-CN.md#case-forbidden-night)** |
 | :---: | :---: |

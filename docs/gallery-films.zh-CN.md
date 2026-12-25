@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 9
+# 代码与短片 · 13
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Beneath the Surface](cases-community.zh-CN.md#case-beneath-surface)** | **[印度童年回忆](cases-community.zh-CN.md#case-india-memory)** |
+| :---: | :---: |
+| [![Beneath the Surface · 从水下剪影转向晨雾中的群山](../demos/post-beneath-surface.webp)](../demos/post-beneath-surface.mp4)<br>从水下剪影转向晨雾中的群山 | [![印度童年回忆 · 从午餐盒切到街边的火车](../demos/post-india-memory.webp)](../demos/post-india-memory.mp4)<br>从午餐盒切到街边的火车 |
+
+| **[NOCTILUCA](cases-collection.zh-CN.md#case-index-e45)** | **[UE5 技能特效](cases-community.zh-CN.md#case-ue-effects)** |
+| :---: | :---: |
+| [![NOCTILUCA · 发光粒子散成波浪](../demos/post-noctiluca.webp)](../demos/post-noctiluca.mp4)<br>发光粒子散成波浪 | [![UE5 技能特效 · 上下对照能量旋涡与爆炸](../demos/post-ue-effects.webp)](../demos/post-ue-effects.mp4)<br>上下对照能量旋涡与爆炸 |
 
 | **[秦皇岛](../README.zh-CN.md#case-index-h15)** |
 | :---: |

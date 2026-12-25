@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 9
+# Code & Short Films · 13
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Beneath the Surface](cases-community.md#case-beneath-surface)** | **[Childhood in India](cases-community.md#case-india-memory)** |
+| :---: | :---: |
+| [![Beneath the Surface · From an underwater silhouette to misty peaks](../demos/post-beneath-surface.webp)](../demos/post-beneath-surface.mp4)<br>From an underwater silhouette to misty peaks | [![Childhood in India · From a lunch box to a passing train](../demos/post-india-memory.webp)](../demos/post-india-memory.mp4)<br>From a lunch box to a passing train |
+
+| **[NOCTILUCA](cases-collection.md#case-index-e45)** | **[UE5 Spell Effects](cases-community.md#case-ue-effects)** |
+| :---: | :---: |
+| [![NOCTILUCA · Glowing particles turn into waves](../demos/post-noctiluca.webp)](../demos/post-noctiluca.mp4)<br>Glowing particles turn into waves | [![UE5 Spell Effects · Compare matching vortex and explosion effects](../demos/post-ue-effects.webp)](../demos/post-ue-effects.mp4)<br>Compare matching vortex and explosion effects |
 
 | **[Qinhuangdao](../README.md#case-index-h15)** |
 | :---: |

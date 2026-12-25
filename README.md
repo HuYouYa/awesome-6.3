@@ -8,13 +8,13 @@
 
 <a name="gallery"></a>
 
-## Galleries · 112 animated previews
+## Galleries · 144 animated previews
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.md">Worlds & Landscapes · 25</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 26</a></th>
-<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.md">Games & Narrative · 22</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.md">Worlds & Landscapes · 29</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 32</a></th>
+<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.md">Games & Narrative · 34</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-worlds.md"><img src="demos/chicago.webp" width="448" alt="Chicago Cityscape · From the lakeshore at sunset to the river at twilight"></a><br><a href="docs/cases-featured.md#case-chicago">Chicago Cityscape</a></td>
@@ -22,9 +22,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · Compare five classes and their abilities"></a><br><a href="docs/cases-featured.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 17</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 9</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 13</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 21</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 13</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 15</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre · Brush through grass under a clothesline"></a><br><a href="docs/cases-community.md#case-square-metre">One Square Metre</a></td>
@@ -87,7 +87,7 @@ Jump right in: [Le Pli (press F to fold Paris)](https://reivorien.github.io/le-p
 
 | Project | Links | What to Look For |
 | --- | --- | --- |
-| <a name="case-index-h7"></a>**Aftershock** · Matt Shumer · Web Sandbox Game | [Play in Browser](https://www.spawn.co/@mattshumer/aftershock) · [Launch Demo Video](https://x.com/mattshumer_/status/2131474253505573013) | Buildings aren't static backdrops—structures and props break and react live as you interact. Initial build generated with GPT‑6.3 Astra and continuously iterated since. · [Prompt reconstruction · 中文](docs/prompts.md#prompt-index-h7) |
+| <a name="case-index-h7"></a>**Aftershock** · Matt Shumer · Web Sandbox Game | [6s screen capture · silent](demos/post-aftershock.mp4) · [Play in Browser](https://www.spawn.co/@mattshumer/aftershock) · [Launch Demo Video](https://x.com/mattshumer_/status/2131474253505573013) | Buildings aren't static backdrops—structures and props break and react live as you interact. Initial build generated with GPT‑6.3 Astra and continuously iterated since. · [Prompt reconstruction · 中文](docs/prompts.md#prompt-index-h7) |
 | <a name="case-strata"></a>**Strata** · Thomas Ricouard · Interactive 3D Frontend | [Official Film & Prompts](https://developers.openai.com/showcase/strata) · [6s Preview (2×)](demos/strata.mp4) | A continuous zoom pulling back from inside a proton to silicon, circuit boards, server racks, and an entire data center. Read the four prompts on the page to see how each scale transition is stitched together. · [Author prompt](docs/prompts.md#prompt-strata) |
 
 [↑ Back to top](#top)

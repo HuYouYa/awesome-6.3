@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　城市与风景　·　[English](gallery-worlds.md) · **简体中文**
 
-# 城市与风景 · 25
+# 城市与风景 · 29
 
 **城市与风景** · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Clos Ardelle](cases-community.zh-CN.md#case-clos-ardelle)** | **[堪萨斯城时光漫游](cases-community.zh-CN.md#case-kauffman)** |
+| :---: | :---: |
+| [![Clos Ardelle · 酒标线稿展开成葡萄园](../demos/post-clos-ardelle.webp)](../demos/post-clos-ardelle.mp4)<br>酒标线稿展开成葡萄园 | [![堪萨斯城时光漫游 · 看城市天际线从夜色转入白昼](../demos/post-kauffman.webp)](../demos/post-kauffman.mp4)<br>看城市天际线从夜色转入白昼 |
+
+| **[国际空间站漫游](cases-community.zh-CN.md#case-weightless-iss)** | **[Nocturne](cases-community.zh-CN.md#case-nocturne-city)** |
+| :---: | :---: |
+| [![国际空间站漫游 · 穿过舱门，在失重中翻转视角](../demos/post-weightless-iss.webp)](../demos/post-weightless-iss.mp4)<br>穿过舱门，在失重中翻转视角 | [![Nocturne · 从高楼俯瞰到雨夜街头](../demos/post-nocturne-city.webp)](../demos/post-nocturne-city.mp4)<br>从高楼俯瞰到雨夜街头 |
 
 | **[海湾微缩城](cases-collection.zh-CN.md#case-index-e40)** | **[云上公路](cases-collection.zh-CN.md#case-index-e41)** |
 | :---: | :---: |

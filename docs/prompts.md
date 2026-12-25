@@ -2082,6 +2082,8 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### Night Rounds · Token Gremlin
 
+[作者说明 ↗](https://x.com/TokenGremlin/status/2135579228909265204) · 作者介绍了两条逃生路线及游戏的技术实现。下文依据玩法反推。
+
 **反推提示词**
 
 ~~~text
@@ -2271,6 +2273,8 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 <a name="prompt-ashen-bell"></a>
 
 ### Ashen Bell III · TokenGremlin
+
+[作者说明 ↗](https://x.com/TokenGremlin/status/2133285790893633568) · 作者说一共给了三轮输入，第三轮要求加入龙，骑乘功能由模型自行加入。下文按最终效果编写。
 
 **反推提示词**
 
@@ -2484,6 +2488,8 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 <a name="prompt-thariq"></a>
 
 ### Thariq · Sharif Shameem
+
+[作者说明 ↗](https://x.com/sharifshameem/status/2135271633669837282) · 作者给了一张自己拍的 RAW 照片，要求用滑块改变一天中的时刻。下文补充了重光实现细节。
 
 **反推提示词**
 

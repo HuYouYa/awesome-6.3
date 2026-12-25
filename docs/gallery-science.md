@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 13
+# Science & Experiments · 15
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Sierra Water](cases-community.md#case-sierra-water)** | **[GLSL Studies](cases-community.md#case-glsl-studies)** |
+| :---: | :---: |
+| [![Sierra Water · Follow a boat’s wake across the lake](../demos/post-sierra-water.webp)](../demos/post-sierra-water.mp4)<br>Follow a boat’s wake across the lake | [![GLSL Studies · Explore liquid metal and a smoking match](../demos/post-glsl-studies.webp)](../demos/post-glsl-studies.mp4)<br>Explore liquid metal and a smoking match |
 
 | **[Inkwake](cases-community.md#case-inkwake)** | **[EmilyDuet Model Bench](cases-community.md#case-emily-bench)** |
 | :---: | :---: |

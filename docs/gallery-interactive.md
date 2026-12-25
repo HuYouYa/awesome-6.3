@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 17
+# Interactive & Creative · 21
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Ornaments](cases-community.md#case-ornaments)** | **[Thariq](cases-community.md#case-thariq)** |
+| :---: | :---: |
+| [![Ornaments · Reflections shift as ornaments collide](../demos/post-ornaments.webp)](../demos/post-ornaments.mp4)<br>Reflections shift as ornaments collide | [![Thariq · Relight a portrait from dusk to daylight](../demos/post-thariq.webp)](../demos/post-thariq.mp4)<br>Relight a portrait from dusk to daylight |
+
+| **[Pixtown](cases-community.md#case-pixtown)** | **[Humanoit 1.2](cases-community.md#case-humanoit)** |
+| :---: | :---: |
+| [![Pixtown · From a road to a pixel city](../demos/post-pixtown.webp)](../demos/post-pixtown.mp4)<br>From a road to a pixel city | [![Humanoit 1.2 · Open the editor and zoom in on the model](../demos/post-humanoit.webp)](../demos/post-humanoit.mp4)<br>Open the editor and zoom in on the model |
 
 | **[Living Forest](cases-community.md#case-living-forest)** |
 | :---: |

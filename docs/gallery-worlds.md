@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 25
+# Worlds & Landscapes · 29
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Clos Ardelle](cases-community.md#case-clos-ardelle)** | **[The Kauffman Story](cases-community.md#case-kauffman)** |
+| :---: | :---: |
+| [![Clos Ardelle · A wine label opens into a vineyard](../demos/post-clos-ardelle.webp)](../demos/post-clos-ardelle.mp4)<br>A wine label opens into a vineyard | [![The Kauffman Story · Watch night turn to day in Kansas City](../demos/post-kauffman.webp)](../demos/post-kauffman.mp4)<br>Watch night turn to day in Kansas City |
+
+| **[WEIGHTLESS](cases-community.md#case-weightless-iss)** | **[Nocturne](cases-community.md#case-nocturne-city)** |
+| :---: | :---: |
+| [![WEIGHTLESS · Roll through a space station hatch](../demos/post-weightless-iss.webp)](../demos/post-weightless-iss.mp4)<br>Roll through a space station hatch | [![Nocturne · From the skyline to rain-slick streets](../demos/post-nocturne-city.webp)](../demos/post-nocturne-city.mp4)<br>From the skyline to rain-slick streets |
 
 | **[Miniature Bay](cases-collection.md#case-index-e40)** | **[Cloud Highway](cases-collection.md#case-index-e41)** |
 | :---: | :---: |

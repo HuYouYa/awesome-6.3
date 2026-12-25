@@ -2,11 +2,35 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 22
+# Games & Narrative · 34
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Aftershock](../README.md#case-index-h7)** | **[RUPTURE](cases-community.md#case-rupture)** |
+| :---: | :---: |
+| [![Aftershock · Watch a city block crumble](../demos/post-aftershock.webp)](../demos/post-aftershock.mp4)<br>Watch a city block crumble | [![RUPTURE · Debris flies across a rain-soaked court](../demos/post-rupture.webp)](../demos/post-rupture.mp4)<br>Debris flies across a rain-soaked court |
+
+| **[Night Rounds](cases-community.md#case-night-rounds)** | **[Last Relay](cases-community.md#case-last-relay)** |
+| :---: | :---: |
+| [![Night Rounds · Search dark hospital corridors for an exit](../demos/post-night-rounds.webp)](../demos/post-night-rounds.mp4)<br>Search dark hospital corridors for an exit | [![Last Relay · Sweep a flashlight across a room](../demos/post-last-relay.webp)](../demos/post-last-relay.mp4)<br>Sweep a flashlight across a room |
+
+| **[Rain Hollow](cases-community.md#case-rain-hollow)** | **[Bloom: Woolen World](cases-community.md#case-woolen-world)** |
+| :---: | :---: |
+| [![Rain Hollow · Follow the firelight into a dungeon](../demos/post-rain-hollow.webp)](../demos/post-rain-hollow.mp4)<br>Follow the firelight into a dungeon | [![Bloom: Woolen World · Run across felt hills toward a windmill](../demos/post-woolen-world.webp)](../demos/post-woolen-world.mp4)<br>Run across felt hills toward a windmill |
+
+| **[Starry Traveler](cases-community.md#case-starry-traveler)** | **[Mist Gate](cases-community.md#case-mist-gate)** |
+| :---: | :---: |
+| [![Starry Traveler · An ancient bronze mask emerges](../demos/post-starry-traveler.webp)](../demos/post-starry-traveler.mp4)<br>An ancient bronze mask emerges | [![Mist Gate · Dodge and counter on the stone terrace](../demos/post-mist-gate.webp)](../demos/post-mist-gate.mp4)<br>Dodge and counter on the stone terrace |
+
+| **[Pitch](cases-community.md#case-pitch-five)** | **[Ashen Bell III](cases-community.md#case-ashen-bell)** |
+| :---: | :---: |
+| [![Pitch · Cut from the pitch to close ball control](../demos/post-pitch-five.webp)](../demos/post-pitch-five.mp4)<br>Cut from the pitch to close ball control | [![Ashen Bell III · Ride through a medieval marketplace](../demos/post-ashen-bell.webp)](../demos/post-ashen-bell.mp4)<br>Ride through a medieval marketplace |
+
+| **[Ossaria II](cases-community.md#case-ossaria)** | **[Spellscape](cases-community.md#case-spellscape)** |
+| :---: | :---: |
+| [![Ossaria II · Chain attacks from an overhead view](../demos/post-ossaria.webp)](../demos/post-ossaria.mp4)<br>Chain attacks from an overhead view | [![Spellscape · Watch a spell shatter the scenery](../demos/post-spellscape.webp)](../demos/post-spellscape.mp4)<br>Watch a spell shatter the scenery |
 
 | **[The Long Way North](cases-community.md#case-long-way-north)** | **[Forbidden City: Night of the Undead 1.2.0](cases-community.md#case-forbidden-night)** |
 | :---: | :---: |
