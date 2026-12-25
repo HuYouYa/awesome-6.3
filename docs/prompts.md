@@ -1806,15 +1806,13 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### Sunflower Drive · Sepehr
 
-[作者原帖 ↗](https://x.com/looper_in_time/status/2132014225790750960) · 尚未核到完整提示词。
+**作者提示词 · 初始输入节选**
 
-**反推提示词**
+> create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower …
 
-~~~text
-在向日葵田中画一条能驾驶的乡道，让笔触沿田垄和天空旋涡流动。
-按 F 从行驶过渡到飞行，R 切换雨天；
-穿过任务门后保留车速并切换画风。
-~~~
+保留作者原拼写。后半句要求梵高画风、真实的风和光照。任务系统和通往其他画风的传送门是后续迭代加入的。
+
+[完整初始提示词与迭代说明 ↗](https://x.com/looper_in_time/status/2132014225790750960)
 
 [查看案例](cases-community.zh-CN.md#case-sunflower-drive) · [English](cases-community.md#case-sunflower-drive) · [↑](#top)
 
@@ -2205,15 +2203,13 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### The Sea That Swims · Hayden Bleasel
 
-[作者原帖 ↗](https://x.com/haydenbleasel/status/2135101301495304197) · 尚未核到完整提示词。
+**作者提示词 · 作者公开的一句原文**
 
-**反推提示词**
+> When I look back, the entire ocean I just left beats its tail.
 
-~~~text
-操纵一条红色飞鱼在六片相连的海洋间旅行。
-跃出水面时保留入水前速度，允许回头看原海域游离，
-落回水面时让波纹从接触点扩散。
-~~~
+作者在回复中摘录了这一句，并将两张参考图与两张实现效果图放在一起。完整开发提示词未公开在这条回复中。
+
+[作者回复与对照图 ↗](https://x.com/haydenbleasel/status/2135101330129858736) · [后续的坐标处理说明 ↗](https://x.com/haydenbleasel/status/2135101347158786072)
 
 [查看案例](cases-community.zh-CN.md#case-sea-swims) · [English](cases-community.md#case-sea-swims) · [↑](#top)
 
@@ -2356,15 +2352,17 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### One Square Metre 一平方米 · Pradeep Kapoor
 
-[作者原帖 ↗](https://x.com/pradeepXkapoor/status/2135257487913910450) · 尚未核到完整提示词。
+**作者提示词 · 三张场景卡**
 
-**反推提示词**
+三张卡片都从同一条要求开始。点场景名可查看作者给出的完整提示词，下面是各图的交互要点。
 
-~~~text
-在一平方米草地上实现三个季节。
-让指针在夏季压弯草叶、冬季融化薄霜、秋季卷起枫籽。
-移开后按不同时间尺度恢复。
-~~~
+> Build a responsive Three.js meadow in one offline HTML file. Generate every detail in code.
+
+- [Wash Day · 晾晒日](https://x.com/pradeepXkapoor/status/2135257490078233082/photo/1)　让 92,000 片草叶与晾晒的织物共用风场。反向吹风时，红围巾末端最后转向。
+- [Thaw Line · 融霜](https://x.com/pradeepXkapoor/status/2135257490078233082/photo/2)　用 112 × 112 网格保存温度和风。划得越慢，融化的痕迹越宽。停留半秒会开花，随后霜层逐渐恢复。
+- [The Seed Vault · 种子库](https://x.com/pradeepXkapoor/status/2135257490078233082/photo/3)　用画圈手势卷起 18 枚枫树种子，快速甩动将它们散开。风停后，种子旋转落下，影子掠过草尖。
+
+[作者发布的三张原图 ↗](https://x.com/pradeepXkapoor/status/2135257490078233082)
 
 [查看案例](cases-community.zh-CN.md#case-square-metre) · [English](cases-community.md#case-square-metre) · [↑](#top)
 
@@ -2400,7 +2398,7 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### Hand Study · korodesign
 
-[作者原帖 ↗](https://x.com/korodesign/status/2131615964735348974) · 尚未核到完整提示词。
+[作者说明 ↗](https://x.com/korodesign/status/2131615964735348974) · [实拍对照 ↗](https://x.com/korodesign/status/2131683583991652432) · 作者用自己的手势视频做参考，以代码建模并用 Three.js 渲染。原帖未列出具体输入。
 
 **反推提示词**
 
