@@ -4,13 +4,13 @@
 
 Explore 3D worlds, browser games, interactive shaders, short films, and research projects built with GPT-6.3 Astra. Each entry links to the original post, a demo video, or a live project.
 
-[Featured Showcase (37)](docs/cases-featured.md) · [Extended Casebook (52)](docs/cases-collection.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
+[Featured Showcase (37)](docs/cases-featured.md) · [Extended Casebook (52)](docs/cases-collection.md) · [Community Casebook (91)](docs/cases-community.md) · [Community Picks (11)](#community-picks) · [Deep Dives](#case-notes)
 
 <a name="gallery"></a>
 
-## 82 Animated Previews
+## 93 Animated Previews
 
-[Worlds & Landscapes 18](#preview-worlds) · [Driving & Flight 16](#preview-motion) · [Games & Narrative 20](#preview-games) · [Interactive & Creative 12](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 10](#preview-science)
+[Worlds & Landscapes 18](#preview-worlds) · [Driving & Flight 20](#preview-motion) · [Games & Narrative 20](#preview-games) · [Interactive & Creative 16](#preview-interactive) · [Code & Short Films 6](#preview-films) · [Science & Experiments 13](#preview-science)
 
 Previews loop automatically. **Click a preview** to watch the demo or **click a title** for project details, playable demos, and source code.
 
@@ -59,6 +59,14 @@ Previews loop automatically. **Click a preview** to watch the demo or **click a 
 <a name="preview-motion"></a>
 
 ### Driving & Flight
+
+| [Sunflower Drive](docs/cases-community.md#case-sunflower-drive) · Take off over a painted sunflower field | [Polaris](docs/cases-community.md#case-arctic-polaris) · Watch the ship’s reflection ripple under the aurora |
+| :---: | :---: |
+| [![Sunflower Drive · Take off over a painted sunflower field](demos/sunflower-drive.webp)](demos/sunflower-drive.mp4) | [![Polaris · Watch the ship’s reflection ripple under the aurora](demos/arctic-polaris.webp)](demos/arctic-polaris.mp4) |
+
+| [Powder Line](docs/cases-community.md#case-powder-line) · Carve past boulders on a snowy ridge | [Northern Run](docs/cases-community.md#case-northern-run) · Follow a dog team through the snowy pines |
+| :---: | :---: |
+| [![Powder Line · Carve past boulders on a snowy ridge](demos/powder-line.webp)](demos/powder-line.mp4) | [![Northern Run · Follow a dog team through the snowy pines](demos/northern-run.webp)](demos/northern-run.mp4) |
 
 | [SuperSmashKart](docs/cases-featured.md#case-supersmashkart) · Dive from the lagoon into an underwater race | [−34° Endless Rally](docs/cases-featured.md#case-endless-rally) · Headlights pick out a snowy forest road |
 | :---: | :---: |
@@ -144,6 +152,14 @@ Previews loop automatically. **Click a preview** to watch the demo or **click a 
 
 ### Interactive & Creative
 
+| [One Square Metre](docs/cases-community.md#case-square-metre) · Brush through grass under a clothesline | [Kestrel 07](docs/cases-community.md#case-kestrel-07) · Watch the mech shift its weight as it walks |
+| :---: | :---: |
+| [![One Square Metre · Brush through grass under a clothesline](demos/square-metre.webp)](demos/square-metre.mp4) | [![Kestrel 07 · Watch the mech shift its weight as it walks](demos/kestrel-07.webp)](demos/kestrel-07.mp4) |
+
+| [Git Cathedral](docs/cases-community.md#case-git-cathedral) · Hover over stained glass to read Three.js commits | [Hand Study](docs/cases-community.md#case-hand-study) · Switch from a fist to a wireframe peace sign |
+| :---: | :---: |
+| [![Git Cathedral · Hover over stained glass to read Three.js commits](demos/git-cathedral.webp)](demos/git-cathedral.mp4) | [![Hand Study · Switch from a fist to a wireframe peace sign](demos/hand-study.webp)](demos/hand-study.mp4) |
+
 | [Open House](docs/cases-featured.md#case-open-house) · From the living room through the kitchen to the deck | [Handcraft](docs/cases-featured.md#case-handcraft) · Fingers close and the wrist yields under load |
 | :---: | :---: |
 | [![Open House · From the living room through the kitchen to the deck](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · Fingers close and the wrist yields under load](demos/handcraft.webp)](demos/handcraft.mp4) |
@@ -194,6 +210,14 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 ### Science & Experiments
 
+| [Inkwake](docs/cases-community.md#case-inkwake) · Follow the red sail as colour returns to the bay | [EmilyDuet Model Bench](docs/cases-community.md#case-emily-bench) · Fly through the neon canyon in the Max run |
+| :---: | :---: |
+| [![Inkwake · Follow the red sail as colour returns to the bay](demos/inkwake.webp)](demos/inkwake.mp4) | [![EmilyDuet Model Bench · Fly through the neon canyon in the Max run](demos/emily-bench.webp)](demos/emily-bench.mp4) |
+
+| [ASTERIA](docs/cases-community.md#case-asteria-space) · Zoom from the observable universe into the cosmic web |
+| :---: |
+| [![ASTERIA · Zoom from the observable universe into the cosmic web](demos/asteria-space.webp)](demos/asteria-space.mp4) |
+
 | [BX3D · River Fork](docs/cases-featured.md#case-bx3d) · Rounding a hillside on the NES | [Press It All](docs/cases-featured.md#case-crush) · Glass shatters under the press in slow motion |
 | :---: | :---: |
 | [![BX3D · River Fork · Rounding a hillside on the NES](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · Glass shatters under the press in slow motion](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
@@ -231,6 +255,12 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 Jump right in: [Le Pli (press F to fold Paris)](https://reivorien.github.io/le-pli/) · [Pelagia (press M for spatial audio)](https://pelagia.caseyjhand.com/)
 
 [Browse All 52 Cases & Videos](docs/cases-collection.md) · [Koenji Station 100-Year Time-Shift Demo](demos/koenji.mp4) · [Afterlight Stained-Glass Pool Breakdown](#afterlight)
+
+## Community Casebook (91)
+
+[Worlds & Landscapes 13](docs/cases-community.md#worlds) · [Driving & Flight 16](docs/cases-community.md#motion) · [Games & Narrative 25](docs/cases-community.md#games) · [Interactive & Creative 13](docs/cases-community.md#interactive) · [Code & Short Films 12](docs/cases-community.md#films) · [Science & Experiments 12](docs/cases-community.md#science)
+
+[Browse all 91 projects and their sources](docs/cases-community.md)
 
 <a name="community-picks"></a>
 

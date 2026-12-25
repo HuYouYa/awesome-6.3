@@ -4,13 +4,13 @@
 
 精选 GPT‑6.3 Astra 发布后的社区实战作品，涵盖 3D 场景、网页游戏、交互光影、代码短片与科研实验，每条都附有原出处、演示视频或在线体验链接。
 
-[精选案例集（37 例）](docs/cases-featured.zh-CN.md) · [扩展案例合集（52 例）](docs/cases-collection.zh-CN.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
+[精选案例集（37 例）](docs/cases-featured.zh-CN.md) · [扩展案例合集（52 例）](docs/cases-collection.zh-CN.md) · [社区案例集（91 例）](docs/cases-community.zh-CN.md) · [社区精选实作（11 例）](#community-picks) · [深度案例拆解](#case-notes)
 
 <a name="gallery"></a>
 
-## 82 个动态演示
+## 93 个动态演示
 
-[城市与风景 18](#preview-worlds) · [驾驶与飞行 16](#preview-motion) · [游戏与叙事 20](#preview-games) · [交互与创作 12](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 10](#preview-science)
+[城市与风景 18](#preview-worlds) · [驾驶与飞行 20](#preview-motion) · [游戏与叙事 20](#preview-games) · [交互与创作 16](#preview-interactive) · [代码与短片 6](#preview-films) · [科学与实验 13](#preview-science)
 
 页面动图自动循环播放，**点击图片**观看演示，**点击作品名**查看详细介绍、试玩入口与源码。
 
@@ -59,6 +59,14 @@
 <a name="preview-motion"></a>
 
 ### 驾驶与飞行
+
+| [Sunflower Drive](docs/cases-community.zh-CN.md#case-sunflower-drive) · 从油画花田起飞越过风车 | [Polaris 北极峡湾](docs/cases-community.zh-CN.md#case-arctic-polaris) · 看极光下的船灯倒影随波晃动 |
+| :---: | :---: |
+| [![Sunflower Drive · 从油画花田起飞越过风车](demos/sunflower-drive.webp)](demos/sunflower-drive.mp4) | [![Polaris 北极峡湾 · 看极光下的船灯倒影随波晃动](demos/arctic-polaris.webp)](demos/arctic-polaris.mp4) |
+
+| [Powder Line](docs/cases-community.zh-CN.md#case-powder-line) · 沿雪岭滑降绕过巨石 | [Northern Run](docs/cases-community.zh-CN.md#case-northern-run) · 跟随雪橇犬穿过积雪松林 |
+| :---: | :---: |
+| [![Powder Line · 沿雪岭滑降绕过巨石](demos/powder-line.webp)](demos/powder-line.mp4) | [![Northern Run · 跟随雪橇犬穿过积雪松林](demos/northern-run.webp)](demos/northern-run.mp4) |
 
 | [SuperSmashKart](docs/cases-featured.zh-CN.md#case-supersmashkart) · 从潟湖冲入水下赛道 | [−34° Endless Rally](docs/cases-featured.zh-CN.md#case-endless-rally) · 车灯照亮雪夜林道 |
 | :---: | :---: |
@@ -144,6 +152,14 @@
 
 ### 交互与创作
 
+| [One Square Metre 一平方米](docs/cases-community.zh-CN.md#case-square-metre) · 拨动晾衣绳下的草叶 | [Kestrel 07](docs/cases-community.zh-CN.md#case-kestrel-07) · 看机甲迈步时重心如何转移 |
+| :---: | :---: |
+| [![One Square Metre 一平方米 · 拨动晾衣绳下的草叶](demos/square-metre.webp)](demos/square-metre.mp4) | [![Kestrel 07 · 看机甲迈步时重心如何转移](demos/kestrel-07.webp)](demos/kestrel-07.mp4) |
+
+| [Git Cathedral](docs/cases-community.zh-CN.md#case-git-cathedral) · 移到彩窗上查看 Three.js 提交记录 | [Hand Study](docs/cases-community.zh-CN.md#case-hand-study) · 从握拳切换到线框剪刀手 |
+| :---: | :---: |
+| [![Git Cathedral · 移到彩窗上查看 Three.js 提交记录](demos/git-cathedral.webp)](demos/git-cathedral.mp4) | [![Hand Study · 从握拳切换到线框剪刀手](demos/hand-study.webp)](demos/hand-study.mp4) |
+
 | [Open House](docs/cases-featured.zh-CN.md#case-open-house) · 从客厅穿过厨房走到露台 | [Handcraft](docs/cases-featured.zh-CN.md#case-handcraft) · 手指握紧提手，手腕随重量下沉 |
 | :---: | :---: |
 | [![Open House · 从客厅穿过厨房走到露台](demos/open-house.webp)](demos/open-house.mp4) | [![Handcraft · 手指握紧提手，手腕随重量下沉](demos/handcraft.webp)](demos/handcraft.mp4) |
@@ -194,6 +210,14 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 
 ### 科学与实验
 
+| [Inkwake](docs/cases-community.zh-CN.md#case-inkwake) · 跟着红帆看黑白海湾恢复色彩 | [EmilyDuet 同题作品库](docs/cases-community.zh-CN.md#case-emily-bench) · 穿过 Max 版霓虹峡谷 |
+| :---: | :---: |
+| [![Inkwake · 跟着红帆看黑白海湾恢复色彩](demos/inkwake.webp)](demos/inkwake.mp4) | [![EmilyDuet 同题作品库 · 穿过 Max 版霓虹峡谷](demos/emily-bench.webp)](demos/emily-bench.mp4) |
+
+| [ASTERIA 程序化宇宙](docs/cases-community.zh-CN.md#case-asteria-space) · 从可观测宇宙拉近到星系纤维网 |
+| :---: |
+| [![ASTERIA 程序化宇宙 · 从可观测宇宙拉近到星系纤维网](demos/asteria-space.webp)](demos/asteria-space.mp4) |
+
 | [BX3D · River Fork](docs/cases-featured.zh-CN.md#case-bx3d) · 在 NES 上绕过河岸山坡 | [Press It All](docs/cases-featured.zh-CN.md#case-crush) · 慢看液压板下的玻璃碎裂 |
 | :---: | :---: |
 | [![BX3D · River Fork · 在 NES 上绕过河岸山坡](demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4) | [![Press It All · 慢看液压板下的玻璃碎裂](demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif) |
@@ -231,6 +255,12 @@ Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astr
 推荐上手试玩：[Le Pli（按 F 折叠街道）](https://reivorien.github.io/le-pli/) · [Pelagia（按 M 开启声音交互）](https://pelagia.caseyjhand.com/)
 
 [查看全部 52 个案例及视频](docs/cases-collection.zh-CN.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
+
+## 社区案例集（91 例）
+
+[城市与风景 13](docs/cases-community.zh-CN.md#worlds) · [驾驶与飞行 16](docs/cases-community.zh-CN.md#motion) · [游戏与叙事 25](docs/cases-community.zh-CN.md#games) · [交互与创作 13](docs/cases-community.zh-CN.md#interactive) · [代码与短片 12](docs/cases-community.zh-CN.md#films) · [科学与实验 12](docs/cases-community.zh-CN.md#science)
+
+[查看全部 91 个案例与资料](docs/cases-community.zh-CN.md)
 
 <a name="community-picks"></a>
 

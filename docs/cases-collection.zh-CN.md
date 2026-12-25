@@ -2,7 +2,7 @@
 
 [English](cases-collection.md) | **简体中文**
 
-[返回主页](../README.zh-CN.md) · [精选案例集（37 例）](cases-featured.zh-CN.md) · [按题材浏览动图](../README.zh-CN.md#gallery)
+[返回主页](../README.zh-CN.md) · [精选案例集（37 例）](cases-featured.zh-CN.md) · [按题材浏览动图](../README.zh-CN.md#gallery) · [社区案例集（91 例）](cases-community.zh-CN.md)
 
 [城市与校园漫游 13](#places) · [游戏与驾驶 13](#games) · [交互建模与光影 8](#interactive) · [短片与音视频处理 14](#film) · [数学与机器人实验 4](#research)
 
@@ -37,7 +37,7 @@
 | 作品 | 演示视频 | 亮点与链接 |
 | --- | --- | --- |
 | <a name="case-nordring"></a>**Nordring · ybbster** | [![Nordring · 从斯帕赛道发车](../demos/nordring.webp)](../demos/nordring.mp4)<br>[网页实录](../demos/nordring.mp4) | 从斯帕赛道起跑，切到 Tokyo Drift 还能按空格拉手刹漂过计分门，支持自建服务器联机。 [上赛道](https://racer.polyworld.workers.dev/?circuit=spa) · [制作记录](https://www.reddit.com/r/codex/comments/1yk3fyb/fun_little_racing_game_that_gpt63_astra_built_in/) |
-| <a name="case-strada"></a>**STRADA · Passo Sera · Leonxlnx** | [![STRADA · 从山湖驶入森林](../demos/strada.webp)](../demos/strada.mp4)<br>[网页实录](../demos/strada.mp4) | 沿盘山公路从山湖驶入树林，按 C 切换跟车视角。仓库附带可编辑的 Blender 工程、地形分段加载以及引擎声合成代码。 [自驾](https://strada-passo-sera.lexn8.chatgpt.site/) · [源码与工程](https://github.com/Leonxlnx/Strada) |
+| <a name="case-strada"></a>**STRADA · Passo Sera · Leonxlnx** | [![STRADA · 从山湖驶入森林](../demos/strada.webp)](../demos/strada.mp4)<br>[网页实录](../demos/strada.mp4) | 沿盘山公路从山湖驶入树林，按 C 切换跟车视角。仓库附带可编辑的 Blender 工程、地形分段加载以及引擎声合成代码。 [自驾](https://strada-passo-sera.lexn8.chatgpt.site/) · [源码与工程](https://github.com/Leonxlnx/Strada) · [重拍流程](https://github.com/Leonxlnx/Strada/blob/main/FILMS.md#rebuilding-the-30-second-edit) |
 | <a name="case-pelican-vice"></a>**Pelican Vice · Sulat** | [![Pelican Vice · 海滨大道骑车冲坡](../demos/pelican-vice.webp)](../demos/pelican-vice.mp4)<br>[网页实录](../demos/pelican-vice.mp4) | 沿海滨大道加速冲坡，手感轻快。制作复盘里还分享了如何把 Safari 触控失灵问题定位到两个按钮的排查过程。 [骑行](https://pelican-vice.gpt-6-3-astra.demos.sulat.com/) · [复盘与源码包](https://news.sulat.com/2026/12/14/amp-persistent-mode/#asking-astra-how-it-built-it) |
 | <a name="case-crumple-kings"></a>**Crumple Kings · Briar Games** | [![Crumple Kings · 多车碰撞与车身变形](../demos/crumple-kings.webp)](https://briargames.com/media/crumple-kings-mobile-aabe5042246e6fcb.mp4)<br>[18 秒预告](https://briargames.com/media/crumple-kings-mobile-aabe5042246e6fcb.mp4) | 撞毁后可以倒回三秒，切到另一辆车继续冲撞。先由 Claude 搭出原型，再用 Astra 多轮打磨车损物理和回放系统。 [试玩](https://briargames.com/games/crumple-kings/) · [制作记录](https://www.reddit.com/r/codex/comments/1ylt1wd/handed_a_3d_threejs_demolition_derby_prototype/) |
 | <a name="case-swingverse"></a>**Swingverse · earthtojake** | [![Swingverse · 曼哈顿楼宇间摆荡](../demos/swingverse.webp)](../demos/swingverse.mp4)<br>[网页实录](../demos/swingverse.mp4) | 从曼哈顿高空纵身跃下，按住 E 在摩天楼间高速摆荡。早期源码提供 B 键渲染对照，新版地图见作者原帖。 [试玩](https://swingverse.app/) · [早期源码](https://github.com/earthtojake/2.5d#controls) · [新版原帖](https://x.com/earthtojake/status/2132641339997311351) |
