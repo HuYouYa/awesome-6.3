@@ -2,15 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 7
+# Code & Short Films · 9
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
 
-| **[The Christmas Express (驶向圣诞夜的列车)](cases-collection.md#case-christmas-express)** |
+| **[Qinhuangdao](../README.md#case-index-h15)** |
 | :---: |
-| [![The Christmas Express (驶向圣诞夜的列车) · Follow the train along the snowy viaduct](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>Follow the train along the snowy viaduct |
+| [![Qinhuangdao · Follow the lighthouse beam over breaking waves](../demos/xhs-qinhuangdao.webp)](../demos/xhs-qinhuangdao.mp4)<br>Follow the lighthouse beam over breaking waves |
+
+| **[Mortise & Tenon](cases-collection.md#case-index-e42)** | **[The Christmas Express (驶向圣诞夜的列车)](cases-collection.md#case-christmas-express)** |
+| :---: | :---: |
+| [![Mortise & Tenon · Watch the joint lock into a timber frame](../demos/xhs-mortise-tenon.webp)](../demos/xhs-mortise-tenon.mp4)<br>Watch the joint lock into a timber frame | [![The Christmas Express (驶向圣诞夜的列车) · Follow the train along the snowy viaduct](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>Follow the train along the snowy viaduct |
 
 | **[Sagrada Família](cases-collection.md#case-sagrada)** | **[Mizhou Ride](cases-collection.md#case-mizhou)** |
 | :---: | :---: |

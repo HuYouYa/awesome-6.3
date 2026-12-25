@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 23
+# Worlds & Landscapes · 25
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Miniature Bay](cases-collection.md#case-index-e40)** | **[Cloud Highway](cases-collection.md#case-index-e41)** |
+| :---: | :---: |
+| [![Miniature Bay · From the post office clock to a Ferris wheel](../demos/xhs-miniature-bay.webp)](../demos/xhs-miniature-bay.mp4)<br>From the post office clock to a Ferris wheel | [![Cloud Highway · Watch a rainy highway shift from day to night](../demos/xhs-cloud-highway.webp)](../demos/xhs-cloud-highway.mp4)<br>Watch a rainy highway shift from day to night |
 
 | **[Kowloon Walled City: Rainy Night (九龙城寨·雨夜)](cases-collection.md#case-kowloon-rain)** | **[Autumn Maple Shore (拾秋·枫汀)](cases-collection.md#case-autumn-lake)** |
 | :---: | :---: |

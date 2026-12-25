@@ -2,19 +2,23 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 23
+# Driving & Flight · 26
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
 
+| **[ASTRA HX-04](cases-collection.md#case-index-e34)** | **[RINGFALL](cases-community.md#case-ringfall)** |
+| :---: | :---: |
+| [![ASTRA HX-04 · Switch from a chase camera to the cockpit](../demos/xhs-hx-04.webp)](../demos/xhs-hx-04.mp4)<br>Switch from a chase camera to the cockpit | [![RINGFALL · Race past fireworks on a planetary ring](../demos/ringfall.webp)](../demos/ringfall.mp4)<br>Race past fireworks on a planetary ring |
+
+| **[Beijing in the Snow](cases-collection.md#case-index-e39)** | **[Flying Through Van Gogh](cases-collection.md#case-index-e20)** |
+| :---: | :---: |
+| [![Beijing in the Snow · Pass the CCTV tower in falling snow](../demos/xhs-beijing-snow.webp)](../demos/xhs-beijing-snow.mp4)<br>Pass the CCTV tower in falling snow | [![Flying Through Van Gogh · Fly from sunflowers to a painted sea](../demos/xhs-van-gogh-flight.webp)](../demos/xhs-van-gogh-flight.mp4)<br>Fly from sunflowers to a painted sea |
+
 | **[Astra Rally](cases-community.md#case-astra-rally)** | **[Storm Run](cases-community.md#case-storm-run)** |
 | :---: | :---: |
 | [![Astra Rally · Accelerate into the first gravel bend](../demos/astra-rally.webp)](../demos/astra-rally.mp4)<br>Accelerate into the first gravel bend | [![Storm Run · Steer through swells below a lighthouse](../demos/storm-run.webp)](../demos/storm-run.mp4)<br>Steer through swells below a lighthouse |
-
-| **[RINGFALL](cases-community.md#case-ringfall)** |
-| :---: |
-| [![RINGFALL · Race past fireworks on a planetary ring](../demos/ringfall.webp)](../demos/ringfall.mp4)<br>Race past fireworks on a planetary ring |
 
 | **[Sunflower Drive](cases-community.md#case-sunflower-drive)** | **[Polaris](cases-community.md#case-arctic-polaris)** |
 | :---: | :---: |

@@ -4,7 +4,7 @@
 
 [中文首页](../README.zh-CN.md) · [English home](../README.md) · [首页作品](#home) · [扩展合集](#extended) · [精选案例](#featured) · [小以社区案例](#community) · [深度拆解](#breakdowns)
 
-**作者提示词**保留原文节选和完整来源。涉及多轮整理、事后改写或仅用于素材的提示词，会单独注明。**反推提示词**根据作品说明或画面编写，未用原模型逐条复现，不能据此认定作者实际输入。
+**作者提示词**收录作者原文或节选，并附来源。涉及多轮整理、事后改写或仅用于素材的提示词，会单独注明。**反推提示词**根据作品说明或画面编写，未用原模型逐条复现，不能据此认定作者实际输入。
 
 Author excerpts link to their sources. Reconstructed prompts are written in Chinese for experimentation. They are not verified transcripts.
 
@@ -200,14 +200,17 @@ Author excerpts link to their sources. Reconstructed prompts are written in Chin
 
 <a name="prompt-index-h15"></a>
 
-### 《秦皇岛》纯代码 MV
+### 《秦皇岛》纯代码 MV · 方未知
+
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E7%A7%A6%E7%9A%87%E5%B2%9B) · 方未知在正文中提到置顶提示词。可见评论里未找到原文，以下只复现视觉部分。
 
 **反推提示词**
 
 ~~~text
-用 Three.js 绘制海面、灯塔与雾层。
-用一张可编辑的时间表驱动镜头推近、波峰和扫光，
-交付静音画面及时间标记，便于后续对齐。
+用 Three.js 程序化搭建黑色岩石海岬、灯塔和跨海大桥，输出无声镜头。
+在 GLSL 中叠加方向和尺度不同的 Gerstner 波，沿礁石与桥墩生成距离衰减的泡沫。
+让相机从桥下掠向灯塔，天空从低照度冷色转为暖色，保留深靛蓝的海水。
+按可编辑时间表控制灯束、浪高和镜头推进，检查浪花接触岩石的位置。
 ~~~
 
 [查看案例](../README.zh-CN.md#case-index-h15) · [English](../README.md#case-index-h15) · [↑](#top)
@@ -326,14 +329,11 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### 互动 3D 历史帆船 · 一画
 
-[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) · 尚未核到完整提示词。
+**作者提示词 · 一画 · 笔记正文**
 
-**反推提示词**
+> 创建一个可在浏览器中探索的开放式海域互动式3D历史帆船。重点打造一艘细节极其丰富的船只，包括逼真的木质结构、船帆、桅杆、索具和甲板细节。特别注意海洋的真实感，包括波浪、水面反射、阳光以及船只与水的互动。这是一个基准项目，因此请尽可能提升视觉质量和真实感。
 
-~~~text
-以历史帆船结构图为参考，将船壳、桅杆、帆面和索具分别建模。
-允许环绕和登船，改变风向时同步更新帆面张力、水面反射与尾浪。
-~~~
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E5%B8%86%E8%88%B9)
 
 [查看案例](../README.zh-CN.md#case-xhs-historical-sailboat) · [English](../README.md#case-xhs-historical-sailboat) · [↑](#top)
 
@@ -355,15 +355,11 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### Fuzz Jam 毛球乐队 · 早睡
 
-[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) · 尚未核到完整提示词。
+**作者提示词 · 早睡 · 笔记正文**
 
-**反推提示词**
+> 生成一个极具创意的web交互网站，用尽你所有的能力
 
-~~~text
-设计五个毛球乐手，每个控制一种原创合成音色。点击网格编排节奏，
-拖动改变音高，播放时让毛球随触发弹跳，
-支持导出用户编排的 WAV。
-~~~
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E6%AF%9B%E7%90%83)
 
 [查看案例](../README.zh-CN.md#case-xhs-fuzz-jam) · [English](../README.md#case-xhs-fuzz-jam) · [↑](#top)
 
@@ -371,14 +367,22 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### 纸间星旅 · touchwoods
 
-[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) · 尚未核到完整提示词。
+**作者提示词 · 置顶评论截图 · 两轮**
 
-**反推提示词**
+第一轮 · 可交互网页
 
-~~~text
-做一本翻页展开的低多边形立体书。让狐狸沿折纸草坡跑向风车，
-纸片绕折痕立起，脚底贴合坡面，合书时所有部件收回页内。
-~~~
+> 我想要你制作一个能够在环境优美、艺术风格独特（比如水彩、折纸等，或者多个风格叠加）的3D星球上探索的类似开放世界游戏：
+>
+> 1. 星球上不同区域有着不同的风景、气候和生物，但区域不用太大，小巧精致就可以；
+> 2. 这个星球应当是连续的，可以在探索中回到起点；
+> 3. 调整视角可以看到其他区域的情况
+> 4. 做成一个可离线运行的html网页
+
+第二轮 · 演示视频
+
+> 很不错！帮我做一个20秒视频，展示这个星球吧
+
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84)
 
 [查看案例](../README.zh-CN.md#case-xhs-paper-stars) · [English](../README.md#case-xhs-paper-stars) · [↑](#top)
 
@@ -856,14 +860,17 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 <a name="prompt-index-e34"></a>
 
-### 原生 WebGL 直升机
+### 原生 WebGL 直升机 · 原子弹是女孩
+
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1ca94c000000001201ef5f) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E7%9B%B4%E5%8D%87%E6%9C%BA) · 作者明确限定了原生 HTML、CSS、JavaScript 和 WebGL，并说明海面与相机经过多轮调整。
 
 **反推提示词**
 
 ~~~text
-只用程序网格搭一架民用直升机。
-第八秒沿轴向展开旋翼、座舱和机身，第十二秒让剖切面扫过内部。
-海面反射跟随整机姿态。
+用原生 HTML、CSS、JavaScript 和 WebGL 做一个可离线运行的单文件直升机展示页。
+禁止引入第三方 3D 引擎、外部模型和图片。用程序网格分别生成旋翼、机身、座舱和两排座椅。
+提供实体、线框和叠加三种模式，允许拖动滑杆拆开机械结构或移动剖切面。
+另做一段从机库到海面再返航的自动飞行，允许切入座舱。检查转弯时地平线是否稳定。
 ~~~
 
 [查看案例](cases-collection.zh-CN.md#case-index-e34) · [English](cases-collection.md#case-index-e34) · [↑](#top)
@@ -925,14 +932,13 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### 北京三环雪夜 · 木星42
 
-[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d2b790000000028020a68) · 尚未核到完整提示词。
+**作者提示词 · 木星42 · 作者回复**
 
-**反推提示词**
+作者使用 GPT‑6.3 Astra Ultra，并附了一张风格参考图。
 
-~~~text
-以参考照片校准三环主路和地标建筑比例，跟车经过雪夜路口。
-分别控制路灯、车尾灯和飘雪的反光，检查高架下方的遮雪。
-~~~
+> 参照这个风格，分析它的视觉风格。然后用threejs做一个页面，在雪夜开车经过北京三环，右面是北京的中央电视台等建筑。
+
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1d2b790000000028020a68) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E5%8C%97%E4%BA%AC%20%E9%9B%AA%E5%A4%9C)
 
 [查看案例](cases-collection.zh-CN.md#case-index-e39) · [English](cases-collection.md#case-index-e39) · [↑](#top)
 
@@ -940,11 +946,15 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### 海湾微缩城 · 白露
 
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b20208a000000001b02925f) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E5%BE%AE%E7%BC%A9%E5%9F%8E%E5%B8%82) · 作者介绍了四个街区、50 处地标，以及从钟面切到摩天轮的转场。
+
 **反推提示词**
 
 ~~~text
-用老邮局钟面特写开场，指针越过刻度后拉远到暮色海湾，
-沿岸依次亮灯。让观众切换到摩天轮座舱，看见同一座邮局。
+在一个可离线打开的 HTML 中搭建 WebGL 2 海湾小城。用空中环线串联四座岛，
+支持自由环绕、点选地标和车头第一视角。让日光、晚霞和夜景共用同一套几何体。
+为这座城拍一段 30 秒导览，跟随列车穿过楼群，在第 17.5 秒用两只圆形轮廓做匹配剪辑，
+把邮局钟面切到同位置、同大小的夜间摩天轮。最后拉远，让四区烟花同时入画。
 ~~~
 
 [查看案例](cases-collection.zh-CN.md#case-index-e40) · [English](cases-collection.md#case-index-e40) · [↑](#top)
@@ -953,18 +963,21 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 ### 云上公路 · GemosDodo
 
+[作者原帖 ↗](https://www.xiaohongshu.com/explore/6b1e9de4000000000e001ad0) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E4%BA%91%E4%B8%8A%E5%85%AC%E8%B7%AF) · 作者说明货车固定在原地，田野以每秒 5 米的速度向后移动。
+
 **反推提示词**
 
 ~~~text
-把公路和田野放进透明立方体，卡车保持在中心，路面循环后移。
-切到雨夜时让水雾跟随轮胎速度，积水拉长尾灯倒影。
+用 Three.js 和 GLSL 在边长 72 米的立方体中搭建公路、田野和积云。
+货车保持在画面中央，路面与田野每秒后移 5 米。根据轮胎半径同步车轮转速，让路标在远端循环出现。
+允许从晴天切到雨夜，保留同一机位。车轮两侧扬起水雾，尾灯在湿路上拖出两道红色倒影。
 ~~~
 
 [查看案例](cases-collection.zh-CN.md#case-index-e41) · [English](cases-collection.md#case-index-e41) · [↑](#top)
 
 <a name="prompt-index-e42"></a>
 
-### 榫卯纪录片
+### 榫卯纪录片 · 祖师傅的AI工坊
 
 **反推提示词**
 

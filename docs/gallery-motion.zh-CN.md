@@ -2,19 +2,23 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　驾驶与飞行　·　[English](gallery-motion.md) · **简体中文**
 
-# 驾驶与飞行 · 23
+# 驾驶与飞行 · 26
 
 [城市与风景](gallery-worlds.zh-CN.md) · **驾驶与飞行** · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
 
+| **[ASTRA HX-04](cases-collection.zh-CN.md#case-index-e34)** | **[RINGFALL](cases-community.zh-CN.md#case-ringfall)** |
+| :---: | :---: |
+| [![ASTRA HX-04 · 从海上跟拍切到座舱视角](../demos/xhs-hx-04.webp)](../demos/xhs-hx-04.mp4)<br>从海上跟拍切到座舱视角 | [![RINGFALL · 沿行星环穿过烟花](../demos/ringfall.webp)](../demos/ringfall.mp4)<br>沿行星环穿过烟花 |
+
+| **[北京三环雪夜](cases-collection.zh-CN.md#case-index-e39)** | **[梵高画中飞行](cases-collection.zh-CN.md#case-index-e20)** |
+| :---: | :---: |
+| [![北京三环雪夜 · 沿三环驶过雪中的央视大楼](../demos/xhs-beijing-snow.webp)](../demos/xhs-beijing-snow.mp4)<br>沿三环驶过雪中的央视大楼 | [![梵高画中飞行 · 从向日葵花田飞向帆船](../demos/xhs-van-gogh-flight.webp)](../demos/xhs-van-gogh-flight.mp4)<br>从向日葵花田飞向帆船 |
+
 | **[Astra Rally](cases-community.zh-CN.md#case-astra-rally)** | **[Storm Run](cases-community.zh-CN.md#case-storm-run)** |
 | :---: | :---: |
 | [![Astra Rally · 从发车线冲向第一个碎石弯](../demos/astra-rally.webp)](../demos/astra-rally.mp4)<br>从发车线冲向第一个碎石弯 | [![Storm Run · 在灯塔下迎浪穿行](../demos/storm-run.webp)](../demos/storm-run.mp4)<br>在灯塔下迎浪穿行 |
-
-| **[RINGFALL](cases-community.zh-CN.md#case-ringfall)** |
-| :---: |
-| [![RINGFALL · 沿行星环穿过烟花](../demos/ringfall.webp)](../demos/ringfall.mp4)<br>沿行星环穿过烟花 |
 
 | **[Sunflower Drive](cases-community.zh-CN.md#case-sunflower-drive)** | **[Polaris 北极峡湾](cases-community.zh-CN.md#case-arctic-polaris)** |
 | :---: | :---: |

@@ -2,15 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 7
+# 代码与短片 · 9
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
 
-| **[驶向圣诞夜的列车](cases-collection.zh-CN.md#case-christmas-express)** |
+| **[秦皇岛](../README.zh-CN.md#case-index-h15)** |
 | :---: |
-| [![驶向圣诞夜的列车 · 跟拍列车穿过雪夜高架桥](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>跟拍列车穿过雪夜高架桥 |
+| [![秦皇岛 · 灯塔扫过海岬，浪花打上礁石](../demos/xhs-qinhuangdao.webp)](../demos/xhs-qinhuangdao.mp4)<br>灯塔扫过海岬，浪花打上礁石 |
+
+| **[榫卯纪录片](cases-collection.zh-CN.md#case-index-e42)** | **[驶向圣诞夜的列车](cases-collection.zh-CN.md#case-christmas-express)** |
+| :---: | :---: |
+| [![榫卯纪录片 · 看木榫咬合，再拉远到整座木构](../demos/xhs-mortise-tenon.webp)](../demos/xhs-mortise-tenon.mp4)<br>看木榫咬合，再拉远到整座木构 | [![驶向圣诞夜的列车 · 跟拍列车穿过雪夜高架桥](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>跟拍列车穿过雪夜高架桥 |
 
 | **[圣家堂](cases-collection.zh-CN.md#case-sagrada)** | **[江城子·密州出猎](cases-collection.zh-CN.md#case-mizhou)** |
 | :---: | :---: |

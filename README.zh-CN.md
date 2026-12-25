@@ -8,12 +8,12 @@
 
 <a name="gallery"></a>
 
-## 分类画廊 · 105 个动态演示
+## 分类画廊 · 112 个动态演示
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 23</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 23</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 25</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 26</a></th>
 <th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 22</a></th>
 </tr>
 <tr>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 17</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 7</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 9</a></th>
 <th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 13</a></th>
 </tr>
 <tr>
@@ -102,15 +102,15 @@
 | --- | --- | --- |
 | <a name="case-open-shanshui"></a>**《墨落成山》** · Flowith | [8 秒实录](demos/open-shanshui.mp4) | 按 F 进入自由飞行，按 1–4 切换水墨、青绿、泼彩和夜景四种画风。同一套场景既能在 Three.js 实时运行，也能用 Blender 渲染，由 Astra 与 Claude Opus 协作完成，Nano Banana 3 提供绘画素材。[在线体验](https://flowith-ai.github.io/OpenShanshui/examples/web/) · [源码与制作流程](https://github.com/flowith-ai/OpenShanshui) · [反推提示词](docs/prompts.md#prompt-open-shanshui) |
 | <a name="case-shadow-partner"></a>**《影子搭档》** · 追寻 | [第一关通关实录](demos/shadow-partner.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1eaf7f000000000c00f8a1) | 白猫进入日门时，延迟三步的影子需要刚好踩在月台上。作者与 GPT‑6.3 Astra 边试玩边迭代出的五款小游戏之一。[在线试玩](https://zhuixunzhe.github.io/ai-playground/echo/) · [五款游戏源码](https://github.com/ZhuiXunzhe/ai-playground) · [反推提示词](docs/prompts.md#prompt-shadow-partner) |
-| <a name="case-index-h11"></a>**霓虹高架跑酷** · 阳阳 | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E9%98%B3%E9%98%B3%20%E9%9C%93%E8%99%B9%20%E8%B7%91%E9%85%B7) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1ca4e4000000001203bacd) | 冲上倾斜高架时镜头随之侧翻，角色拖出蓝色尾迹。用 GPT‑6.3 Astra + Three.js 约 19 分钟搭出原型，全程无外部素材，原帖附有提示词。 · [反推提示词](docs/prompts.md#prompt-index-h11) |
+| <a name="case-index-h11"></a>**霓虹高架跑酷** · 阳阳 | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E9%98%B3%E9%98%B3%20%E9%9C%93%E8%99%B9%20%E8%B7%91%E9%85%B7) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1ca4e4000000001203bacd) | 冲上倾斜高架时镜头随之侧翻，角色拖出蓝色尾迹。用 GPT‑6.3 Astra + Three.js 约 19 分钟搭出原型，全程无外部素材。 · [反推提示词](docs/prompts.md#prompt-index-h11) |
 | <a name="case-xhs-xiangyang-street"></a>**向阳街** · 程大可（AI版） | [6 秒原帖片段](demos/xhs-xiangyang-street.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1d6ac0000000001203d1e7) | 从跳房子格子走进小卖部，还能找到五毛一局的街机。基于同一套 WebGL 场景分别录制了网页操作与特写镜头，原帖整理了提示词和迭代过程。 · [反推提示词](docs/prompts.md#prompt-xhs-xiangyang-street) |
-| <a name="case-index-h13"></a>**河口湖旅行照变成 3D 场景** · 超大杯芒果冰 | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E8%B6%85%E5%A4%A7%E6%9D%AF%E8%8A%92%E6%9E%9C%E5%86%B0%20%E6%B2%B3%E5%8F%A3%E6%B9%96) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1e129b000000000f02ad19) | 同一处湖景可自由切换季节、时间与天气。把旧照片交给 Astra 在 Blender 里搭景，再通过多子代理反复检查穿帮并优化，评论区附有提示词。 · [反推提示词](docs/prompts.md#prompt-index-h13) |
+| <a name="case-index-h13"></a>**河口湖旅行照变成 3D 场景** · 超大杯芒果冰 | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E8%B6%85%E5%A4%A7%E6%9D%AF%E8%8A%92%E6%9E%9C%E5%86%B0%20%E6%B2%B3%E5%8F%A3%E6%B9%96) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1e129b000000000f02ad19) | 同一处湖景可自由切换季节、时间与天气。把旧照片交给 Astra 在 Blender 里搭景，再通过多子代理反复检查穿帮并优化。 · [反推提示词](docs/prompts.md#prompt-index-h13) |
 | <a name="case-koenji"></a><a name="koenji"></a>**日本高圆寺站台** · norio | [百年切换实录](demos/koenji.mp4) · [小红书原视频 · 0:08 起 · App](https://www.xiaohongshu.com/explore/6b1d6ef6000000000902f915) | 按 T 从 2026 年的夕阳站台一键切到 2126 年，同一排贩卖机与屏蔽门被绿植吞没。使用 GPT‑6.3 Astra（max）不到 40 分钟做出原型。[网页漫游](https://norio.github.io/tokyo-platform/) · [MIT 源码](https://github.com/norio/tokyo-platform) · [反推提示词](docs/prompts.md#prompt-koenji) |
-| <a name="case-index-h15"></a>**《秦皇岛》纯代码 MV** | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E7%A7%A6%E7%9A%87%E5%B2%9B%20%E4%BB%A3%E7%A0%81%20MV) · [小红书原片 · 1:10 起，建议开声音 · App](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) | 小号响起时，海浪、运镜和光线同步推进。由 Astra 分析前奏后用 Three.js 与 GLSL 写出灯塔和海浪，作者微调了两轮着色器，导出规格达 4K / 60 fps。 · [反推提示词](docs/prompts.md#prompt-index-h15) |
+| <a name="case-index-h15"></a>**《秦皇岛》纯代码 MV · 方未知** | [6 秒原帖录屏 · 无声](demos/xhs-qinhuangdao.mp4) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E7%A7%A6%E7%9A%87%E5%B2%9B) · [小红书原片 · 1:10 起，建议开声音 · App](https://www.xiaohongshu.com/explore/6b1e1e23000000002903e485) | 小号响起时，海浪、运镜和光线同步推进。由 Astra 分析前奏后用 Three.js 与 GLSL 写出灯塔和海浪，作者微调了两轮着色器，导出规格达 4K / 60 fps。 · [反推提示词](docs/prompts.md#prompt-index-h15) |
 | <a name="case-index-h16"></a>**《最后一羽》** | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E6%9C%80%E5%90%8E%E4%B8%80%E7%BE%BD%20GPT) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1cf5e00000000029010e0f) | 沿红瓦屋顶跑跳，按住空格滑翔，跟着金鸟飞向钟楼。Astra 调用本地 Blender 约半小时搭出初版，人物动作帧同样由模型直接生成。 · [反推提示词](docs/prompts.md#prompt-index-h16) |
 | <a name="case-xhs-lighthouse-fortress"></a>**灯塔下的五层堡垒** · Missmo | [6 秒原帖片段](demos/xhs-lighthouse-fortress.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1dc80a000000001600a939) | 从海岛灯塔乘电梯直下温室与图书馆，最底层还藏着海底地铁。纯代码重做原有场景的材质和光影，未依赖 Blender 或现成 3D 模型。 · [反推提示词](docs/prompts.md#prompt-xhs-lighthouse-fortress) |
 | <a name="case-index-h18"></a>**SOLARIS PRESSING 黑胶唱机** · 硅星人 | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E7%A1%85%E6%98%9F%E4%BA%BA%20SOLARIS%20PRESSING) · [小红书原视频 · 对比 0:28 和 0:36 · App](https://www.xiaohongshu.com/explore/6b1d0ce2000000002a00d4f5) | 同一张荧光绿唱片在复古唱片目录与电子派对海报风格间切换。支持拖动唱针、调节转速，还能在蓝图模式下拆解唱机结构。 · [反推提示词](docs/prompts.md#prompt-index-h18) |
-| <a name="case-index-h19"></a>**《口袋合成器》** | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E5%8F%A3%E8%A2%8B%E5%90%88%E6%88%90%E5%99%A8%20GPT) · [小红书原视频 · 建议开声音 · App](https://www.xiaohongshu.com/explore/6b1d29d0000000000401d3d7) | 小球弹过 12 个组件，每次碰撞同步触发动效与声音。用 Astra 做出的 12 秒无缝循环，原帖评论区公开了提示词。 · [反推提示词](docs/prompts.md#prompt-index-h19) |
+| <a name="case-index-h19"></a>**《口袋合成器》** | [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=%E5%8F%A3%E8%A2%8B%E5%90%88%E6%88%90%E5%99%A8%20GPT) · [小红书原视频 · 建议开声音 · App](https://www.xiaohongshu.com/explore/6b1d29d0000000000401d3d7) | 小球弹过 12 个组件，每次碰撞同步触发动效与声音。用 Astra 做出的 12 秒无缝循环。 · [反推提示词](docs/prompts.md#prompt-index-h19) |
 
 ## 小红书实作精选
 
@@ -125,10 +125,10 @@
 | 作品 · 作者 | 出处与片段 | 亮点与制作说明 |
 | --- | --- | --- |
 | <a name="case-xhs-wisteria-garden"></a>紫藤秘境花园 · 云川 | [6 秒原帖片段](demos/xhs-wisteria-garden.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1cfb6f000000000901ee57) | 发光紫藤与蝴蝶粒子轨迹很有氛围感，结合 Three.js 与 Blender 并经过多轮光照调优。 · [反推提示词](docs/prompts.md#prompt-xhs-wisteria-garden) |
-| <a name="case-xhs-historical-sailboat"></a>互动 3D 历史帆船 · 一画 | [6 秒原帖片段](demos/xhs-historical-sailboat.mp4) · [小红书原视频与提示词 · App](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) | 船帆、索具结构与水面倒影细节丰富，原帖附有完整提示词可供参考复现。 · [反推提示词](docs/prompts.md#prompt-xhs-historical-sailboat) |
+| <a name="case-xhs-historical-sailboat"></a>互动 3D 历史帆船 · 一画 | [6 秒原帖片段](demos/xhs-historical-sailboat.mp4) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E5%B8%86%E8%88%B9) · [小红书原视频与提示词 · App](https://www.xiaohongshu.com/explore/6b1d48bf0000000028010f77) | 船帆、索具结构与水面倒影细节丰富，原帖附有完整提示词可供参考复现。 · [作者提示词](docs/prompts.md#prompt-xhs-historical-sailboat) |
 | <a name="case-spring-animation"></a>春日动画 · Cat3795 | [6 秒片段](demos/spring-animation.mp4) · [完整成片](https://i.yourimageshare.com/kvNfRdvYC2.mp4) · [作者原帖与源码 · 可能需验证](https://linux.do/t/topic/3349216) | 六段日漫风春日场景，直接通过代码渲染出完整动画成片，原帖公开了源码。 · [反推提示词](docs/prompts.md#prompt-spring-animation) |
-| <a name="case-xhs-fuzz-jam"></a>Fuzz Jam 毛球乐队 · 早睡 | [6 秒原帖片段（含声音）](demos/xhs-fuzz-jam.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) | 内置五种音色，可自由调节音高、编排节奏并导出 WAV 音频，原帖公开了提示词。 · [反推提示词](docs/prompts.md#prompt-xhs-fuzz-jam) |
-| <a name="case-xhs-paper-stars"></a>纸间星旅 · touchwoods | [6 秒原帖片段](demos/xhs-paper-stars.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) | 小狐狸穿过风车草地的低多边形立体绘本效果，约 22 分钟完成，原帖置顶了提示词截图。 · [反推提示词](docs/prompts.md#prompt-xhs-paper-stars) |
+| <a name="case-xhs-fuzz-jam"></a>Fuzz Jam 毛球乐队 · 早睡 | [6 秒原帖片段（含声音）](demos/xhs-fuzz-jam.mp4) · [站内搜索](https://www.xiaohongshu.com/search_result/?keyword=GPT6.3%20%E6%AF%9B%E7%90%83) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1ce8bf00000000280130f3) | 内置五种音色，可自由调节音高、编排节奏并导出 WAV 音频，原帖公开了提示词。 · [作者提示词](docs/prompts.md#prompt-xhs-fuzz-jam) |
+| <a name="case-xhs-paper-stars"></a>纸间星旅 · touchwoods | [6 秒原帖片段](demos/xhs-paper-stars.mp4) · [小红书原视频](https://www.xiaohongshu.com/explore/6b1d11260000000013008f84) | 小狐狸穿过风车草地的低多边形立体绘本效果，约 22 分钟完成，原帖置顶了提示词截图。 · [作者提示词](docs/prompts.md#prompt-xhs-paper-stars) |
 | <a name="case-xhs-ten-browser-games"></a>十款 3D 浏览器游戏 · 安安的游戏 | [6 秒原帖片段](demos/xhs-ten-browser-games.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1d9fcc0000000026013b70) | 一口气做了十款玩法各异的 3D 网页游戏，如《回声旅馆》按 Q 切换年代、《翻滚急件》扫码把手机当手柄，均用 Codex 下的 6.3 Astra 完成。 · [反推提示词](docs/prompts.md#prompt-xhs-ten-browser-games) |
 | <a name="case-xhs-jackie-chan-adventures"></a>成龙历险记 3D 同人游戏 · yangle | [6 秒原帖片段](demos/xhs-jackie-chan-adventures.mp4) · [小红书原视频 · App](https://www.xiaohongshu.com/explore/6b1d140f0000000009019ed6) | 还原度很高的符咒特效、骨骼动画与物理碰撞。配合三张 AI 参考图与多轮提示词调优，约两小时将 Three.js 原型打包进不到 40 MB 的单文件 HTML。 · [反推提示词](docs/prompts.md#prompt-xhs-jackie-chan-adventures) |
 
