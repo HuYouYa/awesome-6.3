@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 16
+# Interactive & Creative · 17
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Living Forest](cases-community.md#case-living-forest)** |
+| :---: |
+| [![Living Forest · Watch branches form on a young maple](../demos/living-forest.webp)](../demos/living-forest.mp4)<br>Watch branches form on a young maple |
 
 | **[One Square Metre](cases-community.md#case-square-metre)** | **[Kestrel 07](cases-community.md#case-kestrel-07)** |
 | :---: | :---: |

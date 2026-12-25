@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 6
+# 代码与短片 · 7
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[驶向圣诞夜的列车](cases-collection.zh-CN.md#case-christmas-express)** |
+| :---: |
+| [![驶向圣诞夜的列车 · 跟拍列车穿过雪夜高架桥](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>跟拍列车穿过雪夜高架桥 |
 
 | **[圣家堂](cases-collection.zh-CN.md#case-sagrada)** | **[江城子·密州出猎](cases-collection.zh-CN.md#case-mizhou)** |
 | :---: | :---: |

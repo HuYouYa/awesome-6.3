@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 6
+# Code & Short Films · 7
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[The Christmas Express (驶向圣诞夜的列车)](cases-collection.md#case-christmas-express)** |
+| :---: |
+| [![The Christmas Express (驶向圣诞夜的列车) · Follow the train along the snowy viaduct](../demos/christmas-express.webp)](../demos/christmas-express.mp4)<br>Follow the train along the snowy viaduct |
 
 | **[Sagrada Família](cases-collection.md#case-sagrada)** | **[Mizhou Ride](cases-collection.md#case-mizhou)** |
 | :---: | :---: |

@@ -2,11 +2,23 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 18
+# Worlds & Landscapes · 23
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Kowloon Walled City: Rainy Night (九龙城寨·雨夜)](cases-collection.md#case-kowloon-rain)** | **[Autumn Maple Shore (拾秋·枫汀)](cases-collection.md#case-autumn-lake)** |
+| :---: | :---: |
+| [![Kowloon Walled City: Rainy Night (九龙城寨·雨夜) · Descend into the walled city on a rainy night](../demos/kowloon-rain.webp)](../demos/kowloon-rain.mp4)<br>Descend into the walled city on a rainy night | [![Autumn Maple Shore (拾秋·枫汀) · Walk beside a sunlit autumn lake](../demos/autumn-lake.webp)](../demos/autumn-lake.mp4)<br>Walk beside a sunlit autumn lake |
+
+| **[CUHK-Shenzhen Walk (漫游港中深)](cases-collection.md#case-cuhksz-walk)** | **[Atlas](cases-community.md#case-atlas-world)** |
+| :---: | :---: |
+| [![CUHK-Shenzhen Walk (漫游港中深) · Walk through Muse College as the light changes](../demos/cuhksz-walk.webp)](../demos/cuhksz-walk.mp4)<br>Walk through Muse College as the light changes | [![Atlas · Fly over the river toward the Manhattan skyline](../demos/atlas-world.webp)](../demos/atlas-world.mp4)<br>Fly over the river toward the Manhattan skyline |
+
+| **[Old London Bridge 1600](cases-community.md#case-old-london)** |
+| :---: |
+| [![Old London Bridge 1600 · Step from a painting onto the old bridge](../demos/old-london.webp)](../demos/old-london.mp4)<br>Step from a painting onto the old bridge |
 
 | **[Sun Moon Lake](cases-featured.md#case-sun-moon-lake)** | **[Voidbloom](cases-featured.md#case-voidbloom)** |
 | :---: | :---: |

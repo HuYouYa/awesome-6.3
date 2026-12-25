@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 16
+# 交互与创作 · 17
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Living Forest](cases-community.zh-CN.md#case-living-forest)** |
+| :---: |
+| [![Living Forest · 看红枫幼苗抽枝展叶](../demos/living-forest.webp)](../demos/living-forest.mp4)<br>看红枫幼苗抽枝展叶 |
 
 | **[One Square Metre 一平方米](cases-community.zh-CN.md#case-square-metre)** | **[Kestrel 07](cases-community.zh-CN.md#case-kestrel-07)** |
 | :---: | :---: |

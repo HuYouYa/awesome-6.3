@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 20
+# Games & Narrative · 22
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[The Long Way North](cases-community.md#case-long-way-north)** | **[Forbidden City: Night of the Undead 1.2.0](cases-community.md#case-forbidden-night)** |
+| :---: | :---: |
+| [![The Long Way North · Follow a wind-up train through a snowy junction](../demos/long-way-north.webp)](../demos/long-way-north.mp4)<br>Follow a wind-up train through a snowy junction | [![Forbidden City: Night of the Undead 1.2.0 · Run across the moonlit palace bridge](../demos/forbidden-night.webp)](../demos/forbidden-night.mp4)<br>Run across the moonlit palace bridge |
 
 | **[Duskward](cases-featured.md#case-duskward)** | **[Rage Room](cases-featured.md#case-rage-room)** |
 | :---: | :---: |
