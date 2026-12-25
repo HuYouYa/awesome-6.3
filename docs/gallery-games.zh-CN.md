@@ -1,0 +1,51 @@
+<a name="top"></a>
+
+[全部画廊](../README.zh-CN.md#gallery)　/　游戏与叙事　·　[English](gallery-games.md) · **简体中文**
+
+# 游戏与叙事 · 20
+
+[城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · **游戏与叙事** · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
+
+点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Duskward](cases-featured.zh-CN.md#case-duskward)** | **[Rage Room](cases-featured.zh-CN.md#case-rage-room)** |
+| :---: | :---: |
+| [![Duskward · 镜骑士对决中的光环与剑光](../demos/duskward.webp)](https://www.reddit.com/r/aigamedev/comments/1yq0x4s/gpt63_astra_threejs_this_entire_boss_fight_runs/)<br>镜骑士对决中的光环与剑光 | [![Rage Room · 穿过涂满喷漆的公寓](../demos/rage-room.webp)](https://linuskon.github.io/rage-room/assets/flight-Boyvrqy-.webm)<br>穿过涂满喷漆的公寓 |
+
+| **[云上活字局](cases-featured.zh-CN.md#case-skybound-press)** | **[Asterwind Online](cases-featured.zh-CN.md#case-asterwind)** |
+| :---: | :---: |
+| [![云上活字局 · 踩着梨木活字收集墨滴](../demos/skybound-press.webp)](../demos/skybound-press.mp4)<br>踩着梨木活字收集墨滴 | [![Asterwind Online · 切换五种职业查看造型与技能](../demos/asterwind.webp)](../demos/asterwind.mp4)<br>切换五种职业查看造型与技能 |
+
+| **[爱迪生大宅 3D](cases-featured.zh-CN.md#case-edison-mansion)** | **[Infinite Walk](cases-featured.zh-CN.md#case-infinite-walk)** |
+| :---: | :---: |
+| [![爱迪生大宅 3D · 上下对照重制版与 3D 大宅](../demos/edison-mansion.webp)](https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/media/Edison-Mansion-Comparison.mp4)<br>上下对照重制版与 3D 大宅 | [![Infinite Walk · 红伞穿过错视楼梯，城市缩成地图](../demos/infinite-walk.webp)](https://codexarcade.com/assets/previews/infinite-walk-story.mp4)<br>红伞穿过错视楼梯，城市缩成地图 |
+
+| **[Crossfall](cases-featured.zh-CN.md#case-crossfall)** | **[Crush It All](cases-featured.zh-CN.md#case-crush)** |
+| :---: | :---: |
+| [![Crossfall · 从黄昏广场打到沙城](../demos/crossfall.webp)](https://github.com/jinkgames/crossfall/blob/main/play/Crossfall.mp4)<br>从黄昏广场打到沙城 | [![Crush It All · 液压机把跑车压成薄片](../demos/crush.webp)](../demos/crush.mp4)<br>液压机把跑车压成薄片 |
+
+| **[Starglade](cases-featured.zh-CN.md#case-starglade)** | **[Les Catalan Rooms](cases-featured.zh-CN.md#case-catalan)** |
+| :---: | :---: |
+| [![Starglade · 同一角色切换三套造型](../demos/starglade.webp)](../demos/starglade.mp4)<br>同一角色切换三套造型 | [![Les Catalan Rooms · 外婆家的圣诞夜录像](../demos/catalan.webp)](../demos/catalan.mp4)<br>外婆家的圣诞夜录像 |
+
+| **[Mossmere](cases-collection.zh-CN.md#case-mossmere)** | **[一村灯火](cases-collection.zh-CN.md#case-village-lights)** |
+| :---: | :---: |
+| [![Mossmere · 云鲸飞过微缩小镇](../demos/mossmere.webp)](https://github.com/emollick/mossmere/blob/78c7205387037bc0733615479f60dc5b67703e7c/Mossmere-v4.5-sky-and-interiors.mp4)<br>云鲸飞过微缩小镇 | [![一村灯火 · 林家村从秋日走入冬夜](../demos/village-lights.webp)](https://github.com/ki123-gif/a-game/blob/main/%E4%B8%80%E6%9D%91%E7%81%AF%E7%81%AB-%E9%A2%84%E5%91%8A%E7%89%87.mp4)<br>林家村从秋日走入冬夜 |
+
+| **[Mothlight](../README.zh-CN.md#case-mothlight)** | **[影子搭档](../README.zh-CN.md#case-shadow-partner)** |
+| :---: | :---: |
+| [![Mothlight · 月夜里的平台跳跃](../demos/mothlight.webp)](../demos/mothlight.mp4)<br>月夜里的平台跳跃 | [![影子搭档 · 白猫与影子同步解谜](../demos/shadow-partner.webp)](../demos/shadow-partner.mp4)<br>白猫与影子同步解谜 |
+
+| **[Hollow Wake 2.0](cases-collection.zh-CN.md#case-hollow-wake)** | **[Cinder Choir](cases-collection.zh-CN.md#case-cinder-choir)** |
+| :---: | :---: |
+| [![Hollow Wake 2.0 · 昏暗太空舱里的探索](../demos/hollow-wake.webp)](../demos/hollow-wake.mp4)<br>昏暗太空舱里的探索 | [![Cinder Choir · 落地冲击与残留的焦痕](../demos/cinder-choir.webp)](../demos/cinder-choir.mp4)<br>落地冲击与残留的焦痕 |
+
+| **[Ashen Vow](cases-collection.zh-CN.md#case-ashen-vow)** | **[成龙历险记](../README.zh-CN.md#case-xhs-jackie-chan-adventures)** |
+| :---: | :---: |
+| [![Ashen Vow · 庭院中的火圈与腾跃](../demos/ashen-vow.webp)](https://cdn.evolink.ai/blog/gpt-6-3-astra-game/20261214-72d64257/ashen-vow-run.mp4)<br>庭院中的火圈与腾跃 | [![成龙历险记 · 3D 同人游戏的动作与特效](../demos/xhs-jackie-chan-adventures.webp)](../demos/xhs-jackie-chan-adventures.mp4)<br>3D 同人游戏的动作与特效 |
+
+| **[向阳街](../README.zh-CN.md#case-xhs-xiangyang-street)** | **[十款浏览器游戏](../README.zh-CN.md#case-xhs-ten-browser-games)** |
+| :---: | :---: |
+| [![向阳街 · 从街边走进小卖部](../demos/xhs-xiangyang-street.webp)](../demos/xhs-xiangyang-street.mp4)<br>从街边走进小卖部 | [![十款浏览器游戏 · 从回声旅馆到翻滚急件](../demos/xhs-ten-browser-games.webp)](../demos/xhs-ten-browser-games.mp4)<br>从回声旅馆到翻滚急件 |
+
+[全部画廊](../README.zh-CN.md#gallery) · [回到顶部](#top)

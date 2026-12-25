@@ -1,0 +1,45 @@
+<a name="top"></a>
+
+[All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
+
+# Interactive & Creative · 16
+
+[Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
+
+Open an image for the demo or the title for project details and source links.
+
+| **[One Square Metre](cases-community.md#case-square-metre)** | **[Kestrel 07](cases-community.md#case-kestrel-07)** |
+| :---: | :---: |
+| [![One Square Metre · Brush through grass under a clothesline](../demos/square-metre.webp)](../demos/square-metre.mp4)<br>Brush through grass under a clothesline | [![Kestrel 07 · Watch the mech shift its weight as it walks](../demos/kestrel-07.webp)](../demos/kestrel-07.mp4)<br>Watch the mech shift its weight as it walks |
+
+| **[Git Cathedral](cases-community.md#case-git-cathedral)** | **[Hand Study](cases-community.md#case-hand-study)** |
+| :---: | :---: |
+| [![Git Cathedral · Hover over stained glass to read Three.js commits](../demos/git-cathedral.webp)](../demos/git-cathedral.mp4)<br>Hover over stained glass to read Three.js commits | [![Hand Study · Switch from a fist to a wireframe peace sign](../demos/hand-study.webp)](../demos/hand-study.mp4)<br>Switch from a fist to a wireframe peace sign |
+
+| **[Open House](cases-featured.md#case-open-house)** | **[Handcraft](cases-featured.md#case-handcraft)** |
+| :---: | :---: |
+| [![Open House · From the living room through the kitchen to the deck](../demos/open-house.webp)](../demos/open-house.mp4)<br>From the living room through the kitchen to the deck | [![Handcraft · Fingers close and the wrist yields under load](../demos/handcraft.webp)](../demos/handcraft.mp4)<br>Fingers close and the wrist yields under load |
+
+| **[Open Grand](cases-featured.md#case-open-grand)** | **[Meridian](cases-featured.md#case-meridian)** |
+| :---: | :---: |
+| [![Open Grand · Piano hammers & vibrating soundboard](../demos/open-grand.webp)](../demos/open-grand.mp4)<br>Piano hammers & vibrating soundboard | [![Meridian · Clockwork Earth under a glass dome](../demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4)<br>Clockwork Earth under a glass dome |
+
+| **[Pelagia](cases-collection.md#case-pelagia)** | **[Kiln Studio](cases-collection.md#case-kiln)** |
+| :---: | :---: |
+| [![Pelagia · Glowing jellyfish following your cursor](../demos/pelagia.webp)](../demos/pelagia.mp4)<br>Glowing jellyfish following your cursor | [![Kiln Studio · Wheel-thrown pottery shapes & glazes](../demos/kiln.webp)](../demos/kiln.mp4)<br>Wheel-thrown pottery shapes & glazes |
+
+| **[TreeGen Studio](cases-collection.md#case-treegen)** | **[Cloud Lab](cases-collection.md#case-cloud-lab)** |
+| :---: | :---: |
+| [![TreeGen Studio · Procedural oak canopies from fresh seeds](../demos/treegen.webp)](../demos/treegen.mp4)<br>Procedural oak canopies from fresh seeds | [![Cloud Lab · Flying through dynamically lit clouds](../demos/cloud-lab.webp)](https://cloud-lab-lovis.vercel.app/film.mp4)<br>Flying through dynamically lit clouds |
+
+| **[Fuzz Jam](../README.md#case-xhs-fuzz-jam)** | **[Akane · 蝶引月華](cases-collection.md#case-akane)** |
+| :---: | :---: |
+| [![Fuzz Jam · Rhythm sequencer with fuzzy bandmates](../demos/xhs-fuzz-jam.webp)](../demos/xhs-fuzz-jam.mp4)<br>Rhythm sequencer with fuzzy bandmates | [![Akane · 蝶引月華 · Eyes tracking a fluttering butterfly](../demos/akane.webp)](../demos/akane.mp4)<br>Eyes tracking a fluttering butterfly |
+
+Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astra-akane](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
+
+| **[Five-Story Lighthouse Fortress](../README.md#case-xhs-lighthouse-fortress)** | **[OpenShanshui](../README.md#case-open-shanshui)** |
+| :---: | :---: |
+| [![Five-Story Lighthouse Fortress · Descending from island to subway](../demos/xhs-lighthouse-fortress.webp)](../demos/xhs-lighthouse-fortress.mp4)<br>Descending from island to subway | [![OpenShanshui · Mountains switching across four ink styles](../demos/open-shanshui.webp)](../demos/open-shanshui.mp4)<br>Mountains switching across four ink styles |
+
+[All galleries](../README.md#gallery) · [Back to top](#top)

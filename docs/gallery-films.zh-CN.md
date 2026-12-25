@@ -1,0 +1,23 @@
+<a name="top"></a>
+
+[全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
+
+# 代码与短片 · 6
+
+[城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
+
+点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[圣家堂](cases-collection.zh-CN.md#case-sagrada)** | **[江城子·密州出猎](cases-collection.zh-CN.md#case-mizhou)** |
+| :---: | :---: |
+| [![圣家堂 · 塔顶十字架缓缓就位](../demos/sagrada.webp)](https://sagrada.krish.sh/watch?frame=2314)<br>塔顶十字架缓缓就位 | [![江城子·密州出猎 · 从俯瞰切到随骑](../demos/mizhou.webp)](../demos/mizhou.mp4)<br>从俯瞰切到随骑 |
+
+| **[春日动画](../README.zh-CN.md#case-spring-animation)** | **[纸间星旅](../README.zh-CN.md#case-xhs-paper-stars)** |
+| :---: | :---: |
+| [![春日动画 · 用代码串起日漫风春景](../demos/spring-animation.webp)](../demos/spring-animation.mp4)<br>用代码串起日漫风春景 | [![纸间星旅 · 狐狸穿过立体绘本](../demos/xhs-paper-stars.webp)](../demos/xhs-paper-stars.mp4)<br>狐狸穿过立体绘本 |
+
+| **[C++ 动画风格库](cases-collection.zh-CN.md#case-cpp-styles-113)** | **[Zero Likes](cases-collection.zh-CN.md#case-zero-likes)** |
+| :---: | :---: |
+| [![C++ 动画风格库 · 第 113 号样片](../demos/cpp-styles-113.webp)](https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/skills/code-to-video-cpp/library/previews/113.mp4)<br>第 113 号样片 | [![Zero Likes · 鹈鹕骑车的局部形变](../demos/zero-likes.webp)](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#2d-animated-ai-mega-slop)<br>鹈鹕骑车的局部形变 |
+
+[全部画廊](../README.zh-CN.md#gallery) · [回到顶部](#top)

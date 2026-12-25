@@ -1,0 +1,45 @@
+<a name="top"></a>
+
+[全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
+
+# 交互与创作 · 16
+
+[城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
+
+点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[One Square Metre 一平方米](cases-community.zh-CN.md#case-square-metre)** | **[Kestrel 07](cases-community.zh-CN.md#case-kestrel-07)** |
+| :---: | :---: |
+| [![One Square Metre 一平方米 · 拨动晾衣绳下的草叶](../demos/square-metre.webp)](../demos/square-metre.mp4)<br>拨动晾衣绳下的草叶 | [![Kestrel 07 · 看机甲迈步时重心如何转移](../demos/kestrel-07.webp)](../demos/kestrel-07.mp4)<br>看机甲迈步时重心如何转移 |
+
+| **[Git Cathedral](cases-community.zh-CN.md#case-git-cathedral)** | **[Hand Study](cases-community.zh-CN.md#case-hand-study)** |
+| :---: | :---: |
+| [![Git Cathedral · 移到彩窗上查看 Three.js 提交记录](../demos/git-cathedral.webp)](../demos/git-cathedral.mp4)<br>移到彩窗上查看 Three.js 提交记录 | [![Hand Study · 从握拳切换到线框剪刀手](../demos/hand-study.webp)](../demos/hand-study.mp4)<br>从握拳切换到线框剪刀手 |
+
+| **[Open House](cases-featured.zh-CN.md#case-open-house)** | **[Handcraft](cases-featured.zh-CN.md#case-handcraft)** |
+| :---: | :---: |
+| [![Open House · 从客厅穿过厨房走到露台](../demos/open-house.webp)](../demos/open-house.mp4)<br>从客厅穿过厨房走到露台 | [![Handcraft · 手指握紧提手，手腕随重量下沉](../demos/handcraft.webp)](../demos/handcraft.mp4)<br>手指握紧提手，手腕随重量下沉 |
+
+| **[Open Grand](cases-featured.zh-CN.md#case-open-grand)** | **[Meridian](cases-featured.zh-CN.md#case-meridian)** |
+| :---: | :---: |
+| [![Open Grand · 看琴槌击弦和音板振动](../demos/open-grand.webp)](../demos/open-grand.mp4)<br>看琴槌击弦和音板振动 | [![Meridian · 玻璃穹顶下的机械地球](../demos/meridian.webp)](https://oofangoo.github.io/Meridian/Meridian.mp4)<br>玻璃穹顶下的机械地球 |
+
+| **[Pelagia](cases-collection.zh-CN.md#case-pelagia)** | **[一日陶坊](cases-collection.zh-CN.md#case-kiln)** |
+| :---: | :---: |
+| [![Pelagia · 让发光水母跟随鼠标游动](../demos/pelagia.webp)](../demos/pelagia.mp4)<br>让发光水母跟随鼠标游动 | [![一日陶坊 · 陶轮上的器型与釉色](../demos/kiln.webp)](../demos/kiln.mp4)<br>陶轮上的器型与釉色 |
+
+| **[TreeGen Studio](cases-collection.zh-CN.md#case-treegen)** | **[Cloud Lab](cases-collection.zh-CN.md#case-cloud-lab)** |
+| :---: | :---: |
+| [![TreeGen Studio · 同一种橡树的不同树冠](../demos/treegen.webp)](../demos/treegen.mp4)<br>同一种橡树的不同树冠 | [![Cloud Lab · 穿过光照变化的云层](../demos/cloud-lab.webp)](https://cloud-lab-lovis.vercel.app/film.mp4)<br>穿过光照变化的云层 |
+
+| **[Fuzz Jam](../README.zh-CN.md#case-xhs-fuzz-jam)** | **[茜·蝶引月華](cases-collection.zh-CN.md#case-akane)** |
+| :---: | :---: |
+| [![Fuzz Jam · 毛球乐队的节奏编排](../demos/xhs-fuzz-jam.webp)](../demos/xhs-fuzz-jam.mp4)<br>毛球乐队的节奏编排 | [![茜·蝶引月華 · 视线随蝴蝶移动](../demos/akane.webp)](../demos/akane.mp4)<br>视线随蝴蝶移动 |
+
+Akane · 蝶引月華 by VdustR — [https://github.com/VdustR/demo-gpt-6.3-astra-akane](https://github.com/VdustR/demo-gpt-6.3-astra-akane)
+
+| **[灯塔下的五层堡垒](../README.zh-CN.md#case-xhs-lighthouse-fortress)** | **[墨落成山](../README.zh-CN.md#case-open-shanshui)** |
+| :---: | :---: |
+| [![灯塔下的五层堡垒 · 从海岛深入地下](../demos/xhs-lighthouse-fortress.webp)](../demos/xhs-lighthouse-fortress.mp4)<br>从海岛深入地下 | [![墨落成山 · 山峦切换四种画风](../demos/open-shanshui.webp)](../demos/open-shanshui.mp4)<br>山峦切换四种画风 |
+
+[全部画廊](../README.zh-CN.md#gallery) · [回到顶部](#top)

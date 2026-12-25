@@ -1,0 +1,39 @@
+<a name="top"></a>
+
+[全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
+
+# 科学与实验 · 13
+
+[城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
+
+点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Inkwake](cases-community.zh-CN.md#case-inkwake)** | **[EmilyDuet 同题作品库](cases-community.zh-CN.md#case-emily-bench)** |
+| :---: | :---: |
+| [![Inkwake · 跟着红帆看黑白海湾恢复色彩](../demos/inkwake.webp)](../demos/inkwake.mp4)<br>跟着红帆看黑白海湾恢复色彩 | [![EmilyDuet 同题作品库 · 穿过 Max 版霓虹峡谷](../demos/emily-bench.webp)](../demos/emily-bench.mp4)<br>穿过 Max 版霓虹峡谷 |
+
+| **[ASTERIA 程序化宇宙](cases-community.zh-CN.md#case-asteria-space)** | **[BX3D · River Fork](cases-featured.zh-CN.md#case-bx3d)** |
+| :---: | :---: |
+| [![ASTERIA 程序化宇宙 · 从可观测宇宙拉近到星系纤维网](../demos/asteria-space.webp)](../demos/asteria-space.mp4)<br>从可观测宇宙拉近到星系纤维网 | [![BX3D · River Fork · 在 NES 上绕过河岸山坡](../demos/bx3d.webp)](https://www.bxfoundry.com/bx3d/river-fork_720p.mp4)<br>在 NES 上绕过河岸山坡 |
+
+| **[Press It All](cases-featured.zh-CN.md#case-crush)** | **[LightCone](cases-featured.zh-CN.md#case-lightcone)** |
+| :---: | :---: |
+| [![Press It All · 慢看液压板下的玻璃碎裂](../demos/press-it-all.webp)](https://raw.githubusercontent.com/saturndec/press-it-all/main/docs/press-preview.gif)<br>慢看液压板下的玻璃碎裂 | [![LightCone · 回看湖边的第二个清晨](../demos/lightcone.webp)](../demos/lightcone.mp4)<br>回看湖边的第二个清晨 |
+
+| **[Opensky](cases-featured.zh-CN.md#case-opensky)** | **[安提基特拉机械](cases-collection.zh-CN.md#case-antikythera)** |
+| :---: | :---: |
+| [![Opensky · 用语音核对相机评论](../demos/opensky.webp)](https://saadkamal.github.io/opensky/demo/shopping.mp4)<br>用语音核对相机评论 | [![安提基特拉机械 · 十九年月相与齿轮分解](../demos/antikythera.webp)](../demos/antikythera.mp4)<br>十九年月相与齿轮分解 |
+
+| **[Strata](../README.zh-CN.md#case-strata)** | **[EVO-RUA](cases-collection.zh-CN.md#case-evo-rua)** |
+| :---: | :---: |
+| [![Strata · 从微观尺度拉远到数据中心](../demos/strata.webp)](../demos/strata.mp4)<br>从微观尺度拉远到数据中心 | [![EVO-RUA · 双臂机器人分拣传送带物品](../demos/evo-rua.webp)](../demos/evo-rua.webp)<br>双臂机器人分拣传送带物品 |
+
+| **[Bang 猜想](cases-collection.zh-CN.md#case-bang-planks)** | **[最小模数](cases-collection.zh-CN.md#case-minimum-modulus)** |
+| :---: | :---: |
+| [![Bang 猜想 · 三条平行带覆盖椭圆](../demos/bang-planks.webp)](../demos/bang-planks.mp4)<br>三条平行带覆盖椭圆 | [![最小模数 · 枚举三十五种取法](../demos/minimum-modulus.webp)](../demos/minimum-modulus.mp4)<br>枚举三十五种取法 |
+
+| **[Sheehan 特例](cases-collection.zh-CN.md#case-sheehan-k5)** |
+| :---: |
+| [![Sheehan 特例 · 完全图的十二条回路](../demos/sheehan-k5.webp)](../demos/sheehan-k5.mp4)<br>完全图的十二条回路 |
+
+[全部画廊](../README.zh-CN.md#gallery) · [回到顶部](#top)

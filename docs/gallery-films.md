@@ -1,0 +1,23 @@
+<a name="top"></a>
+
+[All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
+
+# Code & Short Films · 6
+
+[Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
+
+Open an image for the demo or the title for project details and source links.
+
+| **[Sagrada Família](cases-collection.md#case-sagrada)** | **[Mizhou Ride](cases-collection.md#case-mizhou)** |
+| :---: | :---: |
+| [![Sagrada Família · Lowering the central tower cross](../demos/sagrada.webp)](https://sagrada.krish.sh/watch?frame=2314)<br>Lowering the central tower cross | [![Mizhou Ride · Cutting from aerial view to horseback](../demos/mizhou.webp)](../demos/mizhou.mp4)<br>Cutting from aerial view to horseback |
+
+| **[Spring Animation](../README.md#case-spring-animation)** | **[Paper Stars](../README.md#case-xhs-paper-stars)** |
+| :---: | :---: |
+| [![Spring Animation · Anime-style spring vignettes in code](../demos/spring-animation.webp)](../demos/spring-animation.mp4)<br>Anime-style spring vignettes in code | [![Paper Stars · A fox crossing a pop-up storybook](../demos/xhs-paper-stars.webp)](../demos/xhs-paper-stars.mp4)<br>A fox crossing a pop-up storybook |
+
+| **[C++ Animation Style Library](cases-collection.md#case-cpp-styles-113)** | **[Zero Likes](cases-collection.md#case-zero-likes)** |
+| :---: | :---: |
+| [![C++ Animation Style Library · Sample #113](../demos/cpp-styles-113.webp)](https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/skills/code-to-video-cpp/library/previews/113.mp4)<br>Sample #113 | [![Zero Likes · Local mesh warp of a cycling pelican](../demos/zero-likes.webp)](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#2d-animated-ai-mega-slop)<br>Local mesh warp of a cycling pelican |
+
+[All galleries](../README.md#gallery) · [Back to top](#top)
