@@ -2,11 +2,23 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 32
+# Driving & Flight · 37
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Potomac Skies](cases-community-2.md#case-potomac-skies)** | **[STILLBREAK · Riptide](cases-community-2.md#case-stillbreak)** |
+| :---: | :---: |
+| [![Potomac Skies · Follow a biplane past the Reflecting Pool](../demos/potomac-skies.webp)](../demos/potomac-skies.mp4)<br>Follow a biplane past the Reflecting Pool | [![STILLBREAK · Riptide · Jump from a rooftop toward a standing wave](../demos/stillbreak.webp)](../demos/stillbreak.mp4)<br>Jump from a rooftop toward a standing wave |
+
+| **[Lowtrace](cases-community-2.md#case-lowtrace)** | **[Dustwake](cases-community-2.md#case-dustwake)** |
+| :---: | :---: |
+| [![Lowtrace · Leave the summit and deploy the canopy](../demos/lowtrace.webp)](../demos/lowtrace.mp4)<br>Leave the summit and deploy the canopy | [![Dustwake · Leave the wooden ramp for a desert ridge](../demos/dustwake.webp)](../demos/dustwake.mp4)<br>Leave the wooden ramp for a desert ridge |
+
+| **[Rimefall](cases-community-2.md#case-rimefall)** |
+| :---: |
+| [![Rimefall · Pick up speed on a snowy descent](../demos/rimefall.webp)](../demos/rimefall.mp4)<br>Pick up speed on a snowy descent |
 
 | **[Blind Crest](cases-community.md#case-blind-crest)** | **[FALL LINE](cases-community.md#case-fall-line)** |
 | :---: | :---: |

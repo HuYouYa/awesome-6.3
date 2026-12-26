@@ -2,11 +2,23 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　游戏与叙事　·　[English](gallery-games.md) · **简体中文**
 
-# 游戏与叙事 · 34
+# 游戏与叙事 · 39
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · **游戏与叙事** · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Whisker Bay](cases-community-2.zh-CN.md#case-whisker-bay)** | **[ECHO：记忆的回廊](cases-community-2.zh-CN.md#case-echo-corridor)** |
+| :---: | :---: |
+| [![Whisker Bay · 沿海港奔跑跳跃](../demos/whisker-bay.webp)](../demos/whisker-bay.mp4)<br>沿海港奔跑跳跃 | [![ECHO：记忆的回廊 · 踏上机关后倒回时间](../demos/echo-corridor.webp)](../demos/echo-corridor.mp4)<br>踏上机关后倒回时间 |
+
+| **[Find Santa in Korea](cases-community-2.zh-CN.md#case-santa-korea)** | **[Core Breach](cases-community-2.zh-CN.md#case-core-breach)** |
+| :---: | :---: |
+| [![Find Santa in Korea · 在首尔清溪川寻找目标](../demos/santa-korea.webp)](../demos/santa-korea.mp4)<br>在首尔清溪川寻找目标 | [![Core Breach · 操纵钻机钻入体素地层](../demos/core-breach.webp)](../demos/core-breach.mp4)<br>操纵钻机钻入体素地层 |
+
+| **[Pip Virtual Pet](cases-community-2.zh-CN.md#case-pip-pet)** |
+| :---: |
+| [![Pip Virtual Pet · 看 Pip 在暖灯下好奇地张望](../demos/pip-pet.webp)](../demos/pip-pet.mp4)<br>看 Pip 在暖灯下好奇地张望 |
 
 | **[Aftershock](../README.zh-CN.md#case-index-h7)** | **[RUPTURE](cases-community.zh-CN.md#case-rupture)** |
 | :---: | :---: |

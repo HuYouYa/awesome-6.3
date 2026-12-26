@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 15
+# Science & Experiments · 19
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[AeroLab GEnx-1B](cases-community-2.md#case-aerolab-genx)** | **[Chornobyl Spatial Archive](cases-community-2.md#case-chornobyl-archive)** |
+| :---: | :---: |
+| [![AeroLab GEnx-1B · Switch from the nacelle to a cutaway](../demos/aerolab-genx.webp)](../demos/aerolab-genx.mp4)<br>Switch from the nacelle to a cutaway | [![Chornobyl Spatial Archive · Compare three periods from the same angle](../demos/chornobyl-archive.webp)](../demos/chornobyl-archive.mp4)<br>Compare three periods from the same angle |
+
+| **[Imago Mundi](cases-community-2.md#case-imago-mundi)** | **[Soundings · Apollo 11](cases-community-2.md#case-soundings-museum)** |
+| :---: | :---: |
+| [![Imago Mundi · Select locations on a Babylonian map](../demos/imago-mundi.webp)](../demos/imago-mundi.mp4)<br>Select locations on a Babylonian map | [![Soundings · Apollo 11 · Walk between the Apollo 11 photo exhibits](../demos/soundings-museum.webp)](../demos/soundings-museum.mp4)<br>Walk between the Apollo 11 photo exhibits |
 
 | **[Sierra Water](cases-community.md#case-sierra-water)** | **[GLSL Studies](cases-community.md#case-glsl-studies)** |
 | :---: | :---: |

@@ -6,15 +6,17 @@
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b><br><a href="#gallery">画廊</a> · <a href="#casebooks">索引</a> · <a href="#play">试玩</a> · <a href="#community-picks">社区</a> · <a href="docs/prompts.md">提示词</a> · <a href="#case-notes">拆解</a></p>
 
+<p align="center"><a href="docs/cases-community-2.zh-CN.md"><b>12 月 25 日更新 · 社区第二辑 82 例</b></a> · 293 条案例，161 个动态演示</p>
+
 <a name="gallery"></a>
 
-## 分类画廊 · 144 个动态演示
+## 分类画廊 · 161 个动态演示
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 29</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 32</a></th>
-<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 34</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 31</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 37</a></th>
+<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 39</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-worlds.zh-CN.md"><img src="demos/chicago.webp" width="448" alt="芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河"></a><br><a href="docs/cases-featured.zh-CN.md#case-chicago">芝加哥漫游</a></td>
@@ -22,9 +24,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.zh-CN.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · 切换五种职业查看造型与技能"></a><br><a href="docs/cases-featured.zh-CN.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 21</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 22</a></th>
 <th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 13</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 15</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 19</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.zh-CN.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre 一平方米 · 拨动晾衣绳下的草叶"></a><br><a href="docs/cases-community.zh-CN.md#case-square-metre">一平方米</a></td>
@@ -41,7 +43,8 @@
 | --- | :---: | --- |
 | **[精选案例](docs/cases-featured.zh-CN.md)** | 37 | [日月潭](docs/cases-featured.zh-CN.md#case-sun-moon-lake) · [Starglade](docs/cases-featured.zh-CN.md#case-starglade) · [Open Grand](docs/cases-featured.zh-CN.md#case-open-grand) |
 | **[扩展合集](docs/cases-collection.zh-CN.md)** | 52 | [Le Pli](docs/cases-collection.zh-CN.md#case-le-pli) · [Swingverse](docs/cases-collection.zh-CN.md#case-swingverse) · [Pelagia](docs/cases-collection.zh-CN.md#case-pelagia) |
-| **[社区案例](docs/cases-community.zh-CN.md)** | 91 | [Northern Run](docs/cases-community.zh-CN.md#case-northern-run) · [Git Cathedral](docs/cases-community.zh-CN.md#case-git-cathedral) · [ASTERIA 程序化宇宙](docs/cases-community.zh-CN.md#case-asteria-space) |
+| **[社区案例 · 第二辑](docs/cases-community-2.zh-CN.md)** | 82 | [《水月间·姑苏园林》](docs/cases-community-2.zh-CN.md#case-shuiyue-garden) · [Whisker Bay](docs/cases-community-2.zh-CN.md#case-whisker-bay) · [AeroLab GEnx-1B](docs/cases-community-2.zh-CN.md#case-aerolab-genx) |
+| **[社区案例 · 第一辑](docs/cases-community.zh-CN.md)** | 91 | [Northern Run](docs/cases-community.zh-CN.md#case-northern-run) · [Git Cathedral](docs/cases-community.zh-CN.md#case-git-cathedral) · [ASTERIA 程序化宇宙](docs/cases-community.zh-CN.md#case-asteria-space) |
 
 <details>
 <summary>展开各合集的分类目录和更多推荐</summary>
@@ -62,7 +65,11 @@
 
 [查看全部 52 个案例及视频](docs/cases-collection.zh-CN.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
 
-#### 社区案例集（91 例）
+#### [社区案例 · 第二辑 (82)](docs/cases-community-2.zh-CN.md)
+
+[城市与风景 11](docs/cases-community-2.zh-CN.md#worlds) · [驾驶与飞行 12](docs/cases-community-2.zh-CN.md#motion) · [游戏与叙事 17](docs/cases-community-2.zh-CN.md#games) · [交互与创作 12](docs/cases-community-2.zh-CN.md#interactive) · [代码与短片 15](docs/cases-community-2.zh-CN.md#films) · [科学与实验 15](docs/cases-community-2.zh-CN.md#science)
+
+#### 社区案例 · 第一辑（91 例）
 
 [城市与风景 13](docs/cases-community.zh-CN.md#worlds) · [驾驶与飞行 16](docs/cases-community.zh-CN.md#motion) · [游戏与叙事 25](docs/cases-community.zh-CN.md#games) · [交互与创作 13](docs/cases-community.zh-CN.md#interactive) · [代码与短片 12](docs/cases-community.zh-CN.md#films) · [科学与实验 12](docs/cases-community.zh-CN.md#science)
 

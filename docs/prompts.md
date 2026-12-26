@@ -2,7 +2,7 @@
 
 # GPT‑6.3 Astra · 提示词索引
 
-[中文首页](../README.zh-CN.md) · [English home](../README.md) · [首页作品](#home) · [扩展合集](#extended) · [精选案例](#featured) · [小以社区案例](#community) · [深度拆解](#breakdowns)
+[中文首页](../README.zh-CN.md) · [English home](../README.md) · [首页作品](#home) · [扩展合集](#extended) · [精选案例](#featured) · [社区一](#community) · [社区二](#community-2) · [深度拆解](#breakdowns)
 
 **作者提示词**收录作者原文或节选，并附来源。涉及多轮整理、事后改写或仅用于素材的提示词，会单独注明。**反推提示词**根据作品说明或画面编写，未用原模型逐条复现，不能据此认定作者实际输入。
 
@@ -1624,7 +1624,7 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 <a name="community"></a>
 
-## 小以社区案例 · 91
+## 小以社区案例 · 第一辑 · 91
 
 <a name="prompt-crystal-palace"></a>
 
@@ -2872,6 +2872,1104 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 ~~~
 
 [查看案例](cases-community.zh-CN.md#case-academy-xmas) · [English](cases-community.md#case-academy-xmas) · [↑](#top)
+
+<a name="community-2"></a>
+
+## 小以社区案例 · 第二辑 · 82
+
+[中文案例](cases-community-2.zh-CN.md) · [English casebook](cases-community-2.md)
+
+<a name="prompt-suzhou-garden"></a>
+
+### 苏州拙政园 3D 漫游 · 清华小禾说AI
+
+**反推提示词**
+
+~~~text
+用园林平面参考搭建拙政园漫游。
+让游线沿荷塘转弯，从廊柱之间看见远亭，绕过湖石才露出整片水面。
+按人眼高度检查台阶和路径。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-suzhou-garden) · [English](cases-community-2.md#case-suzhou-garden) · [↑](#top)
+
+<a name="prompt-nightfall-city"></a>
+
+### Nightfall · UnderJim
+
+**反推提示词**
+
+~~~text
+把雨夜港城写进一个离线 HTML，目标小于 65 KB。
+用重复几何生成窗灯、铁路和码头，让列车与船只循环经过，雨量改变水面反光。
+报告最终文件大小。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-nightfall-city) · [English](cases-community-2.md#case-nightfall-city) · [↑](#top)
+
+<a name="prompt-wanling-sky"></a>
+
+### 《天空之城·万灵巡游》 · 逸尘
+
+**反推提示词**
+
+~~~text
+设计一座由二十片浮岛组成的空中城。
+用桥、风向和巡游生物引导视线，为导入的生物模型分级减面。
+让访客在自动巡游与自由观察之间切换。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-wanling-sky) · [English](cases-community-2.md#case-wanling-sky) · [↑](#top)
+
+<a name="prompt-submerged-jinsha"></a>
+
+### 《沉海金沙》 · 海辛 Hyacinth × Simon 阿文
+
+**反推提示词**
+
+~~~text
+用 Three.js 将金沙遗址想象成海底文明。
+让焦散、悬浮颗粒和水深共同影响能见度。
+靠近文物可旋转查看，变身神兽后可以穿过原本到不了的水道。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-submerged-jinsha) · [English](cases-community-2.md#case-submerged-jinsha) · [↑](#top)
+
+<a name="prompt-grand-view"></a>
+
+### 《红楼梦》大观园三维实验 · APPSO
+
+**反推提示词**
+
+~~~text
+参考《红楼梦》搭建沁芳亭、竹林和相连室内的空间草模。
+选香炉、钟表和鹦鹉做近景测试，以相同光照与焦距对照不同建模方法，分别记录轮廓和细节误差。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-grand-view) · [English](cases-community-2.md#case-grand-view) · [↑](#top)
+
+<a name="prompt-brighton-palace"></a>
+
+### 布莱顿皇家行宫 · Sermad
+
+**反推提示词**
+
+~~~text
+用实拍与平面图重建布莱顿皇家行宫室内。
+每张参考照片匹配一个相机，支持同机位切换实拍和渲染。
+将缺少资料的几何放入单独图层，明确标注推测部分。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-brighton-palace) · [English](cases-community-2.md#case-brighton-palace) · [↑](#top)
+
+<a name="prompt-dilbar-concept"></a>
+
+### Dilbar 概念漫游 · Responsible_Elk_2002
+
+**反推提示词**
+
+~~~text
+根据公开外形搭建一艘大型游艇的概念模型。
+自行设计并标明虚构的室内，从甲板经过舷窗走入会客厅，保持楼层与视线连续。
+给出分区网格统计和运镜预览。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-dilbar-concept) · [English](cases-community-2.md#case-dilbar-concept) · [↑](#top)
+
+<a name="prompt-afterrain"></a>
+
+### 夜の果て（AfterRain） · Keijiro Takahashi
+
+**作者提示词 · 节选**
+
+> Please recreate the scene from the concept art in Docs/concept.jpg in Unity.
+
+[作者提供的英文译文 ↗](https://github.com/keijiro/astra-cp-street#prompt-english-translation)
+
+[查看案例](cases-community-2.zh-CN.md#case-afterrain) · [English](cases-community-2.md#case-afterrain) · [↑](#top)
+
+<a name="prompt-shuiyue-garden"></a>
+
+### 《水月间·姑苏园林》 · skynet_tiantian
+
+**反推提示词**
+
+~~~text
+用 Three.js 程序化生成江南秋园，选择七处相互连通的观景点。
+放灯后让灯影漂过水面，投食吸引鱼群，雨滴扰动倒影。
+晨昏切换时同步调整光与雾。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-shuiyue-garden) · [English](cases-community-2.md#case-shuiyue-garden) · [↑](#top)
+
+<a name="prompt-kowloon-timeline"></a>
+
+### 九龙城寨：1950–1995 · danyiimp
+
+**作者提示词 · 节选**
+
+> Rebuild Kowloon Walled City in the browser with Three.js as a story across time…
+
+[作者在 Astra Games 公布的三轮任务，第一轮节选 ↗](https://astra-games.ycombinator.com/g/the-story-of-kowloon-walled-city-1950-1995-zq)
+
+[查看案例](cases-community-2.zh-CN.md#case-kowloon-timeline) · [English](cases-community-2.md#case-kowloon-timeline) · [↑](#top)
+
+<a name="prompt-undertow-ruins"></a>
+
+### Undertow：水域废墟探索游戏 · Aravind Srinivas / Perplexity
+
+**反推提示词**
+
+~~~text
+设计十个彼此连通的水域遗迹空间。
+离线烘焙多次反弹光照，浏览器只加载贴图和几何并实时更新水面。
+以水位线和反射引导探索，检查场景交界处漏光。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-undertow-ruins) · [English](cases-community-2.md#case-undertow-ruins) · [↑](#top)
+
+<a name="prompt-downhill"></a>
+
+### Downhill · Ethan+
+
+**反推提示词**
+
+~~~text
+用 C++ 和 Metal 做单板滑雪。
+以固定 120 Hz 处理压刃、侧滑和落地，渲染单独计时。
+记录一趟输入，用跟拍和坡底机位回放，对比两次落点。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-downhill) · [English](cases-community-2.md#case-downhill) · [↑](#top)
+
+<a name="prompt-cloud-airship"></a>
+
+### 云海飞艇 · Hallphas
+
+**反推提示词**
+
+~~~text
+用 Unity URP 拍一段飞艇穿越云层的连续镜头。
+体积云采用光线步进和时域重建，风向同时影响云体、帆和绳。
+闪电照亮云层内部，检查转向时的拖影。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-cloud-airship) · [English](cases-community-2.md#case-cloud-airship) · [↑](#top)
+
+<a name="prompt-last-trace"></a>
+
+### LAST TRACE · Avenox
+
+**作者提示词 · 节选**
+
+> One rider. One magnetic hoverboard. Two laps. On lap two, the road is gone.
+
+[作者贴出的游戏指令 ↗](https://x.com/Avenoxai/status/2131506593590116819)
+
+[查看案例](cases-community-2.zh-CN.md#case-last-trace) · [English](cases-community-2.md#case-last-trace) · [↑](#top)
+
+<a name="prompt-christmas-rail"></a>
+
+### 圣诞列车 · Letta Corporation / Marco Paoletta
+
+**反推提示词**
+
+~~~text
+用 Godot 把蒸汽列车的路线分成四季。
+坡度影响速度，故障时引导玩家停车检查、换件和重新发车。
+抵达圣诞站时显示途经站点和维修记录。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-christmas-rail) · [English](cases-community-2.md#case-christmas-rail) · [↑](#top)
+
+<a name="prompt-cdmx-eagle"></a>
+
+### CDMX Eagle · nim
+
+**作者提示词 · 节选**
+
+> also for eagle we can use two sessions one is pure graphics it just keeps making graphics better and one is gameplay.
+
+[作者按开发日期整理的设计对话节选 ↗](https://github.com/nim442/cdmx-eagle/tree/main/prompts)
+
+[查看案例](cases-community-2.zh-CN.md#case-cdmx-eagle) · [English](cases-community-2.md#case-cdmx-eagle) · [↑](#top)
+
+<a name="prompt-son-vapur"></a>
+
+### Son Vapur · 云端末班渡轮 · Avenox
+
+**反推提示词**
+
+~~~text
+用 Three.js 做末班云海渡轮。
+让船体带惯性转向，用雾中灯标指引码头。
+以入港速度、朝向和离岸距离判断靠泊，设计一段能从真实操控重放的短预告。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-son-vapur) · [English](cases-community-2.md#case-son-vapur) · [↑](#top)
+
+<a name="prompt-lowtrace"></a>
+
+### Lowtrace · ammosu
+
+**作者提示词 · 节选**
+
+> Build, from scratch, a polished and playable 3D browser game (three.js, WebGL2) about wingsuit terrain flying: step off a summit, let the suit inflate,…
+
+[开发任务书 ↗](https://github.com/ammosu/lowtrace/blob/main/process/PROMPT.md)
+
+[查看案例](cases-community-2.zh-CN.md#case-lowtrace) · [English](cases-community-2.md#case-lowtrace) · [↑](#top)
+
+<a name="prompt-dustwake"></a>
+
+### Dustwake · ammosu
+
+**作者提示词 · 节选**
+
+> Build, from scratch, a polished and playable 3D browser game (three.js, WebGL2) that puts the player on a freeride mountain bike at the top…
+
+[开发任务书 ↗](https://github.com/ammosu/dustwake/blob/main/process/PROMPT.md)
+
+[查看案例](cases-community-2.zh-CN.md#case-dustwake) · [English](cases-community-2.md#case-dustwake) · [↑](#top)
+
+<a name="prompt-rimefall"></a>
+
+### Rimefall · ammosu
+
+**作者提示词 · 节选**
+
+> Build, from scratch, a polished and playable 3D browser game (three.js, WebGL2) that puts the player at the start gate on the summit ridge…
+
+[开发任务书 ↗](https://github.com/ammosu/rimefall/blob/main/process/PROMPT.md)
+
+[查看案例](cases-community-2.zh-CN.md#case-rimefall) · [English](cases-community-2.md#case-rimefall) · [↑](#top)
+
+<a name="prompt-potomac-skies"></a>
+
+### Potomac Skies · Shashank Joshi
+
+**反推提示词**
+
+~~~text
+把公开地形与地表数据统一到同一坐标系，沿波托马克河安排平滑观景航线。
+支持自由飞行与自动游览，在同一地点切换四季并观察植被和水面变化。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-potomac-skies) · [English](cases-community-2.md#case-potomac-skies) · [↑](#top)
+
+<a name="prompt-stillbreak"></a>
+
+### STILLBREAK · Riptide · Jason Michalas
+
+**作者提示词 · 节选**
+
+> Design a playable third-person BMX adventure in a city suspended one second before a colossal wave consumes it.
+
+[制作提示词 ↗](https://github.com/JasonMichalas/stillbreak/blob/main/PROMPT.md)
+
+[查看案例](cases-community-2.zh-CN.md#case-stillbreak) · [English](cases-community-2.md#case-stillbreak) · [↑](#top)
+
+<a name="prompt-bay-works"></a>
+
+### How the Bay Works · Jared Friedman
+
+**作者提示词 · 节选**
+
+> Build **Grip School**, a browser 3D game where you're a trainee gripman on San Francisco's Powell–Hyde cable car line…
+
+[Grip School，首轮任务节选及十轮记录 ↗](https://github.com/snowmaker/grip-school/tree/main/prompts/history)
+
+[查看案例](cases-community-2.zh-CN.md#case-bay-works) · [English](cases-community-2.md#case-bay-works) · [↑](#top)
+
+<a name="prompt-agency-stars"></a>
+
+### Agency of Stars · dhotlo2 / Meerkat
+
+**反推提示词**
+
+~~~text
+用 Three.js 搭建双人太空战。
+玩家从基地领任务，采集矿石换取补给，再进入同一战区。
+用两个客户端核对采集归属、命中结果和断线重连后的状态。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-agency-stars) · [English](cases-community-2.md#case-agency-stars) · [↑](#top)
+
+<a name="prompt-last-sands"></a>
+
+### The Last Sands：绿洲场景 · DarthOrganism
+
+**反推提示词**
+
+~~~text
+在现有 Godot 荒漠地图上加入一片绿洲。
+沿车道依次露出树冠、水面与聚落，为远处建筑设置低模。
+驾驶穿越全程，检查轮胎穿地和物体突现。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-last-sands) · [English](cases-community-2.md#case-last-sands) · [↑](#top)
+
+<a name="prompt-bloomrise"></a>
+
+### Bloomrise · anstap
+
+**作者模板 · 事后整理**
+
+> Build a fully playable 3D game "&lt;NAME&gt;" in Unreal Engine 5.9 for Windows x64 on my PC.
+
+[作者事后整理的通用模板，非首轮输入 ↗](https://teapawt.org/anstapnever/article/2132463829544222974)
+
+[查看案例](cases-community-2.zh-CN.md#case-bloomrise) · [English](cases-community-2.md#case-bloomrise) · [↑](#top)
+
+<a name="prompt-nightshoal"></a>
+
+### Nightshoal · RUSuper / ProFactor
+
+**反推提示词**
+
+~~~text
+改进现有 Godot 钓鱼场景的水面着色。
+让风浪、云影、降雨和倒影随天气连续变化，保持浮漂轮廓可读。
+在同一钓点录制晴雨过渡。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-nightshoal) · [English](cases-community-2.md#case-nightshoal) · [↑](#top)
+
+<a name="prompt-miosokai"></a>
+
+### Miosokai · AI Jitan Lab
+
+**反推提示词**
+
+~~~text
+用 OpenGL 做一段深海探索。
+让玩家通过声呐判断水下地形和移动鱼群的位置，视距受浑浊度影响。
+安排一次把鱼群误认成威胁的遭遇，保留可回撤路线。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-miosokai) · [English](cases-community-2.md#case-miosokai) · [↑](#top)
+
+<a name="prompt-steam-mystery"></a>
+
+### 蒸汽朋克悬疑游戏 · ShelterSpirited4162
+
+**反推提示词**
+
+~~~text
+在 Godot 搭一座蒸汽动力工坊。
+用三条相互印证的线索推动调查，让指认对象和证据完整度决定三个结局。
+把对话与配音逐句对应，手动检查楼梯、门框和墙角碰撞。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-steam-mystery) · [English](cases-community-2.md#case-steam-mystery) · [↑](#top)
+
+<a name="prompt-taiji-defense"></a>
+
+### 《太极》塔防 · 阿扬看AI
+
+**反推提示词**
+
+~~~text
+以太极图的曲线作为敌人行进路线，沿途可部署阴阳两类防御塔。
+显示下一波敌人的属性、升级费用和剩余生命，提供暂停与重开。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-taiji-defense) · [English](cases-community-2.md#case-taiji-defense) · [↑](#top)
+
+<a name="prompt-pip-pet"></a>
+
+### Pip Virtual Pet · Weston Beecroft
+
+**反推提示词**
+
+~~~text
+设计一间可以照料虚拟宠物的起居室。
+让 Pip 主动靠近食物、跟随抛出的球并回应抚摸。
+记录连续互动，逐步解锁情节，重新打开页面时保留进度。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-pip-pet) · [English](cases-community-2.md#case-pip-pet) · [↑](#top)
+
+<a name="prompt-growing-problem"></a>
+
+### A Growing Problem · kstrll
+
+**反推提示词**
+
+~~~text
+在 Blender 搭建会裂开的草莓和从中孵化的角色，导入 Godot。
+把水果的叶片、果肉和籽设计成可攀爬、弹跳和收集的关卡元素，做完从孵化到第一次成长的流程。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-growing-problem) · [English](cases-community-2.md#case-growing-problem) · [↑](#top)
+
+<a name="prompt-platform-seven"></a>
+
+### PLATFORM7 · Max7
+
+**反推提示词**
+
+~~~text
+用 Three.js 制作废弃站台生存关卡。
+宠物伙伴会跟随、避障，并在黑暗处发现异动时停下示警。
+给导入角色重定向动作，检查转弯、等待与奔跑衔接。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-platform-seven) · [English](cases-community-2.md#case-platform-seven) · [↑](#top)
+
+<a name="prompt-museum-guard"></a>
+
+### 博物馆夜班守卫 · Nafay 3D
+
+**反推提示词**
+
+~~~text
+在 Unity 中让夜班保安巡查展厅。
+只有完全离开玩家视锥或被遮挡的展品才能移动。
+通过手电、脚步和巡检记录提示异常，测试快速回头和隔墙观察。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-museum-guard) · [English](cases-community-2.md#case-museum-guard) · [↑](#top)
+
+<a name="prompt-whisker-bay"></a>
+
+### Whisker Bay · BLCNYY
+
+**反推提示词**
+
+~~~text
+用 WebGL 2 做海边猫咪漫游。
+让猫沿渔船、箱子、雨棚跳上屋顶，落地后镜头平稳跟随。
+设置几只会靠近、躲避或带路的猫，保留返回港口的路线。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-whisker-bay) · [English](cases-community-2.md#case-whisker-bay) · [↑](#top)
+
+<a name="prompt-echo-corridor"></a>
+
+### ECHO：记忆的回廊 · futsalOORer
+
+**反推提示词**
+
+~~~text
+用一个 HTML 制作三维时间循环谜题。
+每六十秒重置房间，保留前一轮动作的可见回放。
+设计需要两人同时压住踏板才能开门的关卡，并显示同步剩余时间。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-echo-corridor) · [English](cases-community-2.md#case-echo-corridor) · [↑](#top)
+
+<a name="prompt-shanhai-yao"></a>
+
+### 《山海爻变》 · QuanQuan
+
+**作者提示词 · 节选**
+
+> …设计一款以五行八卦、易经为主题的肉鸽类游戏，怪物类型可以从山海经中借鉴…
+
+[作者在原视频说明中公布的要求 ↗](https://www.douyin.com/video/7718290801079405839)
+
+[查看案例](cases-community-2.zh-CN.md#case-shanhai-yao) · [English](cases-community-2.md#case-shanhai-yao) · [↑](#top)
+
+<a name="prompt-santa-korea"></a>
+
+### Find Santa in Korea · ystory84
+
+**作者提示词 · 节选**
+
+> At Starfield Library, the view you get riding the escalator up or down is famous.
+
+[作者公开的多轮提示词，韩文转英文节选 ↗](https://astra-games.ycombinator.com/g/find-santa-in-korea-1wp)
+
+[查看案例](cases-community-2.zh-CN.md#case-santa-korea) · [English](cases-community-2.md#case-santa-korea) · [↑](#top)
+
+<a name="prompt-core-breach"></a>
+
+### Core Breach · Tiantian Xiao
+
+**作者提示词 · 节选**
+
+> You are an elite WebGL game engineer. Build "CORE BREACH" — a complete, polished, single-file 3D game in ONE index.html using three.js…
+
+[作者在 Astra Games 公布的单文件任务 ↗](https://astra-games.ycombinator.com/g/core-breach-1wq)
+
+[查看案例](cases-community-2.zh-CN.md#case-core-breach) · [English](cases-community-2.md#case-core-breach) · [↑](#top)
+
+<a name="prompt-halloumi-run"></a>
+
+### Halloumi Run · Mike Russell
+
+**作者提示词 · 节选**
+
+> Test it yourself in Chromium until it really plays.
+
+[小游戏任务节选与测试要求 ↗](https://creatormagic.ai/blog/gpt-6-3-astra-persistent-mode/#can-gpt-63-astra-make-a-game)
+
+[查看案例](cases-community-2.zh-CN.md#case-halloumi-run) · [English](cases-community-2.md#case-halloumi-run) · [↑](#top)
+
+<a name="prompt-hoho-call"></a>
+
+### HoHo Call · MacXou34
+
+**反推提示词**
+
+~~~text
+为现有视频通话应用制作一个适合近景的 Blender 圣诞老人模型。
+测试眨眼、转头与胡须遮挡，接入通话界面后自动演示接听、挥手和挂断。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-hoho-call) · [English](cases-community-2.md#case-hoho-call) · [↑](#top)
+
+<a name="prompt-codeclip"></a>
+
+### Codeclip · koochi10 / sidhantchadda
+
+**反推提示词**
+
+~~~text
+输入仓库路径和一个问题，用 Rust 提取相关函数和调用关系。
+用 GSAP 逐步演示一次调用，将旁白与节点高亮对齐。
+点节点打开对应文件和行号，缺失证据时提示用户。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-codeclip) · [English](cases-community-2.md#case-codeclip) · [↑](#top)
+
+<a name="prompt-codex-on-crack"></a>
+
+### Codex on Crack · Ethan+
+
+**反推提示词**
+
+~~~text
+为本地开发工具加入项目看板。
+按工作目录整理来自 Codex 与 Claude Code 的任务，展示当前步骤、等待反馈和已完成状态。
+点击卡片回到对应项目，保留各自历史。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-codex-on-crack) · [English](cases-community-2.md#case-codex-on-crack) · [↑](#top)
+
+<a name="prompt-forest-models"></a>
+
+### 写实森林生物模型 · RowOptimal1877
+
+**反推提示词**
+
+~~~text
+在 Blender 分别搭建蜜蜂、跳蛛、狐狸和翠鸟。
+为复眼、短绒、毛发和羽毛设计不同材质，在同一林地光照下输出全身与微距静帧，记录各次材质试验。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-forest-models) · [English](cases-community-2.md#case-forest-models) · [↑](#top)
+
+<a name="prompt-unity-foliage"></a>
+
+### Unity 单图生成植被插件 · Stefan 3D AI
+
+**反推提示词**
+
+~~~text
+将从单张植物照片到 Unity 预制体的流程封装进编辑器。
+接入贴图和低模后生成 LOD 与风场遮罩，用可撤销画笔控制疏密、大小和坡度限制。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-unity-foliage) · [English](cases-community-2.md#case-unity-foliage) · [↑](#top)
+
+<a name="prompt-popjson"></a>
+
+### PopJSON 交互式架构讲解 · 图拉鼎
+
+**反推提示词**
+
+~~~text
+选取同一段嵌套 JSON，分栏演示 Swift 原生解析与 swift-yyjson 的数据流。
+点击任一步，联动显示输入片段、内存表示和对应代码。
+注明哪些开销需要实测。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-popjson) · [English](cases-community-2.md#case-popjson) · [↑](#top)
+
+<a name="prompt-freefall-desktop"></a>
+
+### Freefall · Walid Boulanouar
+
+**反推提示词**
+
+~~~text
+做一个可选本地或云端模型的桌面助手原型。
+仅分析用户选定窗口，用语音定位界面元素，先高亮计划操作再确认执行。
+提供明显的暂停按钮和会话结束提示。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-freefall-desktop) · [English](cases-community-2.md#case-freefall-desktop) · [↑](#top)
+
+<a name="prompt-trace-cloud"></a>
+
+### Trace：视频转三维点云 · Amir Mušić
+
+**反推提示词**
+
+~~~text
+载入一段运动相机视频，跟踪连续帧的特征点，用视差估计相对深度。
+在 WebGL 显示可旋转的彩色点云，支持调节深度夸张程度并导出短片。
+低置信度区域淡出。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-trace-cloud) · [English](cases-community-2.md#case-trace-cloud) · [↑](#top)
+
+<a name="prompt-expo-creator"></a>
+
+### 移动创作工作台 · Codesistency
+
+**反推提示词**
+
+~~~text
+用 React Native 与 Expo 搭建移动创作工作台。
+让用户选择素材、提交图像或视频任务，在后台等待并回看历史。
+用模拟服务验证排队、取消、失败重试与断网恢复。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-expo-creator) · [English](cases-community-2.md#case-expo-creator) · [↑](#top)
+
+<a name="prompt-robot-rig"></a>
+
+### 高精度人形机器人建模与动作绑定 · 歸藏
+
+**反推提示词**
+
+~~~text
+把参考图与环拍视频按视角对齐，在 Blender 分件搭建人形机器人。
+为硬表面关节设置转轴和活动范围，绑定后测试抬臂、转身和行走。
+展开 UV 并检查贴图接缝。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-robot-rig) · [English](cases-community-2.md#case-robot-rig) · [↑](#top)
+
+<a name="prompt-archie-edit"></a>
+
+### Astra 全流程视频剪辑实验 · Archie在摸鱼
+
+**反推提示词**
+
+~~~text
+给定口播、产品镜头和三维实验素材，先整理带时间码的转写与镜头清单，再删除重复段落并用对应画面覆盖跳剪。
+输出可回退的剪辑表，标出需要人工判断的节奏点。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-archie-edit) · [English](cases-community-2.md#case-archie-edit) · [↑](#top)
+
+<a name="prompt-canvas-strokes"></a>
+
+### 《笔自己在画画么？》 · crsyyds2号
+
+**反推提示词**
+
+~~~text
+分析给定参考图的轮廓和色块，用 JavaScript Canvas 生成可重放的笔划。
+先铺大色面，再画边缘与细节。
+每笔保存路径、速度和压力，允许暂停与回放，禁止整图蒙版揭幕。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-canvas-strokes) · [English](cases-community-2.md#case-canvas-strokes) · [↑](#top)
+
+<a name="prompt-cosmic-evolution"></a>
+
+### 纯代码宇宙演化短片 · 幻之小草
+
+**作者任务描述**
+
+> 用纯代码，创造一个宇宙。
+
+[作者在简介中概括的创作任务 ↗](https://www.bilibili.com/video/BV1M6yNz4Eo6/)
+
+[查看案例](cases-community-2.zh-CN.md#case-cosmic-evolution) · [English](cases-community-2.md#case-cosmic-evolution) · [↑](#top)
+
+<a name="prompt-sideways-city"></a>
+
+### 重力旋转 90° 的城市 · Robin
+
+**反推提示词**
+
+~~~text
+用 Blender 脚本排列十六个街区，在同一时刻将重力方向旋转九十度。
+用路面车辆、轻质杂物和远景楼体的相对运动表现变化，检查碰撞与遮挡。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-sideways-city) · [English](cases-community-2.md#case-sideways-city) · [↑](#top)
+
+<a name="prompt-almost-short"></a>
+
+### 《差一点》 · 冯骥
+
+**反推提示词**
+
+~~~text
+围绕“差一点”写一部约九十六秒的无对白短片。
+让三次险些成功的动作逐次改变观众预期，结尾用一个停顿回应开场。
+用 Blender 脚本安排动作、灯光和镜头，先输出低清预演。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-almost-short) · [English](cases-community-2.md#case-almost-short) · [↑](#top)
+
+<a name="prompt-beyond-render"></a>
+
+### Beyond the Render · Avenox
+
+**反推提示词**
+
+~~~text
+用 Blender 规划十九个镜头讲述乌鸦穿越树林的一分钟。
+按机位表安排枝头起飞、低掠和落地，统一羽毛方向与逆光，分别测试实时预演和最终渲染。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-beyond-render) · [English](cases-community-2.md#case-beyond-render) · [↑](#top)
+
+<a name="prompt-mercury-lane"></a>
+
+### Mercury Lane · 赛博朋克夜市 · highsierralabs
+
+**反推提示词**
+
+~~~text
+用 Blender 脚本搭建赛博夜市。
+分区布置十四个摊位，给人群分配不同的行走和停留节奏。
+安排十个机位串成九十秒短片，逐镜检查穿模、空帧和灯牌遮挡。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-mercury-lane) · [English](cases-community-2.md#case-mercury-lane) · [↑](#top)
+
+<a name="prompt-prosperous-suzhou"></a>
+
+### 《姑苏繁华图》 · 太平洋科技
+
+**反推提示词**
+
+~~~text
+参考徐扬《姑苏繁华图》整理建筑、人船和桥塔图层，在 Blender 沿河布景。
+用八个机位剪成一分钟，另设十三处补拍点，逐镜核对桥洞净高、船只穿插与街面人流。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-prosperous-suzhou) · [English](cases-community-2.md#case-prosperous-suzhou) · [↑](#top)
+
+<a name="prompt-zhengzhou-film"></a>
+
+### 《郑州，天地之间》 · 达栈工坊 / 达同学
+
+**反推提示词**
+
+~~~text
+为郑州制作三分钟城市介绍。
+按地理、历史和当代生活编排素材，用相似构图连接实景与三维地标。
+先做带解说时间码的分镜表，再渲染并标记需要人工复核的人物与转场。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-zhengzhou-film) · [English](cases-community-2.md#case-zhengzhou-film) · [↑](#top)
+
+<a name="prompt-harbin-rain"></a>
+
+### 《北三道街·雨歇前》 · 鼠标酱-CursorChan
+
+**反推提示词**
+
+~~~text
+依据老照片复原 2001 年哈尔滨北三道街。
+让多个镜头共用一套 WebGPU 几何与天气时间轴。
+沿屋檐和路缘布置汇水点，将落滴位置传递给积水涟漪着色器。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-harbin-rain) · [English](cases-community-2.md#case-harbin-rain) · [↑](#top)
+
+<a name="prompt-half-beat"></a>
+
+### 《慢半拍》 · 浙大猫学长
+
+**反推提示词**
+
+~~~text
+从一年的视频素材提炼事件，按情绪而非日期组织。
+让一条总慢半拍的鱼在鱼群中寻找节奏，用不同游速和队形串联章节，结尾回到开场构图。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-half-beat) · [English](cases-community-2.md#case-half-beat) · [↑](#top)
+
+<a name="prompt-rally-rain"></a>
+
+### Rally in the Rain · 陈玉康团队 / NVlabs
+
+**反推提示词**
+
+~~~text
+用 Blender 规划四十秒雨中拉力短片。
+以高频物理步进驱动车轮和悬挂，联动轮胎甩泥、挡风玻璃水滴和能见度。
+先验证慢放回看，再逐镜记录返工与渲染设置。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-rally-rain) · [English](cases-community-2.md#case-rally-rain) · [↑](#top)
+
+<a name="prompt-beyond-imagination"></a>
+
+### Beyond Imagination · 寂静_领主
+
+**作者目标描述**
+
+> 用一部极具视觉冲击力的短片介绍自己，尽可能展示自身的能力与创作极限。
+
+[作者在简介中给出的创作目标 ↗](https://www.bilibili.com/video/BV1TaCfzBEAa/)
+
+[查看案例](cases-community-2.zh-CN.md#case-beyond-imagination) · [English](cases-community-2.md#case-beyond-imagination) · [↑](#top)
+
+<a name="prompt-whiteout-previz"></a>
+
+### WHITEOUT · C++ 动画预演 · Chase Hannegan
+
+**作者提示词 · 节选**
+
+> A frozen lake between two ridges, loose snow blowing across the ice. A wreck on its side.
+
+[C++ 预演任务中的交付要求，全文包含后续生成步骤 ↗](https://github.com/cth9191/cpp-motion-guide/blob/main/WHITEOUT.md)
+
+[查看案例](cases-community-2.zh-CN.md#case-whiteout-previz) · [English](cases-community-2.md#case-whiteout-previz) · [↑](#top)
+
+<a name="prompt-cyprus-day"></a>
+
+### One Day in Cyprus · Mike Russell
+
+**作者提示词 · 节选**
+
+> Make a 90-second animated short film called “One Day in Cyprus”: the island from first light to night.
+
+[影片任务节选与迭代复盘 ↗](https://creatormagic.ai/blog/gpt-6-3-astra-persistent-mode/)
+
+[查看案例](cases-community-2.zh-CN.md#case-cyprus-day) · [English](cases-community-2.md#case-cyprus-day) · [↑](#top)
+
+<a name="prompt-blue-fish"></a>
+
+### 蓝色大肥鱼 3D 建模与短片 · 泠然official
+
+**反推提示词**
+
+~~~text
+依据提供的鱼类角色设定在 Blender 搭建圆润体块，分别调整鱼鳍、嘴部和眼睛。
+用转台、侧面游动和材质近景组成一分钟展示，检查轮廓与参考的一致性。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-blue-fish) · [English](cases-community-2.md#case-blue-fish) · [↑](#top)
+
+<a name="prompt-pelican-eras"></a>
+
+### 《一骑万年》 · qwe凑斗光
+
+**反推提示词**
+
+~~~text
+用代码让一辆鹈鹕造型的汽车在连续横向镜头中穿过二十四个时代。
+保持车轮接地点和路面速度稳定，以植被、建筑与交通工具的变化区分年代。
+每段预留过渡时间。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-pelican-eras) · [English](cases-community-2.md#case-pelican-eras) · [↑](#top)
+
+<a name="prompt-imago-mundi"></a>
+
+### Imago Mundi · Denis Shiryaev
+
+**反推提示词**
+
+~~~text
+把巴比伦世界地图泥板做成可缩放图集。
+在原图上对齐河流、城市和外圈符号，点选后联动释文。
+残缺或有争议的读法单列依据与不确定性。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-imago-mundi) · [English](cases-community-2.md#case-imago-mundi) · [↑](#top)
+
+<a name="prompt-orbit-to-atom"></a>
+
+### 跨尺度宇宙探索 · Standard-Front9955
+
+**反推提示词**
+
+~~~text
+用 DirectX 11 实现双向连续缩放。
+让地球、草叶、细胞、DNA 和原子在相邻层级保持同一焦点，显示尺度尺，进入想象段落时明确标注。
+反向滚动应能原路返回。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-orbit-to-atom) · [English](cases-community-2.md#case-orbit-to-atom) · [↑](#top)
+
+<a name="prompt-aerolab-genx"></a>
+
+### AeroLab GEnx-1B · AI超元域
+
+**反推提示词**
+
+~~~text
+做一座 GEnx-1B 涡扇数字展厅。
+允许旋转整机、开启纵剖面、沿轴向展开组件。
+点击标签时单独高亮对应部件并展示功能和资料来源，复原后保持视角。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-aerolab-genx) · [English](cases-community-2.md#case-aerolab-genx) · [↑](#top)
+
+<a name="prompt-fireworks-crowd"></a>
+
+### After the Fireworks · UnderJim
+
+**反推提示词**
+
+~~~text
+模拟烟花结束后约 600 人从游乐园奔向车站。
+允许调整引导员站位与出口开放方案。
+使用同一批游客重复仿真，比较排队峰值、清场时间和误车人数。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-fireworks-crowd) · [English](cases-community-2.md#case-fireworks-crowd) · [↑](#top)
+
+<a name="prompt-vayu"></a>
+
+### VĀYU · Saurabh Arora
+
+**作者提示词 · 节选**
+
+> The ultimate test is simple. I should be able to close my eyes, put on a pair of headphones…
+
+[作者公开的听感验收标准，完整笔记见应用 ↗](https://x.com/tanish2k/status/2132007247123267902)
+
+[查看案例](cases-community-2.zh-CN.md#case-vayu) · [English](cases-community-2.md#case-vayu) · [↑](#top)
+
+<a name="prompt-aha-three"></a>
+
+### AHA-3D 1.1 · Congrong Xu / Siyuan Bian / Jun Gao
+
+**作者使用示例**
+
+> Read `.agents/skills/aha3d-reconstruct/SKILL.md` and help me set up AHA-3D and reconstruct my room from `data/my_room.mp4`.
+
+[项目文档中的使用示例，非开发指令 ↗](https://github.com/KevinXu02/aha-3d)
+
+[查看案例](cases-community-2.zh-CN.md#case-aha-three) · [English](cases-community-2.md#case-aha-three) · [↑](#top)
+
+<a name="prompt-entangled-light"></a>
+
+### 量子纠缠科普动画 · 路扬
+
+**反推提示词**
+
+~~~text
+用 Python、NumPy 与 Skia 制作纠缠科普。
+同步展示偏振分析器角度、成对测量结果和统计曲线，区分单次随机结果与多次相关性。
+标注示意图局限，导出帧序列。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-entangled-light) · [English](cases-community-2.md#case-entangled-light) · [↑](#top)
+
+<a name="prompt-soundings-museum"></a>
+
+### Soundings · 阿波罗 11 号 · Muratcan Koylan
+
+**反推提示词**
+
+~~~text
+把阿波罗十一号任务照片做成可漫游的档案馆。
+按拍摄时间与画面重叠度组织相邻展板，联动任务文字和录音时间点，用已知照片对检查空间布局。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-soundings-museum) · [English](cases-community-2.md#case-soundings-museum) · [↑](#top)
+
+<a name="prompt-chornobyl-archive"></a>
+
+### 切尔诺贝利 3D 档案 · Ryota Toyoda
+
+**反推提示词**
+
+~~~text
+制作历史教学地图，在同一视角切换事故前、石棺建成和新防护罩三个时期。
+时间线选中事件时高亮外观变化并展示史料出处。
+明确注明示意范围。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-chornobyl-archive) · [English](cases-community-2.md#case-chornobyl-archive) · [↑](#top)
+
+<a name="prompt-nara-buddha"></a>
+
+### 奈良大佛铸造过程可视化 · 新田あきひろ
+
+**反推提示词**
+
+~~~text
+根据公开史料为奈良大佛制作分段铸造教学示意。
+用分色轮廓对应二维图和 Blender 各阶段模型，再叠加大殿的建造顺序。
+把有文献支持与推测的部分分开标注。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-nara-buddha) · [English](cases-community-2.md#case-nara-buddha) · [↑](#top)
+
+<a name="prompt-tower-634"></a>
+
+### 634 米广播塔建造可视化 · 新田あきひろ
+
+**反推提示词**
+
+~~~text
+做一座虚构的 634 米广播塔分层展示。
+以二维轮廓对应三维塔身动画，通过高度标尺和色块逐段展示建造顺序。
+注明为课堂概念展示，不用于施工。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-tower-634) · [English](cases-community-2.md#case-tower-634) · [↑](#top)
+
+<a name="prompt-office-cad"></a>
+
+### 视频转办公室 CAD 平面图 · 新田あきひろ
+
+**反推提示词**
+
+~~~text
+用自建办公室漫游视频做平面推断实验。
+按门洞和墙角匹配相邻帧，用三项尺寸校准比例，导出 DXF。
+对照原始平面逐项报告误差，单独核对开门方向。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-office-cad) · [English](cases-community-2.md#case-office-cad) · [↑](#top)
+
+<a name="prompt-road-grid"></a>
+
+### 美国道路网格方向分析 · Ethan Mollick
+
+**作者提示词 · 节选**
+
+> Hey Astra 6.3, generate a beautiful, novel map of the United States using real data to show something insightful
+
+[作者发布的地图任务 ↗](https://x.com/emollick/status/2136151116970971512)
+
+[查看案例](cases-community-2.zh-CN.md#case-road-grid) · [English](cases-community-2.md#case-road-grid) · [↑](#top)
+
+<a name="prompt-macro-materials"></a>
+
+### 六组极微距材质模拟 · Perplexity
+
+**反推提示词**
+
+~~~text
+用自定义渲染器制作六个微距材质观察镜头。
+重点表现石墨颗粒与纸纤维接触、笔尖滚动转印等局部变化。
+固定参照尺度并标出哪些运动是视觉近似。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-macro-materials) · [English](cases-community-2.md#case-macro-materials) · [↑](#top)
+
+<a name="prompt-arctic-fur"></a>
+
+### 北极狼毛发物理可视化 · Perplexity
+
+**反推提示词**
+
+~~~text
+为北极狼建立底绒和护毛两层毛发。
+用导向曲线控制风力响应和惯性，湿润时局部聚束。
+固定近景对照同一动作在干燥、潮湿与甩水时的差异。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-arctic-fur) · [English](cases-community-2.md#case-arctic-fur) · [↑](#top)
 
 <a name="breakdowns"></a>
 

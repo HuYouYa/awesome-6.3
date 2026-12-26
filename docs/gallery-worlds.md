@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 29
+# Worlds & Landscapes · 31
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Shuiyue Garden](cases-community-2.md#case-shuiyue-garden)** | **[Parade of Spirits](cases-community-2.md#case-wanling-sky)** |
+| :---: | :---: |
+| [![Shuiyue Garden · Moonlight and floating lanterns on the pond](../demos/shuiyue-garden.webp)](../demos/shuiyue-garden.mp4)<br>Moonlight and floating lanterns on the pond | [![Parade of Spirits · Follow a luminous creature past floating islands](../demos/wanling-sky.webp)](../demos/wanling-sky.mp4)<br>Follow a luminous creature past floating islands |
 
 | **[Clos Ardelle](cases-community.md#case-clos-ardelle)** | **[The Kauffman Story](cases-community.md#case-kauffman)** |
 | :---: | :---: |

@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 21
+# Interactive & Creative · 22
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[PopJSON Architecture](cases-community-2.md#case-popjson)** |
+| :---: |
+| [![PopJSON Architecture · Follow the same JSON through two parsers](../demos/popjson.webp)](../demos/popjson.mp4)<br>Follow the same JSON through two parsers |
 
 | **[Ornaments](cases-community.md#case-ornaments)** | **[Thariq](cases-community.md#case-thariq)** |
 | :---: | :---: |

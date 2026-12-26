@@ -2,11 +2,23 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 34
+# Games & Narrative · 39
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Whisker Bay](cases-community-2.md#case-whisker-bay)** | **[ECHO](cases-community-2.md#case-echo-corridor)** |
+| :---: | :---: |
+| [![Whisker Bay · A cat runs along the waterfront](../demos/whisker-bay.webp)](../demos/whisker-bay.mp4)<br>A cat runs along the waterfront | [![ECHO · Step on the plate and rewind the room](../demos/echo-corridor.webp)](../demos/echo-corridor.mp4)<br>Step on the plate and rewind the room |
+
+| **[Find Santa in Korea](cases-community-2.md#case-santa-korea)** | **[Core Breach](cases-community-2.md#case-core-breach)** |
+| :---: | :---: |
+| [![Find Santa in Korea · Search the Cheonggyecheon stream in Seoul](../demos/santa-korea.webp)](../demos/santa-korea.mp4)<br>Search the Cheonggyecheon stream in Seoul | [![Core Breach · Drill through layers of a voxel planet](../demos/core-breach.webp)](../demos/core-breach.mp4)<br>Drill through layers of a voxel planet |
+
+| **[Pip Virtual Pet](cases-community-2.md#case-pip-pet)** |
+| :---: |
+| [![Pip Virtual Pet · Pip looks around a lamp-lit room](../demos/pip-pet.webp)](../demos/pip-pet.mp4)<br>Pip looks around a lamp-lit room |
 
 | **[Aftershock](../README.md#case-index-h7)** | **[RUPTURE](cases-community.md#case-rupture)** |
 | :---: | :---: |
