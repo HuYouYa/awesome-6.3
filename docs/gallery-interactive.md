@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 22
+# Interactive & Creative · 24
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[The Trading House](cases-community-2.md#case-trading-house)** | **[Explore My Universe](cases-community-2.md#case-wood-universe)** |
+| :---: | :---: |
+| [![The Trading House · Compare two reports from the docks](../demos/trading-house.webp)](../demos/trading-house.mp4)<br>Compare two reports from the docks | [![Explore My Universe · Zoom through a galaxy of articles](../demos/wood-universe.webp)](../demos/wood-universe.mp4)<br>Zoom through a galaxy of articles |
 
 | **[PopJSON Architecture](cases-community-2.md#case-popjson)** |
 | :---: |

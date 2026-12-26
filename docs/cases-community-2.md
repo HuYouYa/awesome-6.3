@@ -1,19 +1,44 @@
-# GPT‑6.3 Astra Community Casebook · Vol. 2 (82)
+# GPT‑6.3 Astra Community Casebook · Vol. 2 (100)
 
 **English** | [简体中文](cases-community-2.zh-CN.md)
 
 [Home](../README.md) · [Galleries](../README.md#gallery) · [Vol. 1 · 91](cases-community.md) · [Prompts](prompts.md#community-2)
 
-[Worlds & Landscapes 11](#worlds) · [Driving & Flight 12](#motion) · [Games & Narrative 17](#games) · [Interactive & Creative 12](#interactive) · [Code & Short Films 15](#films) · [Science & Experiments 15](#science)
+[Worlds & Landscapes 15](#worlds) · [Driving & Flight 13](#motion) · [Games & Narrative 20](#games) · [Interactive & Creative 18](#interactive) · [Code & Short Films 18](#films) · [Science & Experiments 16](#science)
 
-Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previews for a silent MP4. Text links lead to original works, source code and production notes. Times, scale and model credits follow the cited reports. For 21 projects the index cites creator prompts, briefs or usage examples. The other 61 have reconstructed prompts in Chinese.
+Collected by 小以 (Dot) on 25 December 2026. Open any of the 22 animated previews for a silent MP4. Text links lead to original works, source code and production notes. Times, scale and model credits follow the cited reports. For 26 projects the index cites creator prompts, briefs or usage examples. The other 74 have reconstructed prompts in Chinese.
+
+<a name="dec25-evening"></a>
+
+**18 new entries · Start here** · [San Francisco World’s Fair 1915](#case-fair-1915) · [Office Printer](#case-office-printer) · [Going Quiet / Fading Past](#case-going-quiet) · [Whitefall · Snowmobile Freeride](#case-whitefall)
+
+<details>
+<summary>All 18 additions in this update</summary>
+
+**Worlds & Landscapes**　[San Francisco World’s Fair 1915](#case-fair-1915) · [Hollywick · Christmas 1843](#case-hollywick) · [YC Building in 1900](#case-yc-1900) · [Vienna Rotunda, 1873](#case-vienna-rotunda)
+
+**Driving & Flight**　[Whitefall · Snowmobile Freeride](#case-whitefall)
+
+**Games & Narrative**　[Office Printer](#case-office-printer) · [Sirens Lie](#case-sirens-lie) · [Underworld Amusement Park](#case-underworld-park)
+
+**Interactive & Creative**　[Editing a DV Vlog with OpenMontage](#case-openmontage-vlog) · [Going Quiet / Fading Past](#case-going-quiet) · [The Trading House](#case-trading-house) · [Explore My Universe](#case-wood-universe) · [Nagi / Hellbent / Woolly](#case-nagi-hellbent-woolly) · [Hologram Character Studio](#case-hologram-studio)
+
+**Code & Short Films**　[Brunelleschi’s Dome](#case-florence-dome) · [The Other Shore](#case-other-shore) · [North Pole Sleigh Ride](#case-north-pole-sleigh)
+
+**Science & Experiments**　[Voyager 1 · Two Minutes to Interstellar Space](#case-voyager-vulkan)
+
+</details>
 
 <a name="worlds"></a>
 
-## Worlds & Landscapes · 11
+## Worlds & Landscapes · 15
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-fair-1915"></a>**San Francisco World’s Fair 1915** · Jared Friedman | [![San Francisco World’s Fair 1915 · Travel back from the Palace of Fine Arts to the 1915 fair](../demos/fair-1915.webp)](../demos/fair-1915.mp4)<br>[Film and walk](https://sanfrancisco1915.com/)<br>[Scene picker](https://sanfrancisco1915.com/clips.html) | Travel from today’s Palace of Fine Arts to the 1915 fair. Historical panoramas guided the Blender reconstruction. About nine rounds of feedback shaped the 90-second film and walkable world. The 3D view downloads about 300 MB. [X post](https://x.com/snowmaker/status/2133667529038168225) · [Workflow and prompt](https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y) · [Author prompt](prompts.md#prompt-fair-1915) |
+| <a name="case-hollywick"></a>**Hollywick · Christmas 1843** · Kevin Bolander | [![Hollywick · Christmas 1843 · Time-lapse through Hollywick’s snowy market](../demos/hollywick.webp)](../demos/hollywick.mp4) Time-lapse<br>[Explore](https://hollywick.place/) | Follow the lamplighter through snowy streets and carry Nell’s letter to Holly Bridge. A station and an observatory above the bookshop reward detours. [Creator post](https://x.com/kbo4sho/status/2133325182475665679) · [Build notes](https://x.com/kbo4sho/status/2133676878711992666) · [Prompt reconstruction · 中文](prompts.md#prompt-hollywick) |
+| <a name="case-yc-1900"></a>**YC Building in 1900** · Eli Mernit | [Film and discussion](https://x.com/mernit/status/2131518653451669635) | Move from street rails into a drafting room overlooking the bay. An 1899 Sanborn map and original floor plans informed the Blender scene. The reported 15 minutes covers rendering only. [Project page](https://astra-games.ycombinator.com/g/yc-building-in-1900-k4) · [Author brief](prompts.md#prompt-yc-1900) |
+| <a name="case-vienna-rotunda"></a>**Vienna Rotunda, 1873** · Thomas Ilk | [Creator teaser](https://x.com/ThomasIlk/status/2134426871970545856) | Plans and period photos guide a reconstruction of the Rotunda and its surroundings. The teaser previews a larger fairground still in development. [Prompt reconstruction · 中文](prompts.md#prompt-vienna-rotunda) |
 | <a name="case-suzhou-garden"></a>**Humble Administrator’s Garden** · 清华小禾说AI | [Douyin](https://www.douyin.com/video/7721617539038647241) | Pavilions and perforated rocks frame a walk along the lotus pond in Suzhou. The creator reports a 15-hour build. Douyin may require the app. [Prompt reconstruction · 中文](prompts.md#prompt-suzhou-garden) |
 | <a name="case-nightfall-city"></a>**Nightfall** · UnderJim | [YouTube · 01:00](https://www.youtube.com/watch?v=Q-fTzc60H-g&t=60s) | Trains and boats run through a rainy miniature city packed into a reported 64,697-byte offline HTML file. [Prompt reconstruction · 中文](prompts.md#prompt-nightfall-city) |
 | <a name="case-wanling-sky"></a>**Parade of Spirits** · 逸尘 | [![Parade of Spirits · Follow a luminous creature past floating islands](../demos/wanling-sky.webp)](../demos/wanling-sky.mp4)<br>[Explore](https://wanling-sky.pages.dev/) | Tour 20 floating islands. Astra assembled the city and Meshy supplied some creatures and mesh simplification. Promotional post. [Film and notes](https://x.com/gengdaJ/status/2132773288107782496) · [Prompt reconstruction · 中文](prompts.md#prompt-wanling-sky) |
@@ -28,10 +53,11 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previ
 
 <a name="motion"></a>
 
-## Driving & Flight · 12
+## Driving & Flight · 13
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-whitefall"></a>**Whitefall · Snowmobile Freeride** · Aravind Srinivas / Perplexity | [![Whitefall · Snowmobile Freeride · Launch a snowmobile over a ridge](../demos/whitefall.webp)](../demos/whitefall.mp4)<br>[Play](https://snowmobile.pplx.app/) | Ride across the Chugach Range in Alaska. Fable 5.2 coordinated Astra 6.3 agents. The creators report five-metre USGS terrain and a 120 Hz simulation. [Creator demo](https://x.com/AravSrinivas/status/2134703724790702179) · [Prompt reconstruction · 中文](prompts.md#prompt-whitefall) |
 | <a name="case-downhill"></a>**Downhill** · Ethan+ | [X post](https://x.com/ethanplusai/status/2135755670200762853)<br>[Gameplay GIF](https://github.com/ethanplusai/downhill/blob/main/docs/gameplay.gif) | A custom snowboard engine runs snow physics at 120 Hz. Astra integrated, optimized and tested the build. Opus 5.6 handled rendering. [Source](https://github.com/ethanplusai/downhill) · [Retrospective](https://www.reddit.com/r/vibecoding/comments/1yrvpih/i_had_astra_63_and_opus_56_work_together_to_build/) · [Prompt reconstruction · 中文](prompts.md#prompt-downhill) |
 | <a name="case-cloud-airship"></a>**Sailing the Clouds** · Hallphas | [Flight and rendering notes](https://www.reddit.com/r/aigamedev/comments/1yq3i4w/i_wanted_a_sea_of_clouds_you_could_actually_sail/) | A minute-long Unity URP shot ties ray-marched clouds and lightning to the wind driving the rigging. [Prompt reconstruction · 中文](prompts.md#prompt-cloud-airship) |
 | <a name="case-last-trace"></a>**LAST TRACE** · Avenox | [Demo](https://x.com/Avenoxai/status/2131502600424149452) | Carve a luminous line on lap one. On lap two it becomes the only rideable track. Includes offline play and replays. [Offline build and source](https://github.com/avenoxai/subway-game) · [Original prompt](https://x.com/Avenoxai/status/2131506593590116819) · [Author prompt](prompts.md#prompt-last-trace) |
@@ -47,10 +73,13 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previ
 
 <a name="games"></a>
 
-## Games & Narrative · 17
+## Games & Narrative · 20
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-office-printer"></a>**Office Printer** · Katherine Bernstein | [Play](https://katherinebernstein.github.io/office-printer/) | Snatch a page back just as a colleague reaches for it, then behave during an IT inspection. Three endings and 14 discoveries. The MIT license covers code and excludes art and audio. [Source and offline build](https://github.com/katherinebernstein/office-printer) · [Creator post](https://x.com/WhatKindOfKat/status/2133688450440380871) · [Model credit](https://x.com/snowmaker/status/2133748595191054545) · [Prompt reconstruction · 中文](prompts.md#prompt-office-printer) |
+| <a name="case-sirens-lie"></a>**Sirens Lie** · JohnyLambo Games | [v270 footage](https://www.reddit.com/r/aigamedev/comments/1ytgpq4/sirens_lie_threejs_chatgpt_astra_6_survival_horror/)<br>[Early Greyhaven demo](https://conyrob161-cloud.github.io/johnylambo-games/games/greyhaven-demo/) | Three.js scenery meets pixel characters and a custom map editor in Greyhaven. The developer used Astra 6 and 6.3. The post shows v270 while the playable demo is older. [Game catalog](https://conyrob161-cloud.github.io/johnylambo-games/) · [Prompt reconstruction · 中文](prompts.md#prompt-sirens-lie) |
+| <a name="case-underworld-park"></a>**Underworld Amusement Park** · Mika.S | [Creator post](https://x.com/buhi21_ms/status/2134982356511699315)<br>[Video](https://top101.site/media/underworld-amusement-park-escape-game.mp4) | An escape game embeds character recognition and vocabulary matching in a 3D park. The teacher reports building it overnight and using it in class the next morning. Footage only. [Demo notes](https://top101.site/gpt-6-3-astra/underworld-amusement-park-escape-game/) · [Prompt reconstruction · 中文](prompts.md#prompt-underworld-park) |
 | <a name="case-agency-stars"></a>**Agency of Stars** · dhotlo2 / Meerkat | [Play](https://player3.gg/game/agency-of-stars-1b86f6) | A five-day Three.js build connects missions and asteroid mining to matched multiplayer combat. [Creator post](https://www.reddit.com/r/aigamedev/comments/1yrbx8s/i_built_a_fully_multiplayer_space_combat_game_in/) · [Effects update](https://x.com/JanOrszulik/status/2135378575822102870) · [Prompt reconstruction · 中文](prompts.md#prompt-agency-stars) |
 | <a name="case-last-sands"></a>**The Last Sands · Oasis** · DarthOrganism | [Gameplay](https://www.reddit.com/r/aigamedev/comments/1ysjv0f/gpt63_astra_helped_me_build_an_oasis_in_my/) | A desert drive leads to a new oasis. Astra worked on the location, vehicles and buildings for an existing Godot RPG. [Prompt reconstruction · 中文](prompts.md#prompt-last-sands) |
 | <a name="case-bloomrise"></a>**Bloomrise** · anstap | [YouTube overview](https://www.youtube.com/watch?v=Bacj9E2Zsz8) | Glide for seeds to revive a frozen valley. The developer describes 17 Unreal Engine iterations with in-game input tests. [Dev notes](https://teapawt.org/anstapnever/article/2132463829544222974) · [X post](https://x.com/anstapnever/status/2132123402274238706) · [Author template](prompts.md#prompt-bloomrise) |
@@ -71,10 +100,16 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previ
 
 <a name="interactive"></a>
 
-## Interactive & Creative · 12
+## Interactive & Creative · 18
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-openmontage-vlog"></a>**Editing a DV Vlog with OpenMontage** · 意面大王 | [Douyin tutorial](https://www.douyin.com/video/7723224820678233371) | Astra used the existing OpenMontage tool to edit DV footage, revise type and prepare a cover. The creator used the same workflow to cut the tutorial itself. [Tool source](https://github.com/OpenMontageInc/OpenMontage) · [Prompt reconstruction · 中文](prompts.md#prompt-openmontage-vlog) |
+| <a name="case-going-quiet"></a>**Going Quiet / Fading Past** · Liam Wright / CryptoSlate | [Experiment and demos](https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/) | The author found similar desktop layouts in 18 of 20 builds. Later versions let visitors guess a sound before abstract marks turn into its source. A single design study. [Author prompt](prompts.md#prompt-going-quiet) |
+| <a name="case-trading-house"></a>**The Trading House** · Tony Wood | [![The Trading House · Compare two reports from the docks](../demos/trading-house.webp)](../demos/trading-house.mp4)<br>[Try the cases](https://www.tonywood.org/trading-house/) | Compare documents and decide what to delegate in an imagined London of 1745. Four scripted cases offer 12 decisions to retry and compare. [Author notes](https://www.tonywood.org/writing/two-things-i-built-with-gpt-6-3-astra/) · [Prompt reconstruction · 中文](prompts.md#prompt-trading-house) |
+| <a name="case-wood-universe"></a>**Explore My Universe** · Tony Wood | [![Explore My Universe · Zoom through a galaxy of articles](../demos/wood-universe.webp)](../demos/wood-universe.mp4)<br>[Explore](https://www.tonywood.org/galaxy/) | Zoom into a three-dimensional map of the author’s writing, switch to a list or search for an article by topic. [Author notes](https://www.tonywood.org/writing/two-things-i-built-with-gpt-6-3-astra/) · [Prompt reconstruction · 中文](prompts.md#prompt-wood-universe) |
+| <a name="case-nagi-hellbent-woolly"></a>**Nagi / Hellbent / Woolly** · Nikita Pyrkh | [Demos and four templates](https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/) | Paddle through a portfolio, interact with an expressive mascot and browse a knitted shop with mock checkout. Four adapted prompts cover the three sites and the mascot asset. [Adapted prompts](prompts.md#prompt-nagi-hellbent-woolly) |
+| <a name="case-hologram-studio"></a>**Hologram Character Studio** · ArmandiElaion | [Creator demo](https://x.com/ArmandiElaion/status/2134848735842840980) | Grab a virtual camera on Apple Vision Pro, switch lighting and frame a holographic character from different angles. Video demonstration only. [Prompt reconstruction · 中文](prompts.md#prompt-hologram-studio) |
 | <a name="case-hoho-call"></a>**HoHo Call** · MacXou34 | [Video post](https://www.reddit.com/r/aigamedev/comments/1ys8810/astra_63_is_on_another_level_at_3d_modeling/) | Astra built a new Santa model in Blender and drove the existing app to capture a promo. [Open the app](https://cartouche.gg/g/hoho-call/) · [Prompt reconstruction · 中文](prompts.md#prompt-hoho-call) |
 | <a name="case-codeclip"></a>**Codeclip** · koochi10 / sidhantchadda | [Creator post](https://www.reddit.com/r/codex/comments/1yoi1tg/astra_63_helped_me_build_this_code_to_video_tool/) | Ask a question about a repository and follow a narrated HTML animation back to the relevant lines of code. [Source and video](https://github.com/sidhantchadda/codeclip#codeclip) · [Prompt reconstruction · 中文](prompts.md#prompt-codeclip) |
 | <a name="case-codex-on-crack"></a>**Codex on Crack** · Ethan+ | [Demo post](https://www.reddit.com/r/vibecoding/comments/1ykak9q/gpt_63_astra_built_me_a_tool_so_i_could_control/)<br>[Walkthrough GIF](https://github.com/ethanplusai/codex-on-crack/blob/main/docs/media/panel-demo.gif) | An existing developer tool gains a cross-project view of Codex and Claude Code tasks and feedback. [Source](https://github.com/ethanplusai/codex-on-crack) · [Prompt reconstruction · 中文](prompts.md#prompt-codex-on-crack) |
@@ -90,10 +125,13 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previ
 
 <a name="films"></a>
 
-## Code & Short Films · 15
+## Code & Short Films · 18
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-florence-dome"></a>**Brunelleschi’s Dome** · Perplexity | [Creator film](https://x.com/AravSrinivas/status/2135875670882570513) | A 90-second film traces the dome over Florence from 1418 to 1471. Fable 5.2 coordinated nine Astra agents. The full bibliography is unavailable. [Prompt reconstruction · 中文](prompts.md#prompt-florence-dome) |
+| <a name="case-other-shore"></a>**The Other Shore** · 烟花叁月 | [Douyin · 00:37](https://www.douyin.com/video/7719025371001610131) | Code drives a spacecraft’s blinking beacon and its sound beside a black hole. The creator ruled out video generators. The film begins at 00:37. [Author question](prompts.md#prompt-other-shore) |
+| <a name="case-north-pole-sleigh"></a>**North Pole Sleigh Ride** · JDizzy | [Creator film](https://x.com/the_real_jdizzy/status/2134116916948279739) | Take a sleigh tour through a Christmas landscape. The creator credits Astra 6.3, Higgsfield and Meta Muse Video 2 without specifying who produced each shot. [Prompt reconstruction · 中文](prompts.md#prompt-north-pole-sleigh) |
 | <a name="case-cosmic-evolution"></a>**Cosmic Evolution** · 幻之小草 | [Bilibili](https://www.bilibili.com/video/BV1M6yNz4Eo6/) | A continuous code-driven shot moves from the early universe to stars, life and civilization, reportedly rendered at 4K60. [Author prompt](prompts.md#prompt-cosmic-evolution) |
 | <a name="case-sideways-city"></a>**Gravity Turns 90°** · Robin | [Film and process](https://x.com/Robin_QQQ/status/2132773975566717093) | Gravity turns sideways across 16 city blocks with Meshy vehicles. The Blender walkthrough starts at 00:15. [Prompt reconstruction · 中文](prompts.md#prompt-sideways-city) |
 | <a name="case-almost-short"></a>**Almost** · 冯骥 | [Bilibili repost](https://www.bilibili.com/video/BV1LJCQzYEY4/) | The creator reports a 96-second Blender short scripted and rendered in about 53 minutes. Includes a repost and press coverage. [Weibo](https://weibo.com/tv/show/1034:5375324699951132) · [Press report](https://www.cnstock.com/commonDetail/842134) · [Prompt reconstruction · 中文](prompts.md#prompt-almost-short) |
@@ -112,10 +150,11 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 17 animated previ
 
 <a name="science"></a>
 
-## Science & Experiments · 15
+## Science & Experiments · 16
 
 | Project | Demo | Highlights and sources |
 | --- | --- | --- |
+| <a name="case-voyager-vulkan"></a>**Voyager 1 · Two Minutes to Interstellar Space** · Aravind Srinivas / Perplexity | [Creator film](https://x.com/AravSrinivas/status/2135773775983702097) | Trace the probe from launch in 1977 to interstellar space. Astra and Opus 5.6 built a C++ and Vulkan ray tracer for a procedural spacecraft, Saturn’s rings and NASA imagery. [Prompt reconstruction · 中文](prompts.md#prompt-voyager-vulkan) |
 | <a name="case-imago-mundi"></a>**Imago Mundi** · Denis Shiryaev | [![Imago Mundi · Select locations on a Babylonian map](../demos/imago-mundi.webp)](../demos/imago-mundi.mp4)<br>[Explore](https://imago-mundi-atlas.denis-shiryaev.chatgpt.site/) | An interactive atlas pairs symbols on a Babylonian tablet with readings of a roughly 2,600-year-old world map. [X post](https://x.com/literallydenis/status/2136061724084388076) · [Prompt reconstruction · 中文](prompts.md#prompt-imago-mundi) |
 | <a name="case-orbit-to-atom"></a>**From Orbit to Atoms** · Standard-Front9955 | [Demo and workflow](https://www.reddit.com/r/codex/comments/1ypaf11/i_used_gpt63_astra_in_codex_persistent_mode_to/) | Zoom from Earth to grass, cells and atoms, then enter an imaginary universe. Claude reviewed Astra’s implementation. [Prompt reconstruction · 中文](prompts.md#prompt-orbit-to-atom) |
 | <a name="case-aerolab-genx"></a>**AeroLab GEnx-1B** · AI超元域 | [![AeroLab GEnx-1B · Switch from the nacelle to a cutaway](../demos/aerolab-genx.webp)](../demos/aerolab-genx.mp4)<br>[Exhibit](https://aerolab-genx-1b.jefrey.chatgpt.site/) | Switch between assembled, cutaway and exploded views of a turbofan and open component notes. [X post](https://x.com/AISuperDomain/status/2131670142006251831) · [Prompt reconstruction · 中文](prompts.md#prompt-aerolab-genx) |

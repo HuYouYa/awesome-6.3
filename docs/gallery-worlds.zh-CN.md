@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　城市与风景　·　[English](gallery-worlds.md) · **简体中文**
 
-# 城市与风景 · 31
+# 城市与风景 · 33
 
 **城市与风景** · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Hollywick · 1843 年圣诞村](cases-community-2.zh-CN.md#case-hollywick)** | **[1915 旧金山巴拿马太平洋万国博览会](cases-community-2.zh-CN.md#case-fair-1915)** |
+| :---: | :---: |
+| [![Hollywick · 1843 年圣诞村 · 加速穿行雪夜市集](../demos/hollywick.webp)](../demos/hollywick.mp4)<br>加速穿行雪夜市集 | [![1915 旧金山巴拿马太平洋万国博览会 · 从今天的艺术宫回到 1915 年世博会](../demos/fair-1915.webp)](../demos/fair-1915.mp4)<br>从今天的艺术宫回到 1915 年世博会 |
 
 | **[《水月间·姑苏园林》](cases-community-2.zh-CN.md#case-shuiyue-garden)** | **[《天空之城·万灵巡游》](cases-community-2.zh-CN.md#case-wanling-sky)** |
 | :---: | :---: |

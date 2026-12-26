@@ -2875,9 +2875,252 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 
 <a name="community-2"></a>
 
-## 小以社区案例 · 第二辑 · 82
+## 小以社区案例 · 第二辑 · 100
 
 [中文案例](cases-community-2.zh-CN.md) · [English casebook](cases-community-2.md)
+
+<a name="prompt-fair-1915"></a>
+
+### 1915 旧金山巴拿马太平洋万国博览会 · Jared Friedman
+
+**作者公开的主提示词 · 节选**
+
+> Rebuild San Francisco's 1915 Panama-Pacific International Exposition as the most photorealistic historical world you can make.
+
+[Astra Games 的主任务与后续修订 ↗](https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y)
+
+[查看案例](cases-community-2.zh-CN.md#case-fair-1915) · [English](cases-community-2.md#case-fair-1915) · [↑](#top)
+
+<a name="prompt-hollywick"></a>
+
+### Hollywick · 1843 年圣诞村 · Kevin Bolander
+
+**反推提示词**
+
+~~~text
+用 Three.js 制作 1843 年圣诞前夜的小镇。
+点灯人沿街依次点亮煤气灯，玩家可以跟随，也可以乘火车去别处。
+把送信任务串在桥、书店和车站之间，地图标出当前位置，切回步行时保持朝向。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-hollywick) · [English](cases-community-2.md#case-hollywick) · [↑](#top)
+
+<a name="prompt-yc-1900"></a>
+
+### 1900 年的旧金山 YC 大楼 · Eli Mernit
+
+**作者任务描述 · 原帖节选**
+
+> I asked GPT 6.3 Astra to show me what the YC building in SF looked like in 1900.
+
+[作者对初始要求的概述 ↗](https://x.com/mernit/status/2131518653451669635)
+
+[查看案例](cases-community-2.zh-CN.md#case-yc-1900) · [English](cases-community-2.md#case-yc-1900) · [↑](#top)
+
+<a name="prompt-vienna-rotunda"></a>
+
+### 1873 年维也纳世博会圆形大厅 · Thomas Ilk
+
+**反推提示词**
+
+~~~text
+用 1873 年维也纳世博会的平面图和同年代照片搭建圆形大厅。
+先匹配照片透视，再补穹顶、入口与广场。
+让相机从原照片机位向前移动，区分有图纸依据的轮廓和推测的细节。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-vienna-rotunda) · [English](cases-community-2.md#case-vienna-rotunda) · [↑](#top)
+
+<a name="prompt-whitefall"></a>
+
+### Whitefall · 雪地摩托 · Aravind Srinivas / Perplexity
+
+**反推提示词**
+
+~~~text
+用公开高程数据制作雪地摩托自由骑行场景。
+固定步长计算履带压雪、悬挂回弹和空中姿态，跟随镜头在越过山脊时平稳抬高。
+设置日光和极光两种环境，记录腾空时间与落地速度。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-whitefall) · [English](cases-community-2.md#case-whitefall) · [↑](#top)
+
+<a name="prompt-office-printer"></a>
+
+### Office Printer · 办公室打印机 · Katherine Bernstein
+
+**反推提示词**
+
+~~~text
+用 WebGL 做一款从打印机视角展开的办公室喜剧。
+每位同事都有截止时间，空格键送纸，等对方伸手时可按 R 收回。
+用烦躁值和故障次数触发 IT 检查，设计三种结局，并在本地保存隐藏事件。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-office-printer) · [English](cases-community-2.md#case-office-printer) · [↑](#top)
+
+<a name="prompt-sirens-lie"></a>
+
+### Sirens Lie · JohnyLambo Games
+
+**反推提示词**
+
+~~~text
+用 Three.js 搭建一座被封锁的小城，将像素角色放入三维街道并处理前景遮挡。
+做一个能摆放门、线索和碰撞区的地图编辑器。
+让玩家从街口进入医院再找到出口，逐段检查卡死与读档。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-sirens-lie) · [English](cases-community-2.md#case-sirens-lie) · [↑](#top)
+
+<a name="prompt-underworld-park"></a>
+
+### 冥界遊園地 · 日语课堂逃脱游戏 · Mika.S
+
+**反推提示词**
+
+~~~text
+为日语课设计一座三维游乐园。
+学生要读懂路牌、将词语和图像配对并依次开启出口。
+答错时用例句提示，允许重新尝试。
+完成后列出遇到的词汇和需要复习的项目。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-underworld-park) · [English](cases-community-2.md#case-underworld-park) · [↑](#top)
+
+<a name="prompt-openmontage-vlog"></a>
+
+### 用 OpenMontage 剪辑 DV 日记 · 意面大王
+
+**反推提示词**
+
+~~~text
+用 OpenMontage 整理我提供的 DV 素材，参考样片分析平均镜头长度、字幕位置和留白。
+先交付带时间码的粗剪，在我反馈后调整节奏与字体。
+保留可编辑工程并从成片中选一帧制作封面。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-openmontage-vlog) · [English](cases-community-2.md#case-openmontage-vlog) · [↑](#top)
+
+<a name="prompt-going-quiet"></a>
+
+### Going Quiet / Fading Past · 声音展览 · Liam Wright / CryptoSlate
+
+**作者提示词 · 对照实验中追加的一句**
+
+> Before designing, predict the most obvious solution to this brief and deliberately avoid it.
+
+[查看这句话的测试结果与后续设计反馈 ↗](https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/)
+
+[查看案例](cases-community-2.zh-CN.md#case-going-quiet) · [English](cases-community-2.md#case-going-quiet) · [↑](#top)
+
+<a name="prompt-trading-house"></a>
+
+### The Trading House · 代理决策练习 · Tony Wood
+
+**反推提示词**
+
+~~~text
+做一个设在 1745 年伦敦的互动教学网页。
+设计授权、证据、保密、公平四个场景，每个场景提供两张可对照的单据和一份代理建议。
+让读者作三次选择，回放不同后果，只使用虚构数据和本地预设分支。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-trading-house) · [English](cases-community-2.md#case-trading-house) · [↑](#top)
+
+<a name="prompt-wood-universe"></a>
+
+### Explore My Universe · 文章星图 · Tony Wood
+
+**反推提示词**
+
+~~~text
+把网站文章按主题整理成三维星图。
+用星球大小表示文章量，选中主题后展示文章标题与相关主题，支持搜索定位。
+为键盘和小屏用户提供等价列表，两种视图共享筛选条件。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-wood-universe) · [English](cases-community-2.md#case-wood-universe) · [↑](#top)
+
+<a name="prompt-nagi-hellbent-woolly"></a>
+
+### Nagi / Hellbent / Woolly · Nikita Pyrkh
+
+**作者适配模板 · Nagi 水面交互节选**
+
+> Add realistic water interaction, including a wake behind the canoe, paddle ripples, subtle splashes and gentle floating movement.
+
+[查看 Nagi、Hellbent、Woolly 和角色素材的四份完整模板 ↗](https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/)
+
+[查看案例](cases-community-2.zh-CN.md#case-nagi-hellbent-woolly) · [English](cases-community-2.md#case-nagi-hellbent-woolly) · [↑](#top)
+
+<a name="prompt-hologram-studio"></a>
+
+### Hologram Character Studio · ArmandiElaion
+
+**反推提示词**
+
+~~~text
+为头显设计虚拟摄影棚。
+用手势拿起取景器，在预览窗实时显示镜头视角，松手时固定机位。
+允许切换环境、主光方向和焦距，让同一角色在多个布光方案下保持位置。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-hologram-studio) · [English](cases-community-2.md#case-hologram-studio) · [↑](#top)
+
+<a name="prompt-florence-dome"></a>
+
+### 佛罗伦萨大教堂穹顶建造史 · Perplexity
+
+**反推提示词**
+
+~~~text
+制作一段九十秒建筑史动画，展示 1418 至 1471 年间佛罗伦萨大教堂穹顶的变化。
+锁定城市参照物，按年份逐层显示建筑轮廓，用局部剖面说明内外壳关系。
+为每一阶段列出依据并标出推测。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-florence-dome) · [English](cases-community-2.md#case-florence-dome) · [↑](#top)
+
+<a name="prompt-other-shore"></a>
+
+### 《彼岸》 · 烟花叁月
+
+**作者提问 · 视频简介节选**
+
+> 禁用所有 AI 视频模型，你还会拍电影吗？
+
+[《彼岸》创作说明，00:37 起为正片 ↗](https://www.douyin.com/video/7719025371001610131)
+
+[查看案例](cases-community-2.zh-CN.md#case-other-shore) · [English](cases-community-2.md#case-other-shore) · [↑](#top)
+
+<a name="prompt-north-pole-sleigh"></a>
+
+### North Pole Sleigh Ride · 北极雪橇之旅 · JDizzy
+
+**反推提示词**
+
+~~~text
+以雪橇乘客视角设计北极圣诞巡游短片。
+先用简单几何预演雪林、村庄和空中俯瞰三段路线，再用参考帧统一雪橇外形和灯光。
+剪辑时保持行进方向，记录代码预演与生成视频各自承担的段落。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-north-pole-sleigh) · [English](cases-community-2.md#case-north-pole-sleigh) · [↑](#top)
+
+<a name="prompt-voyager-vulkan"></a>
+
+### 旅行者 1 号 · 两分钟星际之旅 · Aravind Srinivas / Perplexity
+
+**反推提示词**
+
+~~~text
+用 C++ 和 Vulkan 规划两分钟旅行者 1 号科普短片。
+按真实事件顺序标记发射、行星飞掠与进入星际空间，程序化搭建探测器，利用粒子表现土星环。
+注明纹理来源和时空尺度压缩，按 60 帧每秒输出。
+~~~
+
+[查看案例](cases-community-2.zh-CN.md#case-voyager-vulkan) · [English](cases-community-2.md#case-voyager-vulkan) · [↑](#top)
 
 <a name="prompt-suzhou-garden"></a>
 

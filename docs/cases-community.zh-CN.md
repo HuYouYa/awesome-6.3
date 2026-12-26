@@ -2,7 +2,7 @@
 
 [English](cases-community.md) | **简体中文**
 
-[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [精选案例 37](cases-featured.zh-CN.md) · [扩展合集 52](cases-collection.zh-CN.md) · [提示词索引](prompts.md#community) · [社区案例 · 第二辑 (82)](cases-community-2.zh-CN.md)
+[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [精选案例 37](cases-featured.zh-CN.md) · [扩展合集 52](cases-collection.zh-CN.md) · [提示词索引](prompts.md#community) · [社区案例 · 第二辑 (100)](cases-community-2.zh-CN.md)
 
 [城市与风景 13](#worlds) · [驾驶与飞行 16](#motion) · [游戏与叙事 25](#games) · [交互与创作 13](#interactive) · [代码与短片 12](#films) · [科学与实验 12](#science)
 

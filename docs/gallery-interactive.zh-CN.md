@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 22
+# 交互与创作 · 24
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[The Trading House · 代理决策练习](cases-community-2.zh-CN.md#case-trading-house)** | **[Explore My Universe · 文章星图](cases-community-2.zh-CN.md#case-wood-universe)** |
+| :---: | :---: |
+| [![The Trading House · 代理决策练习 · 核对码头传来的两份消息](../demos/trading-house.webp)](../demos/trading-house.mp4)<br>核对码头传来的两份消息 | [![Explore My Universe · 文章星图 · 缩放星图，沿主题寻找文章](../demos/wood-universe.webp)](../demos/wood-universe.mp4)<br>缩放星图，沿主题寻找文章 |
 
 | **[PopJSON 交互式架构讲解](cases-community-2.zh-CN.md#case-popjson)** |
 | :---: |

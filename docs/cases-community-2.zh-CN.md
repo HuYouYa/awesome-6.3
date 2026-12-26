@@ -1,19 +1,44 @@
-# GPT‑6.3 Astra 社区案例集 · 第二辑（82 例）
+# GPT‑6.3 Astra 社区案例集 · 第二辑（100 例）
 
 [English](cases-community-2.md) | **简体中文**
 
 [首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [提示词索引](prompts.md#community-2)
 
-[城市与风景 11](#worlds) · [驾驶与飞行 12](#motion) · [游戏与叙事 17](#games) · [交互与创作 12](#interactive) · [代码与短片 15](#films) · [科学与实验 15](#science)
+[城市与风景 15](#worlds) · [驾驶与飞行 13](#motion) · [游戏与叙事 20](#games) · [交互与创作 18](#interactive) · [代码与短片 18](#films) · [科学与实验 16](#science)
 
-小以（Dot）在 2026 年 12 月 25 日收集的 82 个案例。其中 17 个附静音实录，点击动图可播放 MP4，文字链接通往原作、源码或制作记录。开发用时、规模和模型分工来自作者或所引资料。21 条引用作者公开的提示词、任务描述或使用示例，其余 61 条附反推提示词。
+小以（Dot）在 2026 年 12 月 25 日收集的 100 个案例。其中 22 个附静音实录，点击动图可播放 MP4，文字链接通往原作、源码或制作记录。开发用时、规模和模型分工来自作者或所引资料。26 条引用作者公开的提示词、任务描述或使用示例，其余 74 条附反推提示词。
+
+<a name="dec25-evening"></a>
+
+**本次新增 18 例，推荐从这里开始** · [1915 旧金山巴拿马太平洋万国博览会](#case-fair-1915) · [Office Printer · 办公室打印机](#case-office-printer) · [Going Quiet / Fading Past · 声音展览](#case-going-quiet) · [Whitefall · 雪地摩托](#case-whitefall)
+
+<details>
+<summary>查看本轮全部 18 例</summary>
+
+**城市与风景**　[1915 旧金山巴拿马太平洋万国博览会](#case-fair-1915) · [Hollywick · 1843 年圣诞村](#case-hollywick) · [1900 年的旧金山 YC 大楼](#case-yc-1900) · [1873 年维也纳世博会圆形大厅](#case-vienna-rotunda)
+
+**驾驶与飞行**　[Whitefall · 雪地摩托](#case-whitefall)
+
+**游戏与叙事**　[Office Printer · 办公室打印机](#case-office-printer) · [Sirens Lie](#case-sirens-lie) · [冥界遊園地 · 日语课堂逃脱游戏](#case-underworld-park)
+
+**交互与创作**　[用 OpenMontage 剪辑 DV 日记](#case-openmontage-vlog) · [Going Quiet / Fading Past · 声音展览](#case-going-quiet) · [The Trading House · 代理决策练习](#case-trading-house) · [Explore My Universe · 文章星图](#case-wood-universe) · [Nagi / Hellbent / Woolly](#case-nagi-hellbent-woolly) · [Hologram Character Studio](#case-hologram-studio)
+
+**代码与短片**　[佛罗伦萨大教堂穹顶建造史](#case-florence-dome) · [《彼岸》](#case-other-shore) · [North Pole Sleigh Ride · 北极雪橇之旅](#case-north-pole-sleigh)
+
+**科学与实验**　[旅行者 1 号 · 两分钟星际之旅](#case-voyager-vulkan)
+
+</details>
 
 <a name="worlds"></a>
 
-## 城市与风景 · 11 例
+## 城市与风景 · 15 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-fair-1915"></a>**1915 旧金山巴拿马太平洋万国博览会** · Jared Friedman | [![1915 旧金山巴拿马太平洋万国博览会 · 从今天的艺术宫回到 1915 年世博会](../demos/fair-1915.webp)](../demos/fair-1915.mp4)<br>[影片与漫游](https://sanfrancisco1915.com/)<br>[分镜选看](https://sanfrancisco1915.com/clips.html) | 从今天的艺术宫回到 1915 年。Astra 用历史全景照和影像搭建 Blender 场景，作者约九轮修订后交付 90 秒影片与漫游。首次加载 3D 约需 300 MB。 [作者原帖](https://x.com/snowmaker/status/2133667529038168225) · [制作流程与提示词](https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y) · [作者提示词](prompts.md#prompt-fair-1915) |
+| <a name="case-hollywick"></a>**Hollywick · 1843 年圣诞村** · Kevin Bolander | [![Hollywick · 1843 年圣诞村 · 加速穿行雪夜市集](../demos/hollywick.webp)](../demos/hollywick.mp4) 加速实录<br>[漫游](https://hollywick.place/) | 沿雪街跟着点灯人走，把 Nell 的信带到桥边。地图还标出了车站和藏在书店楼上的观星台。 [作者原帖](https://x.com/kbo4sho/status/2133325182475665679) · [技术说明](https://x.com/kbo4sho/status/2133676878711992666) · [反推提示词](prompts.md#prompt-hollywick) |
+| <a name="case-yc-1900"></a>**1900 年的旧金山 YC 大楼** · Eli Mernit | [作者影片与讨论](https://x.com/mernit/status/2131518653451669635) | 从铺轨街道进入联合钢铁厂的制图室，再看向海湾。Blender 场景参考 1899 年 Sanborn 地图和原始平面图。作者公布的约 15 分钟仅指渲染。 [作品页](https://astra-games.ycombinator.com/g/yc-building-in-1900-k4) · [作者任务描述](prompts.md#prompt-yc-1900) |
+| <a name="case-vienna-rotunda"></a>**1873 年维也纳世博会圆形大厅** · Thomas Ilk | [作者预告](https://x.com/ThomasIlk/status/2134426871970545856) | 将原始图纸与历史照片对齐，复原圆形大厅和周边环境。当前公开的是预告，完整园区仍在制作。 [反推提示词](prompts.md#prompt-vienna-rotunda) |
 | <a name="case-suzhou-garden"></a>**苏州拙政园 3D 漫游** · 清华小禾说AI | [抖音原片](https://www.douyin.com/video/7721617539038647241) | 沿荷塘穿行于亭台和湖石之间。作者报告场景搭建耗时约 15 小时。 抖音可能需在应用内打开。 [反推提示词](prompts.md#prompt-suzhou-garden) |
 | <a name="case-nightfall-city"></a>**Nightfall** · UnderJim | [YouTube 原视频 01:00](https://www.youtube.com/watch?v=Q-fTzc60H-g&t=60s) | 雨夜微缩城市里火车和船只同时运行。作者报告离线 HTML 仅 64,697 字节。 [反推提示词](prompts.md#prompt-nightfall-city) |
 | <a name="case-wanling-sky"></a>**《天空之城·万灵巡游》** · 逸尘 | [![《天空之城·万灵巡游》 · 跟随发光生物穿过浮岛](../demos/wanling-sky.webp)](../demos/wanling-sky.mp4)<br>[交互入口](https://wanling-sky.pages.dev/) | 在 20 座浮岛间巡游。Astra 搭建场景，Meshy 提供部分生物和减面处理。原帖含推广。 [成片与制作说明](https://x.com/gengdaJ/status/2132773288107782496) · [反推提示词](prompts.md#prompt-wanling-sky) |
@@ -28,10 +53,11 @@
 
 <a name="motion"></a>
 
-## 驾驶与飞行 · 12 例
+## 驾驶与飞行 · 13 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-whitefall"></a>**Whitefall · 雪地摩托** · Aravind Srinivas / Perplexity | [![Whitefall · 雪地摩托 · 驾驶雪地摩托越过山脊](../demos/whitefall.webp)](../demos/whitefall.mp4)<br>[试玩](https://snowmobile.pplx.app/) | 在阿拉斯加山地压雪、起跳和落地。Fable 5.2 协调 Astra 6.3，作者称采用 USGS 五米地形数据和 120 Hz 物理模拟。 [作者演示](https://x.com/AravSrinivas/status/2134703724790702179) · [反推提示词](prompts.md#prompt-whitefall) |
 | <a name="case-downhill"></a>**Downhill** · Ethan+ | [X 原帖](https://x.com/ethanplusai/status/2135755670200762853)<br>[实机动图](https://github.com/ethanplusai/downhill/blob/main/docs/gameplay.gif) | 单板滑雪引擎以 120 Hz 计算雪面物理。Astra 负责集成、优化与测试，Opus 5.6 处理渲染。 [源码](https://github.com/ethanplusai/downhill) · [作者复盘](https://www.reddit.com/r/vibecoding/comments/1yrvpih/i_had_astra_63_and_opus_56_work_together_to_build/) · [反推提示词](prompts.md#prompt-downhill) |
 | <a name="case-cloud-airship"></a>**云海飞艇** · Hallphas | [实机演示及技术说明](https://www.reddit.com/r/aigamedev/comments/1yq3i4w/i_wanted_a_sea_of_clouds_you_could_actually_sail/) | Unity 6 URP 的一分钟连续镜头把体积云、云内闪电与帆绳风场连在一起。 [反推提示词](prompts.md#prompt-cloud-airship) |
 | <a name="case-last-trace"></a>**LAST TRACE** · Avenox | [作者演示](https://x.com/Avenoxai/status/2131502600424149452) | 首圈滑出一条发光的线，第二圈它就成了唯一的赛道。项目提供离线版和回放。 [源码与离线版](https://github.com/avenoxai/subway-game) · [原始提示词](https://x.com/Avenoxai/status/2131506593590116819) · [作者提示词](prompts.md#prompt-last-trace) |
@@ -47,10 +73,13 @@
 
 <a name="games"></a>
 
-## 游戏与叙事 · 17 例
+## 游戏与叙事 · 20 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-office-printer"></a>**Office Printer · 办公室打印机** · Katherine Bernstein | [试玩](https://katherinebernstein.github.io/office-printer/) | 赶在同事伸手时吞回纸张，等 IT 来检查时又得表现正常。三种结局、十四项隐藏发现。MIT 许可覆盖代码，作者另行保留美术及音频权利。 [源码与离线版](https://github.com/katherinebernstein/office-printer) · [作者原帖](https://x.com/WhatKindOfKat/status/2133688450440380871) · [模型说明](https://x.com/snowmaker/status/2133748595191054545) · [反推提示词](prompts.md#prompt-office-printer) |
+| <a name="case-sirens-lie"></a>**Sirens Lie** · JohnyLambo Games | [v270 实机](https://www.reddit.com/r/aigamedev/comments/1ytgpq4/sirens_lie_threejs_chatgpt_astra_6_survival_horror/)<br>[早期试玩 · Greyhaven](https://conyrob161-cloud.github.io/johnylambo-games/games/greyhaven-demo/) | 用 Three.js 场景、像素角色和自制编辑器搭建 Greyhaven。作者混用 Astra 6 与 6.3，视频展示 v270。试玩是早期版本，部分剧情未完成。 [作者游戏目录](https://conyrob161-cloud.github.io/johnylambo-games/) · [反推提示词](prompts.md#prompt-sirens-lie) |
+| <a name="case-underworld-park"></a>**冥界遊園地 · 日语课堂逃脱游戏** · Mika.S | [作者原帖](https://x.com/buhi21_ms/status/2134982356511699315)<br>[演示视频](https://top101.site/media/underworld-amusement-park-escape-game.mp4) | 把文字辨认和词汇配对融入游乐园逃脱谜题。作者称通宵完成原型，次日用于实际日语课堂。暂未发现公开试玩。 [演示资料](https://top101.site/gpt-6-3-astra/underworld-amusement-park-escape-game/) · [反推提示词](prompts.md#prompt-underworld-park) |
 | <a name="case-agency-stars"></a>**Agency of Stars** · dhotlo2 / Meerkat | [试玩入口](https://player3.gg/game/agency-of-stars-1b86f6) | 从空间站接任务，采矿备战，再与匹配到的玩家交火。作者称开发历时五天。 [作者原帖](https://www.reddit.com/r/aigamedev/comments/1yrbx8s/i_built_a_fully_multiplayer_space_combat_game_in/) · [特效迭代](https://x.com/JanOrszulik/status/2135378575822102870) · [反推提示词](prompts.md#prompt-agency-stars) |
 | <a name="case-last-sands"></a>**The Last Sands：绿洲场景** · DarthOrganism | [原帖及演示](https://www.reddit.com/r/aigamedev/comments/1ysjv0f/gpt63_astra_helped_me_build_an_oasis_in_my/) | 车辆穿过荒漠驶入绿洲。Astra 为已有的 Godot RPG 增建场景并优化车体和建筑。 [反推提示词](prompts.md#prompt-last-sands) |
 | <a name="case-bloomrise"></a>**Bloomrise** · anstap | [YouTube 介绍](https://www.youtube.com/watch?v=Bacj9E2Zsz8) | 滑翔收集种子，让冰谷复苏。复盘记录了 17 轮 UE5.9 迭代与实机输入测试。 [技术复盘](https://teapawt.org/anstapnever/article/2132463829544222974) · [X 原帖](https://x.com/anstapnever/status/2132123402274238706) · [作者模板](prompts.md#prompt-bloomrise) |
@@ -71,10 +100,16 @@
 
 <a name="interactive"></a>
 
-## 交互与创作 · 12 例
+## 交互与创作 · 18 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-openmontage-vlog"></a>**用 OpenMontage 剪辑 DV 日记** · 意面大王 | [抖音教程](https://www.douyin.com/video/7723224820678233371) | 作者提供 DV 素材和参考片，Astra 借助现有的 OpenMontage 完成剪辑、字体修改和封面。介绍这套流程的教程也用它剪成。 [工具源码](https://github.com/OpenMontageInc/OpenMontage) · [反推提示词](prompts.md#prompt-openmontage-vlog) |
+| <a name="case-going-quiet"></a>**Going Quiet / Fading Past · 声音展览** · Liam Wright / CryptoSlate | [作者复盘与演示](https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/) | 作者重复同一任务 20 次，认为其中 18 版桌面布局相似。后续让访客先猜声音来源，再看抽象线条变成实物。结果仅反映这次设计实验。 [作者提示词](prompts.md#prompt-going-quiet) |
+| <a name="case-trading-house"></a>**The Trading House · 代理决策练习** · Tony Wood | [![The Trading House · 代理决策练习 · 核对码头传来的两份消息](../demos/trading-house.webp)](../demos/trading-house.mp4)<br>[互动练习](https://www.tonywood.org/trading-house/) | 在虚构的 1745 年伦敦核对单据、判断委托范围。四个场景共十二次选择，可重试并比较后果，全程使用预设情节。 [作者说明](https://www.tonywood.org/writing/two-things-i-built-with-gpt-6-3-astra/) · [反推提示词](prompts.md#prompt-trading-house) |
+| <a name="case-wood-universe"></a>**Explore My Universe · 文章星图** · Tony Wood | [![Explore My Universe · 文章星图 · 缩放星图，沿主题寻找文章](../demos/wood-universe.webp)](../demos/wood-universe.mp4)<br>[探索星图](https://www.tonywood.org/galaxy/) | 把网站文章按主题放入三维星图，缩放后查看关联内容，也可切换列表或搜索。同一作者的独立阅读界面。 [创作说明](https://www.tonywood.org/writing/two-things-i-built-with-gpt-6-3-astra/) · [反推提示词](prompts.md#prompt-wood-universe) |
+| <a name="case-nagi-hellbent-woolly"></a>**Nagi / Hellbent / Woolly** · Nikita Pyrkh | [演示与四份模板](https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/) | 划独木舟浏览作品集、和会变表情的吉祥物互动、在针织小店试选商品。作者给出四份适配模板，涵盖三站及角色素材。商店仅模拟结账。 [作者模板](prompts.md#prompt-nagi-hellbent-woolly) |
+| <a name="case-hologram-studio"></a>**Hologram Character Studio** · ArmandiElaion | [作者演示](https://x.com/ArmandiElaion/status/2134848735842840980) | 在 Apple Vision Pro 中用手势抓取虚拟相机，改变场景光照并围绕全息角色取景。仅见演示，未找到安装包。 [反推提示词](prompts.md#prompt-hologram-studio) |
 | <a name="case-hoho-call"></a>**HoHo Call** · MacXou34 | [原帖与视频](https://www.reddit.com/r/aigamedev/comments/1ys8810/astra_63_is_on_another_level_at_3d_modeling/) | Astra 在 Blender 中重做圣诞老人模型，并操作已有应用录制宣传片。 [应用入口](https://cartouche.gg/g/hoho-call/) · [反推提示词](prompts.md#prompt-hoho-call) |
 | <a name="case-codeclip"></a>**Codeclip** · koochi10 / sidhantchadda | [作者原帖](https://www.reddit.com/r/codex/comments/1yoi1tg/astra_63_helped_me_build_this_code_to_video_tool/) | 给仓库提一个问题，工具用可点击的 HTML 动画讲解，点图中节点跳到源码。 [源码与作者演示](https://github.com/sidhantchadda/codeclip#codeclip) · [反推提示词](prompts.md#prompt-codeclip) |
 | <a name="case-codex-on-crack"></a>**Codex on Crack** · Ethan+ | [原帖与演示](https://www.reddit.com/r/vibecoding/comments/1ykak9q/gpt_63_astra_built_me_a_tool_so_i_could_control/)<br>[操作动图](https://github.com/ethanplusai/codex-on-crack/blob/main/docs/media/panel-demo.gif) | 把已有开发工具扩展为跨项目看板，汇总 Codex 和 Claude Code 的任务与反馈。 [源码](https://github.com/ethanplusai/codex-on-crack) · [反推提示词](prompts.md#prompt-codex-on-crack) |
@@ -90,10 +125,13 @@
 
 <a name="films"></a>
 
-## 代码与短片 · 15 例
+## 代码与短片 · 18 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-florence-dome"></a>**佛罗伦萨大教堂穹顶建造史** · Perplexity | [作者影片](https://x.com/AravSrinivas/status/2135875670882570513) | 90 秒呈现 1418 至 1471 年间的穹顶变化。Fable 5.2 协调九个 Astra 智能体。公开影片未附完整史料清单。 [反推提示词](prompts.md#prompt-florence-dome) |
+| <a name="case-other-shore"></a>**《彼岸》** · 烟花叁月 | [抖音原片 · 00:37](https://www.douyin.com/video/7719025371001610131) | 飞船信号灯在黑洞旁闪烁，代码同时控制画面和提示音。作者要求禁用视频生成模型，正片从 00:37 开始。 [作者提问](prompts.md#prompt-other-shore) |
+| <a name="case-north-pole-sleigh"></a>**North Pole Sleigh Ride · 北极雪橇之旅** · JDizzy | [作者影片](https://x.com/the_real_jdizzy/status/2134116916948279739) | 乘雪橇穿过北极圣诞景观。作者明确列出 Astra 6.3、Higgsfield 和 Meta Muse Video 2，未公布逐镜分工。 [反推提示词](prompts.md#prompt-north-pole-sleigh) |
 | <a name="case-cosmic-evolution"></a>**纯代码宇宙演化短片** · 幻之小草 | [B站原视频](https://www.bilibili.com/video/BV1M6yNz4Eo6/) | 代码镜头从宇宙初生推向恒星、生命和文明。作者称以 4K60 连续渲染。 [作者提示词](prompts.md#prompt-cosmic-evolution) |
 | <a name="case-sideways-city"></a>**重力旋转 90° 的城市** · Robin | [X 原帖与制作拆解](https://x.com/Robin_QQQ/status/2132773975566717093) | 16 个街区的重力转向，车辆来自 Meshy。视频 00:15 起拆解 Blender 流程。 [反推提示词](prompts.md#prompt-sideways-city) |
 | <a name="case-almost-short"></a>**《差一点》** · 冯骥 | [B站转载](https://www.bilibili.com/video/BV1LJCQzYEY4/) | 据作者披露，Astra Ultra 编写脚本并调用 Blender，约 53 分钟完成 96 秒短片。附转载和报道。 [微博视频](https://weibo.com/tv/show/1034:5375324699951132) · [报道核验](https://www.cnstock.com/commonDetail/842134) · [反推提示词](prompts.md#prompt-almost-short) |
@@ -112,10 +150,11 @@
 
 <a name="science"></a>
 
-## 科学与实验 · 15 例
+## 科学与实验 · 16 例
 
 | 作品 | 演示 | 看点与资料 |
 | --- | --- | --- |
+| <a name="case-voyager-vulkan"></a>**旅行者 1 号 · 两分钟星际之旅** · Aravind Srinivas / Perplexity | [作者影片](https://x.com/AravSrinivas/status/2135773775983702097) | 从 1977 年发射到星际空间。Astra 与 Opus 5.6 合写 C++ / Vulkan 光追渲染器，以程序化探测器、土星环粒子和 NASA 图像呈现旅程。 [反推提示词](prompts.md#prompt-voyager-vulkan) |
 | <a name="case-imago-mundi"></a>**Imago Mundi** · Denis Shiryaev | [![Imago Mundi · 点选古地图上的不同区域](../demos/imago-mundi.webp)](../demos/imago-mundi.mp4)<br>[在线体验](https://imago-mundi-atlas.denis-shiryaev.chatgpt.site/) | 点击巴比伦泥板上的符号，对照约 2600 年前的世界地图与现代释读。 [X 原帖](https://x.com/literallydenis/status/2136061724084388076) · [反推提示词](prompts.md#prompt-imago-mundi) |
 | <a name="case-orbit-to-atom"></a>**跨尺度宇宙探索** · Standard-Front9955 | [作者演示及工作流](https://www.reddit.com/r/codex/comments/1ypaf11/i_used_gpt63_astra_in_codex_persistent_mode_to/) | 从地球轨道缩到草叶、细胞和原子，再进入虚构宇宙。Astra 持续调试，Claude 协助审查。 [反推提示词](prompts.md#prompt-orbit-to-atom) |
 | <a name="case-aerolab-genx"></a>**AeroLab GEnx-1B** · AI超元域 | [![AeroLab GEnx-1B · 从完整机匣切到发动机剖面](../demos/aerolab-genx.webp)](../demos/aerolab-genx.mp4)<br>[项目入口](https://aerolab-genx-1b.jefrey.chatgpt.site/) | 从整机切换到剖面和爆炸图，配合标签查阅民航涡扇的部件资料。 [X 原帖](https://x.com/AISuperDomain/status/2131670142006251831) · [反推提示词](prompts.md#prompt-aerolab-genx) |

@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 31
+# Worlds & Landscapes · 33
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Hollywick · Christmas 1843](cases-community-2.md#case-hollywick)** | **[San Francisco World’s Fair 1915](cases-community-2.md#case-fair-1915)** |
+| :---: | :---: |
+| [![Hollywick · Christmas 1843 · Time-lapse through Hollywick’s snowy market](../demos/hollywick.webp)](../demos/hollywick.mp4)<br>Time-lapse through Hollywick’s snowy market | [![San Francisco World’s Fair 1915 · Travel back from the Palace of Fine Arts to the 1915 fair](../demos/fair-1915.webp)](../demos/fair-1915.mp4)<br>Travel back from the Palace of Fine Arts to the 1915 fair |
 
 | **[Shuiyue Garden](cases-community-2.md#case-shuiyue-garden)** | **[Parade of Spirits](cases-community-2.md#case-wanling-sky)** |
 | :---: | :---: |
