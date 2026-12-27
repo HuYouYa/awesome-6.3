@@ -2,11 +2,23 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 24
+# 交互与创作 · 30
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Material Studies 材质雕塑](cases-community-3.zh-CN.md#case-material-studies)** | **[Fibril Motion 丝状动效](cases-community-3.zh-CN.md#case-fibril-motion)** |
+| :---: | :---: |
+| [![Material Studies 材质雕塑 · 花瓣绕过玻璃圆环](../demos/material-studies.webp)](../demos/material-studies.mp4)<br>花瓣绕过玻璃圆环 | [![Fibril Motion 丝状动效 · 流动的细丝光环](../demos/fibril-motion.webp)](../demos/fibril-motion.mp4)<br>流动的细丝光环 |
+
+| **[互动池塘与默片补声](cases-community-3.zh-CN.md#case-living-pond-and-market-street)** | **[印度·追随太阳](cases-community-3.zh-CN.md#case-india-follow-the-sun)** |
+| :---: | :---: |
+| [![互动池塘与默片补声 · 水纹惊动锦鲤](../demos/living-pond-and-market-street.webp)](../demos/living-pond-and-market-street.mp4)<br>水纹惊动锦鲤 | [![印度·追随太阳 · 海岸在日光与暮色间切换](../demos/india-follow-the-sun.webp)](../demos/india-follow-the-sun.mp4)<br>海岸在日光与暮色间切换 |
+
+| **[月夜泳池](cases-community-3.zh-CN.md#case-night-pool)** | **[Meridian 机械怀表](cases-community-3.zh-CN.md#case-meridian-pocket-watch)** |
+| :---: | :---: |
+| [![月夜泳池 · 花瓣和涟漪打碎月光](../demos/night-pool.webp)](../demos/night-pool.mp4)<br>花瓣和涟漪打碎月光 | [![Meridian 机械怀表 · 环绕表盘查看机械结构](../demos/meridian-pocket-watch.webp)](../demos/meridian-pocket-watch.mp4)<br>环绕表盘查看机械结构 |
 
 | **[The Trading House · 代理决策练习](cases-community-2.zh-CN.md#case-trading-house)** | **[Explore My Universe · 文章星图](cases-community-2.zh-CN.md#case-wood-universe)** |
 | :---: | :---: |

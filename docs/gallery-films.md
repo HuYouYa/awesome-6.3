@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 13
+# Code & Short Films · 14
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Snowfall in Jinling](cases-community-3.md#case-snowfall-in-jinling)** |
+| :---: |
+| [![Snowfall in Jinling · A glowing carp lantern swims down the lane](../demos/snowfall-in-jinling.webp)](../demos/snowfall-in-jinling.mp4)<br>A glowing carp lantern swims down the lane |
 
 | **[Beneath the Surface](cases-community.md#case-beneath-surface)** | **[Childhood in India](cases-community.md#case-india-memory)** |
 | :---: | :---: |

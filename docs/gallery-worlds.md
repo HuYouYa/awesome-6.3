@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 33
+# Worlds & Landscapes · 36
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Walking Solothurn](cases-community-3.md#case-walking-solothurn)** | **[Matsue Suigosai](cases-community-3.md#case-matsue-suigosai)** |
+| :---: | :---: |
+| [![Walking Solothurn · A walk down Hauptgasse](../demos/walking-solothurn.webp)](../demos/walking-solothurn.mp4)<br>A walk down Hauptgasse | [![Matsue Suigosai · Fireworks reflected on Lake Shinji](../demos/matsue-suigosai.webp)](../demos/matsue-suigosai.mp4)<br>Fireworks reflected on Lake Shinji |
+
+| **[Borrowed Views](cases-community-3.md#case-borrowed-views)** |
+| :---: |
+| [![Borrowed Views · A garden view shifts behind a carved window](../demos/borrowed-views.webp)](../demos/borrowed-views.mp4)<br>A garden view shifts behind a carved window |
 
 | **[Hollywick · Christmas 1843](cases-community-2.md#case-hollywick)** | **[San Francisco World’s Fair 1915](cases-community-2.md#case-fair-1915)** |
 | :---: | :---: |

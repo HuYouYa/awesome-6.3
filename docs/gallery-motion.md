@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 38
+# Driving & Flight · 41
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Sunspool](cases-community-3.md#case-sunspool)** | **[Whale of the Aurora](cases-community-3.md#case-whale-of-the-aurora)** |
+| :---: | :---: |
+| [![Sunspool · A glider threads the island gates](../demos/sunspool.webp)](../demos/sunspool.mp4)<br>A glider threads the island gates | [![Whale of the Aurora · A whale glides through a constellation gate](../demos/whale-of-the-aurora.webp)](../demos/whale-of-the-aurora.mp4)<br>A whale glides through a constellation gate |
+
+| **[Dawn Balloon 3D](cases-community-3.md#case-dawn-balloon-3d)** |
+| :---: |
+| [![Dawn Balloon 3D · Rising over the valley towards the rings](../demos/dawn-balloon-3d.webp)](../demos/dawn-balloon-3d.mp4)<br>Rising over the valley towards the rings |
 
 | **[Whitefall · Snowmobile Freeride](cases-community-2.md#case-whitefall)** |
 | :---: |

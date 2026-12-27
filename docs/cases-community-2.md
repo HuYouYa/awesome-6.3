@@ -2,7 +2,7 @@
 
 **English** | [简体中文](cases-community-2.zh-CN.md)
 
-[Home](../README.md) · [Galleries](../README.md#gallery) · [Vol. 1 · 91](cases-community.md) · [Prompts](prompts.md#community-2)
+[Home](../README.md) · [Galleries](../README.md#gallery) · [Vol. 1 · 91](cases-community.md) · [Prompts](prompts.md#community-2) · [Community · Vol. 3 (189)](cases-community-3.md)
 
 [Worlds & Landscapes 15](#worlds) · [Driving & Flight 13](#motion) · [Games & Narrative 20](#games) · [Interactive & Creative 18](#interactive) · [Code & Short Films 18](#films) · [Science & Experiments 16](#science)
 
@@ -10,7 +10,7 @@ Collected by 小以 (Dot) on 25 December 2026. Open any of the 22 animated previ
 
 <a name="dec25-evening"></a>
 
-**18 new entries · Start here** · [San Francisco World’s Fair 1915](#case-fair-1915) · [Office Printer](#case-office-printer) · [Going Quiet / Fading Past](#case-going-quiet) · [Whitefall · Snowmobile Freeride](#case-whitefall)
+**Dec 25 evening · 18 additions** · [San Francisco World’s Fair 1915](#case-fair-1915) · [Office Printer](#case-office-printer) · [Going Quiet / Fading Past](#case-going-quiet) · [Whitefall · Snowmobile Freeride](#case-whitefall)
 
 <details>
 <summary>All 18 additions in this update</summary>

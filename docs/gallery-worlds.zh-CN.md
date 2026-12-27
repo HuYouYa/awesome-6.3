@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　城市与风景　·　[English](gallery-worlds.md) · **简体中文**
 
-# 城市与风景 · 33
+# 城市与风景 · 36
 
 **城市与风景** · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[索洛图恩老城漫游](cases-community-3.zh-CN.md#case-walking-solothurn)** | **[松江水郷祭](cases-community-3.zh-CN.md#case-matsue-suigosai)** |
+| :---: | :---: |
+| [![索洛图恩老城漫游 · 沿老城主街步行](../demos/walking-solothurn.webp)](../demos/walking-solothurn.mp4)<br>沿老城主街步行 | [![松江水郷祭 · 宍道湖上的烟花倒影](../demos/matsue-suigosai.webp)](../demos/matsue-suigosai.mp4)<br>宍道湖上的烟花倒影 |
+
+| **[借景·一窗八景](cases-community-3.zh-CN.md#case-borrowed-views)** |
+| :---: |
+| [![借景·一窗八景 · 透过海棠漏窗移步换景](../demos/borrowed-views.webp)](../demos/borrowed-views.mp4)<br>透过海棠漏窗移步换景 |
 
 | **[Hollywick · 1843 年圣诞村](cases-community-2.zh-CN.md#case-hollywick)** | **[1915 旧金山巴拿马太平洋万国博览会](cases-community-2.zh-CN.md#case-fair-1915)** |
 | :---: | :---: |

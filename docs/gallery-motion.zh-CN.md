@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　驾驶与飞行　·　[English](gallery-motion.md) · **简体中文**
 
-# 驾驶与飞行 · 38
+# 驾驶与飞行 · 41
 
 [城市与风景](gallery-worlds.zh-CN.md) · **驾驶与飞行** · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Sunspool 纸飞机穿环](cases-community-3.zh-CN.md#case-sunspool)** | **[极光鲸鱼](cases-community-3.zh-CN.md#case-whale-of-the-aurora)** |
+| :---: | :---: |
+| [![Sunspool 纸飞机穿环 · 纸飞机穿过海岛光环](../demos/sunspool.webp)](../demos/sunspool.mp4)<br>纸飞机穿过海岛光环 | [![极光鲸鱼 · 鲸鱼飞越星座光门](../demos/whale-of-the-aurora.webp)](../demos/whale-of-the-aurora.mp4)<br>鲸鱼飞越星座光门 |
+
+| **[清晨热气球](cases-community-3.zh-CN.md#case-dawn-balloon-3d)** |
+| :---: |
+| [![清晨热气球 · 乘热气球升起穿环](../demos/dawn-balloon-3d.webp)](../demos/dawn-balloon-3d.mp4)<br>乘热气球升起穿环 |
 
 | **[Whitefall · 雪地摩托](cases-community-2.zh-CN.md#case-whitefall)** |
 | :---: |

@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 19
+# 科学与实验 · 22
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[排球物理课堂](cases-community-3.zh-CN.md#case-physics-ball)** | **[Lookback 从光年看历史](cases-community-3.zh-CN.md#case-lookback)** |
+| :---: | :---: |
+| [![排球物理课堂 · 体育馆里的抛球与回击](../demos/physics-ball.webp)](../demos/physics-ball.mp4)<br>体育馆里的抛球与回击 | [![Lookback 从光年看历史 · 拉远地球，回看历史](../demos/lookback.webp)](../demos/lookback.mp4)<br>拉远地球，回看历史 |
+
+| **[VESPER 布料实验室](cases-community-3.zh-CN.md#case-vesper-cloth-lab)** |
+| :---: |
+| [![VESPER 布料实验室 · 风场和布料应变显示](../demos/vesper-cloth-lab.webp)](../demos/vesper-cloth-lab.mp4)<br>风场和布料应变显示 |
 
 | **[AeroLab GEnx-1B](cases-community-2.zh-CN.md#case-aerolab-genx)** | **[切尔诺贝利 3D 档案](cases-community-2.zh-CN.md#case-chornobyl-archive)** |
 | :---: | :---: |

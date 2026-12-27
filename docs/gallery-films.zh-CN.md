@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 13
+# 代码与短片 · 14
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[雪落金陵](cases-community-3.zh-CN.md#case-snowfall-in-jinling)** |
+| :---: |
+| [![雪落金陵 · 秦淮鱼灯游过雪巷](../demos/snowfall-in-jinling.webp)](../demos/snowfall-in-jinling.mp4)<br>秦淮鱼灯游过雪巷 |
 
 | **[Beneath the Surface](cases-community.zh-CN.md#case-beneath-surface)** | **[印度童年回忆](cases-community.zh-CN.md#case-india-memory)** |
 | :---: | :---: |

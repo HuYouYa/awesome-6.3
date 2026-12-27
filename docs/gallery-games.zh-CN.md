@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　游戏与叙事　·　[English](gallery-games.md) · **简体中文**
 
-# 游戏与叙事 · 39
+# 游戏与叙事 · 41
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · **游戏与叙事** · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Wickfall 空心钟楼](cases-community-3.zh-CN.md#case-wickfall-the-hollow-belfry)** | **[Fruit Blade 雨夜山路](cases-community-3.zh-CN.md#case-fruit-blade)** |
+| :---: | :---: |
+| [![Wickfall 空心钟楼 · 穿越钟楼平台](../demos/wickfall-the-hollow-belfry.webp)](../demos/wickfall-the-hollow-belfry.mp4)<br>穿越钟楼平台 | [![Fruit Blade 雨夜山路 · 雨夜山路上的水果目标](../demos/fruit-blade.webp)](../demos/fruit-blade.mp4)<br>雨夜山路上的水果目标 |
 
 | **[Whisker Bay](cases-community-2.zh-CN.md#case-whisker-bay)** | **[ECHO：记忆的回廊](cases-community-2.zh-CN.md#case-echo-corridor)** |
 | :---: | :---: |

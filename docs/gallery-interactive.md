@@ -2,11 +2,23 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 24
+# Interactive & Creative · 30
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Material Studies](cases-community-3.md#case-material-studies)** | **[Fibril Motion](cases-community-3.md#case-fibril-motion)** |
+| :---: | :---: |
+| [![Material Studies · Petals spiral through a glass loop](../demos/material-studies.webp)](../demos/material-studies.mp4)<br>Petals spiral through a glass loop | [![Fibril Motion · A moving ring of filaments](../demos/fibril-motion.webp)](../demos/fibril-motion.mp4)<br>A moving ring of filaments |
+
+| **[Living Pond and Market Street](cases-community-3.md#case-living-pond-and-market-street)** | **[India · Follow the Sun](cases-community-3.md#case-india-follow-the-sun)** |
+| :---: | :---: |
+| [![Living Pond and Market Street · Ripples part a school of koi](../demos/living-pond-and-market-street.webp)](../demos/living-pond-and-market-street.mp4)<br>Ripples part a school of koi | [![India · Follow the Sun · The shoreline shifts from day to dusk](../demos/india-follow-the-sun.webp)](../demos/india-follow-the-sun.mp4)<br>The shoreline shifts from day to dusk |
+
+| **[Night Pool](cases-community-3.md#case-night-pool)** | **[Meridian Pocket Watch](cases-community-3.md#case-meridian-pocket-watch)** |
+| :---: | :---: |
+| [![Night Pool · Petals and ripples break the moonlight](../demos/night-pool.webp)](../demos/night-pool.mp4)<br>Petals and ripples break the moonlight | [![Meridian Pocket Watch · Orbit the dial and inspect the mechanism](../demos/meridian-pocket-watch.webp)](../demos/meridian-pocket-watch.mp4)<br>Orbit the dial and inspect the mechanism |
 
 | **[The Trading House](cases-community-2.md#case-trading-house)** | **[Explore My Universe](cases-community-2.md#case-wood-universe)** |
 | :---: | :---: |

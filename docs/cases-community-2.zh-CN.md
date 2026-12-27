@@ -2,7 +2,7 @@
 
 [English](cases-community-2.md) | **简体中文**
 
-[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [提示词索引](prompts.md#community-2)
+[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [提示词索引](prompts.md#community-2) · [社区案例 · 第三辑 (189)](cases-community-3.zh-CN.md)
 
 [城市与风景 15](#worlds) · [驾驶与飞行 13](#motion) · [游戏与叙事 20](#games) · [交互与创作 18](#interactive) · [代码与短片 18](#films) · [科学与实验 16](#science)
 
@@ -10,7 +10,7 @@
 
 <a name="dec25-evening"></a>
 
-**本次新增 18 例，推荐从这里开始** · [1915 旧金山巴拿马太平洋万国博览会](#case-fair-1915) · [Office Printer · 办公室打印机](#case-office-printer) · [Going Quiet / Fading Past · 声音展览](#case-going-quiet) · [Whitefall · 雪地摩托](#case-whitefall)
+**12 月 25 日晚更新 18 例** · [1915 旧金山巴拿马太平洋万国博览会](#case-fair-1915) · [Office Printer · 办公室打印机](#case-office-printer) · [Going Quiet / Fading Past · 声音展览](#case-going-quiet) · [Whitefall · 雪地摩托](#case-whitefall)
 
 <details>
 <summary>查看本轮全部 18 例</summary>

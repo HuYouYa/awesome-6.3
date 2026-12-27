@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 19
+# Science & Experiments · 22
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Physics Ball](cases-community-3.md#case-physics-ball)** | **[Lookback](cases-community-3.md#case-lookback)** |
+| :---: | :---: |
+| [![Physics Ball · A toss and return in the gym](../demos/physics-ball.webp)](../demos/physics-ball.mp4)<br>A toss and return in the gym | [![Lookback · Scroll away from Earth to move back in time](../demos/lookback.webp)](../demos/lookback.mp4)<br>Scroll away from Earth to move back in time |
+
+| **[VESPER Cloth Lab](cases-community-3.md#case-vesper-cloth-lab)** |
+| :---: |
+| [![VESPER Cloth Lab · Wind and strain overlays on the garment](../demos/vesper-cloth-lab.webp)](../demos/vesper-cloth-lab.mp4)<br>Wind and strain overlays on the garment |
 
 | **[AeroLab GEnx-1B](cases-community-2.md#case-aerolab-genx)** | **[Chornobyl Spatial Archive](cases-community-2.md#case-chornobyl-archive)** |
 | :---: | :---: |

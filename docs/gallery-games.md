@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 39
+# Games & Narrative · 41
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Wickfall · The Hollow Belfry](cases-community-3.md#case-wickfall-the-hollow-belfry)** | **[Fruit Blade](cases-community-3.md#case-fruit-blade)** |
+| :---: | :---: |
+| [![Wickfall · The Hollow Belfry · A run through the bell tower](../demos/wickfall-the-hollow-belfry.webp)](../demos/wickfall-the-hollow-belfry.mp4)<br>A run through the bell tower | [![Fruit Blade · Fruit appears on the rainy mountain road](../demos/fruit-blade.webp)](../demos/fruit-blade.mp4)<br>Fruit appears on the rainy mountain road |
 
 | **[Whisker Bay](cases-community-2.md#case-whisker-bay)** | **[ECHO](cases-community-2.md#case-echo-corridor)** |
 | :---: | :---: |
