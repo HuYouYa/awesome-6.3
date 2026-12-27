@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 30
+# 交互与创作 · 33
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[ATELIER Runway 实时布料秀](cases-community-4.zh-CN.md#case-atelier-runway)** | **[Nightglass 实时特效编辑器](cases-community-4.zh-CN.md#case-nightglass-afterstrike)** |
+| :---: | :---: |
+| [![ATELIER Runway 实时布料秀 · 第二版秀场的粒子换装](../demos/atelier-runway.webp)](../demos/atelier-runway.mp4)<br>第二版秀场的粒子换装 | [![Nightglass 实时特效编辑器 · Crownfall 落地，火花沿地面散开](../demos/nightglass-afterstrike.webp)](../demos/nightglass-afterstrike.mp4)<br>Crownfall 落地，火花沿地面散开 |
+
+| **[Nightglass 角色与动作播放器](cases-community-4.zh-CN.md#case-nightglass-kestrel)** |
+| :---: |
+| [![Nightglass 角色与动作播放器 · 守卫挥动重剑](../demos/nightglass-kestrel.webp)](../demos/nightglass-kestrel.mp4)<br>守卫挥动重剑 |
 
 | **[Material Studies 材质雕塑](cases-community-3.zh-CN.md#case-material-studies)** | **[Fibril Motion 丝状动效](cases-community-3.zh-CN.md#case-fibril-motion)** |
 | :---: | :---: |

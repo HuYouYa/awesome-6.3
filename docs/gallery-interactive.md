@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 30
+# Interactive & Creative · 33
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[ATELIER Runway](cases-community-4.md#case-atelier-runway)** | **[Nightglass · Afterstrike](cases-community-4.md#case-nightglass-afterstrike)** |
+| :---: | :---: |
+| [![ATELIER Runway · A dress dissolves into particles on the V2 runway](../demos/atelier-runway.webp)](../demos/atelier-runway.mp4)<br>A dress dissolves into particles on the V2 runway | [![Nightglass · Afterstrike · Crownfall sends sparks across the floor](../demos/nightglass-afterstrike.webp)](../demos/nightglass-afterstrike.mp4)<br>Crownfall sends sparks across the floor |
+
+| **[Nightglass · Kestrel](cases-community-4.md#case-nightglass-kestrel)** |
+| :---: |
+| [![Nightglass · Kestrel · The Warden swings a greatsword](../demos/nightglass-kestrel.webp)](../demos/nightglass-kestrel.mp4)<br>The Warden swings a greatsword |
 
 | **[Material Studies](cases-community-3.md#case-material-studies)** | **[Fibril Motion](cases-community-3.md#case-fibril-motion)** |
 | :---: | :---: |

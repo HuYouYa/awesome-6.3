@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 41
+# Driving & Flight · 43
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Monsoon Rescue](cases-community-4.md#case-monsoon-rescue)** | **[Night Apex Racing](cases-community-4.md#case-night-apex)** |
+| :---: | :---: |
+| [![Monsoon Rescue · A helicopter approaches the falls](../demos/monsoon-rescue.webp)](../demos/monsoon-rescue.mp4)<br>A helicopter approaches the falls | [![Night Apex Racing · Switch to the cockpit on a rain-soaked bridge](../demos/night-apex.webp)](../demos/night-apex.mp4)<br>Switch to the cockpit on a rain-soaked bridge |
 
 | **[Sunspool](cases-community-3.md#case-sunspool)** | **[Whale of the Aurora](cases-community-3.md#case-whale-of-the-aurora)** |
 | :---: | :---: |

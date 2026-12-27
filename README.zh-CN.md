@@ -6,16 +6,16 @@
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b><br><a href="#gallery">画廊</a> · <a href="#casebooks">索引</a> · <a href="#play">试玩</a> · <a href="#community-picks">社区</a> · <a href="docs/prompts.md">提示词</a> · <a href="#case-notes">拆解</a></p>
 
-<p align="center"><a href="docs/cases-community-3.zh-CN.md"><b>12 月 26 日更新 · 社区第三辑 189 例</b></a> · 500 条案例，184 个动态演示</p>
+<p align="center"><a href="docs/cases-community-4.zh-CN.md"><b>12 月 27 日更新 · 社区第四辑 123 例</b></a> · 623 条案例，191 个动态演示</p>
 
 <a name="gallery"></a>
 
-## 分类画廊 · 184 个动态演示
+## 分类画廊 · 191 个动态演示
 
 <table>
 <tr>
 <th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 36</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 41</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 43</a></th>
 <th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 41</a></th>
 </tr>
 <tr>
@@ -24,9 +24,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.zh-CN.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · 切换五种职业查看造型与技能"></a><br><a href="docs/cases-featured.zh-CN.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 30</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 14</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 22</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 33</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 15</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 23</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.zh-CN.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre 一平方米 · 拨动晾衣绳下的草叶"></a><br><a href="docs/cases-community.zh-CN.md#case-square-metre">一平方米</a></td>
@@ -43,6 +43,7 @@
 | --- | :---: | --- |
 | **[精选案例](docs/cases-featured.zh-CN.md)** | 37 | [日月潭](docs/cases-featured.zh-CN.md#case-sun-moon-lake) · [Starglade](docs/cases-featured.zh-CN.md#case-starglade) · [Open Grand](docs/cases-featured.zh-CN.md#case-open-grand) |
 | **[扩展合集](docs/cases-collection.zh-CN.md)** | 52 | [Le Pli](docs/cases-collection.zh-CN.md#case-le-pli) · [Swingverse](docs/cases-collection.zh-CN.md#case-swingverse) · [Pelagia](docs/cases-collection.zh-CN.md#case-pelagia) |
+| **[社区案例 · 第四辑](docs/cases-community-4.zh-CN.md)** | 123 | [无限之门](docs/cases-community-4.zh-CN.md#case-beyond-infinity) · [Monsoon Rescue 喜马拉雅救援](docs/cases-community-4.zh-CN.md#case-monsoon-rescue) · [OPTIC FORMA 01 相机光路](docs/cases-community-4.zh-CN.md#case-optic-forma) |
 | **[社区案例 · 第三辑](docs/cases-community-3.zh-CN.md)** | 189 | [雪落金陵](docs/cases-community-3.zh-CN.md#case-snowfall-in-jinling) · [Sunspool 纸飞机穿环](docs/cases-community-3.zh-CN.md#case-sunspool) · [借景·一窗八景](docs/cases-community-3.zh-CN.md#case-borrowed-views) |
 | **[社区案例 · 第二辑](docs/cases-community-2.zh-CN.md)** | 100 | [《水月间·姑苏园林》](docs/cases-community-2.zh-CN.md#case-shuiyue-garden) · [Whisker Bay](docs/cases-community-2.zh-CN.md#case-whisker-bay) · [AeroLab GEnx-1B](docs/cases-community-2.zh-CN.md#case-aerolab-genx) |
 | **[社区案例 · 第一辑](docs/cases-community.zh-CN.md)** | 91 | [Northern Run](docs/cases-community.zh-CN.md#case-northern-run) · [Git Cathedral](docs/cases-community.zh-CN.md#case-git-cathedral) · [ASTERIA 程序化宇宙](docs/cases-community.zh-CN.md#case-asteria-space) |
@@ -65,6 +66,12 @@
 推荐上手试玩：[Le Pli（按 F 折叠街道）](https://reivorien.github.io/le-pli/) · [Pelagia（按 M 开启声音交互）](https://pelagia.caseyjhand.com/)
 
 [查看全部 52 个案例及视频](docs/cases-collection.zh-CN.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
+
+#### [社区案例 · 第四辑 (123)](docs/cases-community-4.zh-CN.md)
+
+[城市与风景 15](docs/cases-community-4.zh-CN.md#worlds) · [驾驶与飞行 13](docs/cases-community-4.zh-CN.md#motion) · [游戏与叙事 21](docs/cases-community-4.zh-CN.md#games) · [交互与创作 21](docs/cases-community-4.zh-CN.md#interactive) · [代码与短片 27](docs/cases-community-4.zh-CN.md#films) · [科学与实验 26](docs/cases-community-4.zh-CN.md#science)
+
+[雾岛灯塔](docs/cases-community-4.zh-CN.md#case-mist-island-lighthouse) · [柏林墙历史照片拼接](docs/cases-community-4.zh-CN.md#case-berlin-wall) · [Stormglass 烬冠与龙骑](docs/cases-community-4.zh-CN.md#case-stormglass) · [Living Origami 程序化折纸展](docs/cases-community-4.zh-CN.md#case-living-origami)
 
 #### [社区案例 · 第三辑 (189)](docs/cases-community-3.zh-CN.md)
 

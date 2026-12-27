@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 22
+# Science & Experiments · 23
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[OPTIC FORMA 01](cases-community-4.md#case-optic-forma)** |
+| :---: |
+| [![OPTIC FORMA 01 · From a lens cross-section to a change of focus](../demos/optic-forma.webp)](../demos/optic-forma.mp4)<br>From a lens cross-section to a change of focus |
 
 | **[Physics Ball](cases-community-3.md#case-physics-ball)** | **[Lookback](cases-community-3.md#case-lookback)** |
 | :---: | :---: |

@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 22
+# 科学与实验 · 23
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[OPTIC FORMA 01 相机光路](cases-community-4.zh-CN.md#case-optic-forma)** |
+| :---: |
+| [![OPTIC FORMA 01 相机光路 · 拆开镜头，调整花朵焦点](../demos/optic-forma.webp)](../demos/optic-forma.mp4)<br>拆开镜头，调整花朵焦点 |
 
 | **[排球物理课堂](cases-community-3.zh-CN.md#case-physics-ball)** | **[Lookback 从光年看历史](cases-community-3.zh-CN.md#case-lookback)** |
 | :---: | :---: |

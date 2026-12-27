@@ -6,16 +6,16 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a><br><a href="#gallery">Galleries</a> · <a href="#casebooks">Casebooks</a> · <a href="#play">Play online</a> · <a href="#community-picks">Community picks</a> · <a href="docs/prompts.md">Prompts</a> · <a href="#case-notes">Deep dives</a></p>
 
-<p align="center"><a href="docs/cases-community-3.md"><b>Dec 26 · Community Vol. 3 · 189 projects</b></a> · 500 projects and 184 animated previews</p>
+<p align="center"><a href="docs/cases-community-4.md"><b>Dec 27 · Community Vol. 4 · 123 projects</b></a> · 623 projects and 191 animated previews</p>
 
 <a name="gallery"></a>
 
-## Galleries · 184 animated previews
+## Galleries · 191 animated previews
 
 <table>
 <tr>
 <th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.md">Worlds & Landscapes · 36</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 41</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 43</a></th>
 <th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.md">Games & Narrative · 41</a></th>
 </tr>
 <tr>
@@ -24,9 +24,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · Compare five classes and their abilities"></a><br><a href="docs/cases-featured.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 30</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 14</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 22</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 33</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 15</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 23</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre · Brush through grass under a clothesline"></a><br><a href="docs/cases-community.md#case-square-metre">One Square Metre</a></td>
@@ -43,6 +43,7 @@
 | --- | :---: | --- |
 | **[Featured](docs/cases-featured.md)** | 37 | [Sun Moon Lake](docs/cases-featured.md#case-sun-moon-lake) · [Starglade](docs/cases-featured.md#case-starglade) · [Open Grand](docs/cases-featured.md#case-open-grand) |
 | **[Extended](docs/cases-collection.md)** | 52 | [Le Pli](docs/cases-collection.md#case-le-pli) · [Swingverse](docs/cases-collection.md#case-swingverse) · [Pelagia](docs/cases-collection.md#case-pelagia) |
+| **[Community · Vol. 4](docs/cases-community-4.md)** | 123 | [Beyond Infinity](docs/cases-community-4.md#case-beyond-infinity) · [Monsoon Rescue](docs/cases-community-4.md#case-monsoon-rescue) · [OPTIC FORMA 01](docs/cases-community-4.md#case-optic-forma) |
 | **[Community · Vol. 3](docs/cases-community-3.md)** | 189 | [Snowfall in Jinling](docs/cases-community-3.md#case-snowfall-in-jinling) · [Sunspool](docs/cases-community-3.md#case-sunspool) · [Borrowed Views](docs/cases-community-3.md#case-borrowed-views) |
 | **[Community · Vol. 2](docs/cases-community-2.md)** | 100 | [Shuiyue Garden](docs/cases-community-2.md#case-shuiyue-garden) · [Whisker Bay](docs/cases-community-2.md#case-whisker-bay) · [AeroLab GEnx-1B](docs/cases-community-2.md#case-aerolab-genx) |
 | **[Community · Vol. 1](docs/cases-community.md)** | 91 | [Northern Run](docs/cases-community.md#case-northern-run) · [Git Cathedral](docs/cases-community.md#case-git-cathedral) · [ASTERIA](docs/cases-community.md#case-asteria-space) |
@@ -65,6 +66,12 @@
 Jump right in: [Le Pli (press F to fold Paris)](https://reivorien.github.io/le-pli/) · [Pelagia (press M for spatial audio)](https://pelagia.caseyjhand.com/)
 
 [Browse All 52 Cases & Videos](docs/cases-collection.md) · [Koenji Station 100-Year Time-Shift Demo](demos/koenji.mp4) · [Afterlight Stained-Glass Pool Breakdown](#afterlight)
+
+#### [Community · Vol. 4 (123)](docs/cases-community-4.md)
+
+[Worlds & Landscapes 15](docs/cases-community-4.md#worlds) · [Driving & Flight 13](docs/cases-community-4.md#motion) · [Games & Narrative 21](docs/cases-community-4.md#games) · [Interactive & Creative 21](docs/cases-community-4.md#interactive) · [Code & Short Films 27](docs/cases-community-4.md#films) · [Science & Experiments 26](docs/cases-community-4.md#science)
+
+[Mist Island Lighthouse](docs/cases-community-4.md#case-mist-island-lighthouse) · [Berlin Wall](docs/cases-community-4.md#case-berlin-wall) · [Stormglass · The Ember Crown](docs/cases-community-4.md#case-stormglass) · [Living Origami](docs/cases-community-4.md#case-living-origami)
 
 #### [Community · Vol. 3 (189)](docs/cases-community-3.md)
 
