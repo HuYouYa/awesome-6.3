@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 36
+# Worlds & Landscapes · 39
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Gyeongbokgung in 1889](cases-community-5.md#case-gyeongbokgung-1889)** | **[NYC Overworld](cases-community-5.md#case-nyc-overworld)** |
+| :---: | :---: |
+| [![Gyeongbokgung in 1889 · From the palace courtyard to the throne](../demos/gyeongbokgung-1889.webp)](../demos/gyeongbokgung-1889.mp4)<br>From the palace courtyard to the throne | [![NYC Overworld · A crowded sidewalk and a drive through Times Square](../demos/nyc-overworld.webp)](../demos/nyc-overworld.mp4)<br>A crowded sidewalk and a drive through Times Square |
+
+| **[When the Maples Burn](cases-community-5.md#case-when-the-maples-burn)** |
+| :---: |
+| [![When the Maples Burn · Through maple leaves to the pond and bridge](../demos/when-the-maples-burn.webp)](../demos/when-the-maples-burn.mp4)<br>Through maple leaves to the pond and bridge |
 
 | **[Walking Solothurn](cases-community-3.md#case-walking-solothurn)** | **[Matsue Suigosai](cases-community-3.md#case-matsue-suigosai)** |
 | :---: | :---: |

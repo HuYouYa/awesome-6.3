@@ -2,7 +2,7 @@
 
 # GPT‑6.3 Astra · 提示词索引
 
-[中文首页](../README.zh-CN.md) · [English home](../README.md) · [首页作品](#home) · [扩展合集](#extended) · [精选案例](#featured) · [社区一](#community) · [社区二](#community-2) · [社区三](#community-3) · [社区四](#community-4) · [深度拆解](#breakdowns)
+[中文首页](../README.zh-CN.md) · [English home](../README.md) · [首页作品](#home) · [扩展合集](#extended) · [精选案例](#featured) · [社区一](#community) · [社区二](#community-2) · [社区三](#community-3) · [社区四](#community-4) · [社区五](#community-5) · [深度拆解](#breakdowns)
 
 **作者提示词**收录作者原文或节选，并附来源。涉及多轮整理、事后改写或仅用于素材的提示词，会单独注明。**反推提示词**根据作品说明或画面编写，未用原模型逐条复现，不能据此认定作者实际输入。
 
@@ -8129,6 +8129,1330 @@ F 键离车自由飞行，再按一次平滑回到原来的车窗座位。
 ~~~
 
 [查看案例](cases-community-4.zh-CN.md#case-humanos) · [English](cases-community-4.md#case-humanos) · [本辑目录](#community-4)
+
+<a name="community-5"></a>
+
+## 小以社区案例 · 第五辑 · 110
+
+[中文案例](cases-community-5.zh-CN.md) · [English casebook](cases-community-5.md)
+
+[城市与风景 14](#v5-worlds) · [驾驶与飞行 11](#v5-motion) · [游戏与叙事 20](#v5-games) · [交互与创作 15](#v5-interactive) · [代码与短片 39](#v5-films) · [科学与实验 11](#v5-science)
+
+72 项附作者资料，其中 29 项附原文节选。译文、改编要求和事后整理的复现指南均已标注。其余 38 项为仓库根据作品编写的反推提示词，未逐条运行。
+
+<a name="v5-worlds"></a>
+
+## 城市与风景 · Worlds & Landscapes
+
+<a name="prompt-no-air-hadley-rille"></a>
+
+### NO AIR 月球哈德利月溪探险 · Atakan Karsli / Max7
+
+**作者资料 · 作者从土耳其语译成英语的精简任务与实机对照**
+
+[查看原文 ↗](https://github.com/max7dev/no-air-workflow)
+
+[查看案例](cases-community-5.zh-CN.md#case-no-air-hadley-rille) · [English](cases-community-5.md#case-no-air-hadley-rille) · [本辑目录](#community-5)
+
+<a name="prompt-pipeline-paused"></a>
+
+### Pipeline, Paused 凝固的海浪 · Dmitrii Piatiletov
+
+**作者资料 · 团队借助 Claude 编写并交给 Astra 的逐轮提示词**
+
+> Somebody who opens this on a phone should have stopped a wave within five seconds, without reading anything.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2798)
+
+[查看案例](cases-community-5.zh-CN.md#case-pipeline-paused) · [English](cases-community-5.md#case-pipeline-paused) · [本辑目录](#community-5)
+
+<a name="prompt-bohai-campus"></a>
+
+### 河北农业大学渤海校区漫游 · Felix
+
+**反推提示词**
+
+~~~text
+根据校区平面图和实景照片做一个网页漫游，先沿校门到教学楼的路线搭出道路、绿地和楼群。
+支持切换俯视图与步行视角，用地标校对转弯时看到的建筑顺序。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-bohai-campus) · [English](cases-community-5.md#case-bohai-campus) · [本辑目录](#community-5)
+
+<a name="prompt-egret-pier-071"></a>
+
+### Egret Pier 071 海滨电车小镇 · Kai / Meshy
+
+**作者资料 · Meshy 团队的场景搭建与道具制作复盘**
+
+[查看原文 ↗](https://www.meshy.ai/tutorials/build-a-walkable-3d-town-with-gpt-6-3-astra-and-meshy)
+
+[查看案例](cases-community-5.zh-CN.md#case-egret-pier-071) · [English](cases-community-5.md#case-egret-pier-071) · [本辑目录](#community-5)
+
+<a name="prompt-nakagin-capsule-tower"></a>
+
+### 中银胶囊塔内外漫游 · Colin Charles
+
+**反推提示词**
+
+~~~text
+根据历史照片在 Blender 中搭建中银胶囊塔，把核心筒和预制舱体拆成可重复使用的模块。
+让镜头从街对面靠近一扇圆窗，再进入室内观察家具与窗的位置，缺乏资料的部分标明推测依据。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-nakagin-capsule-tower) · [English](cases-community-5.md#case-nakagin-capsule-tower) · [本辑目录](#community-5)
+
+<a name="prompt-pudu-jail"></a>
+
+### 吉隆坡半山芭监狱复原 · Colin Charles
+
+**作者资料 · 作者重建半山芭监狱的提示词存档**
+
+[查看原文 ↗](https://agentplugins.pro/ai-videos/gpt-6-3-astra/pudu-jail-kuala-lumpur/)
+
+[查看案例](cases-community-5.zh-CN.md#case-pudu-jail) · [English](cases-community-5.md#case-pudu-jail) · [本辑目录](#community-5)
+
+<a name="prompt-seaside-tram-station"></a>
+
+### 日本海滨电车站 · rewind
+
+**作者资料 · 作者以实景照片分层搭建站台、车辆与驾驶室的工作流程**
+
+[查看原文 ↗](https://x.com/rewind02/status/2136123222269587797)
+
+[查看案例](cases-community-5.zh-CN.md#case-seaside-tram-station) · [English](cases-community-5.md#case-seaside-tram-station) · [本辑目录](#community-5)
+
+<a name="prompt-native-cpp-rainy-city"></a>
+
+### Windows 原生 C++ 雨夜漫游 · Hajime Tsui
+
+**作者资料 · 作者发布的单句日文指令**
+
+> C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！
+
+[查看原文 ↗](https://x.com/hajimetwi3/status/2131909211382763812)
+
+[查看案例](cases-community-5.zh-CN.md#case-native-cpp-rainy-city) · [English](cases-community-5.md#case-native-cpp-rainy-city) · [本辑目录](#community-5)
+
+<a name="prompt-gyeongbokgung-1889"></a>
+
+### 1889 年的景福宫 · RYAN H. with AIB
+
+**作者资料 · 作者事后编写的三步复现指南，非原始记录**
+
+> Stage a red gate, a tiled hall and a pine ridge at depths of 8, 30 and 130 units.
+
+[查看原文 ↗](https://wonderworks.aib.vote/make/gyeongbokgung.html#prompts)
+
+[查看案例](cases-community-5.zh-CN.md#case-gyeongbokgung-1889) · [English](cases-community-5.md#case-gyeongbokgung-1889) · [本辑目录](#community-5)
+
+<a name="prompt-nyc-overworld"></a>
+
+### NYC Overworld · 曼哈顿漫游 · volkopat2
+
+**作者资料 · 作者对地图数据、模型分工和碰撞修正的记录**
+
+[查看原文 ↗](https://volkopat.me/vibe/nyc-overworld)
+
+[查看案例](cases-community-5.zh-CN.md#case-nyc-overworld) · [English](cases-community-5.md#case-nyc-overworld) · [本辑目录](#community-5)
+
+<a name="prompt-when-the-maples-burn"></a>
+
+### When the Maples Burn · 枫红塔影 · RYAN H. with AIB
+
+**作者资料 · 作者事后编写的水面反射复现指南，非原始记录**
+
+> Mirror the camera across the water plane into a half-resolution WebGLRenderTarget.
+
+[查看原文 ↗](https://wonderworks.aib.vote/make/golden-temple.html#prompts)
+
+[查看案例](cases-community-5.zh-CN.md#case-when-the-maples-burn) · [English](cases-community-5.md#case-when-the-maples-burn) · [本辑目录](#community-5)
+
+<a name="prompt-before-the-snow"></a>
+
+### 雪落之前 · Blender 场景升级 · Joanna
+
+**反推提示词**
+
+~~~text
+在现有 Three.js 庭院里选三处视角作基准，用 Blender 补建二层回廊、弧窗和窗内陈设。
+让雪前的冷天光和室内暖光同时映在浅水里，导回网页后用原机位核对空间层次与反射位置。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-before-the-snow) · [English](cases-community-5.md#case-before-the-snow) · [本辑目录](#community-5)
+
+<a name="prompt-rainy-station-payphone"></a>
+
+### 雨夜站台与公用电话 · Semichenko
+
+**作者资料 · 雨夜站台的首轮与最终提示词效果对照**
+
+[查看原文 ↗](https://x.com/semichenkko/status/2136988146738880984)
+
+[查看案例](cases-community-5.zh-CN.md#case-rainy-station-payphone) · [English](cases-community-5.md#case-rainy-station-payphone) · [本辑目录](#community-5)
+
+<a name="prompt-tuileries-palace"></a>
+
+### 巴黎杜乐丽宫漫游 · Adrien Grusse
+
+**作者资料 · 作者说明的杜乐丽宫复原任务与史料类型**
+
+[查看原文 ↗](https://x.com/AdrienLeKingo/status/2137274820945666395)
+
+[查看案例](cases-community-5.zh-CN.md#case-tuileries-palace) · [English](cases-community-5.md#case-tuileries-palace) · [本辑目录](#community-5)
+
+<a name="v5-motion"></a>
+
+## 驾驶与飞行 · Driving & Flight
+
+<a name="prompt-scrapjaw"></a>
+
+### Scrapjaw 单文件太空飞行游戏 · Vib3Coded
+
+**反推提示词**
+
+~~~text
+只用原生 JavaScript、WebGL 2 和 GLSL 写一款能在单个 HTML 中运行的太空飞行游戏。
+低分辨率离屏渲染后用最近邻放大，让玩家驾驶回收船从旋转的残骸间穿过，收集零件并返回母舰。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-scrapjaw) · [English](cases-community-5.md#case-scrapjaw) · [本辑目录](#community-5)
+
+<a name="prompt-iron-maw-winter"></a>
+
+### IRON MAW 雪地赛车冬季更新 · Vib3Coded
+
+**反推提示词**
+
+~~~text
+给现有 Three.js 和 Rapier 赛车项目加一个冬季赛道，车轮压过松雪后留下有深度的车辙，冰面在多次重压后开裂。
+让暴风雪逐步降低能见度，分别测试冰面制动距离、雪地转弯和原有晴天赛道。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-iron-maw-winter) · [English](cases-community-5.md#case-iron-maw-winter) · [本辑目录](#community-5)
+
+<a name="prompt-hill-raisers-sf"></a>
+
+### Hill Raisers · 旧金山越野摩托 · Miles Pember
+
+**作者资料 · 作者对既有城市场景与新增摩托玩法的分工说明**
+
+[查看原文 ↗](https://news.ycombinator.com/item?id=51067716)
+
+[查看案例](cases-community-5.zh-CN.md#case-hill-raisers-sf) · [English](cases-community-5.md#case-hill-raisers-sf) · [本辑目录](#community-5)
+
+<a name="prompt-codex-starshift"></a>
+
+### Codex Starshift · 额度当燃料 · 高梨洋平
+
+**作者资料 · 作者根据试玩反馈调整飞行范围与加速感的过程**
+
+[查看原文 ↗](https://note.com/takanashi_ai/n/n1206d2763fef?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-codex-starshift) · [English](cases-community-5.md#case-codex-starshift) · [本辑目录](#community-5)
+
+<a name="prompt-apex-formula-aomi"></a>
+
+### APEX FORMULA · 青海大奖赛 · 因果で読む世界
+
+**作者资料 · 作者的升级步骤、自动测试及机位遮挡检查**
+
+[查看原文 ↗](https://note.com/causal_chain_com/n/n8ca09c26e3bd?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-apex-formula-aomi) · [English](cases-community-5.md#case-apex-formula-aomi) · [本辑目录](#community-5)
+
+<a name="prompt-ue5-hill-climb"></a>
+
+### UE5 写实爬坡竞速 · Da7em
+
+**反推提示词**
+
+~~~text
+在虚幻引擎 5 中设计一条原创山地试车道，安排碎石坡、缓冲洼地和连续起伏的坡顶。
+让油门、制动和悬架共同影响车身俯仰，试跑时显示轮胎接地状态，并让翻车后的车辆能回到最近检查点。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-ue5-hill-climb) · [English](cases-community-5.md#case-ue5-hill-climb) · [本辑目录](#community-5)
+
+<a name="prompt-moonlit-harbor"></a>
+
+### 月灯りの港 · 夜港行船 · 谷一徳 / Kazu
+
+**作者资料 · 免费部分的浮标碰撞与镜头构图复盘，完整指令需付费**
+
+[查看原文 ↗](https://note.com/kazu_t/n/n4a4e37334cd9)
+
+[查看案例](cases-community-5.zh-CN.md#case-moonlit-harbor) · [English](cases-community-5.md#case-moonlit-harbor) · [本辑目录](#community-5)
+
+<a name="prompt-mud-rush"></a>
+
+### Mud Rush 雨中林道越野 · aman @arxneo14
+
+**反推提示词**
+
+~~~text
+做一段能在浏览器驾驶的第一人称林地摩托赛道。
+压过泥坑时让泥点沿车轮方向溅上护目镜，允许玩家单手撕掉一层保护膜恢复视野。
+越过坡顶后，用悬挂压缩和回弹表现落地冲击。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-mud-rush) · [English](cases-community-5.md#case-mud-rush) · [本辑目录](#community-5)
+
+<a name="prompt-after-rain-meridian-run"></a>
+
+### After Rain · Meridian Run 倒回弯前再开一次 · Taahir Bhamjee
+
+**作者资料 · 作者整理并校订的竞赛开发提示词，后半部分为工程摘要**
+
+> Build this version for the competition to the highest level possible. It's to showcase Astra 6.3.
+
+[查看原文 ↗](https://github.com/ntvrli-app/after-rain-meridian/blob/main/PROMPT.md)
+
+[查看案例](cases-community-5.zh-CN.md#case-after-rain-meridian-run) · [English](cases-community-5.md#case-after-rain-meridian-run) · [本辑目录](#community-5)
+
+<a name="prompt-sketch-gp"></a>
+
+### Sketch GP 把手绘车开上赛道 · Maaarcuuuus
+
+**反推提示词**
+
+~~~text
+做一间手绘赛车车库，让玩家画出车身侧面并拖动车轮确定轴距。
+将轮廓挤出成三维车身，用轮轴与底盘位置计算离地间隙，再送上赛道。
+固定物理步长并插值绘制车身，检查触屏设备转弯时是否平滑。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-sketch-gp) · [English](cases-community-5.md#case-sketch-gp) · [本辑目录](#community-5)
+
+<a name="prompt-proxima-pilot"></a>
+
+### Proxima Pilot 开放世界飞行冒险 · Mental_Luck_6227
+
+**反推提示词**
+
+~~~text
+为原创开放世界飞行游戏做一个可玩的序章。
+让新手飞行员从海边基地起飞，穿越峡湾完成第一份护航合约，用报酬升级引擎。
+交付任务后保留自由飞行和可重复领取的委托。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-proxima-pilot) · [English](cases-community-5.md#case-proxima-pilot) · [本辑目录](#community-5)
+
+<a name="v5-games"></a>
+
+## 游戏与叙事 · Games & Narrative
+
+<a name="prompt-midnight-meow-jiufen"></a>
+
+### Midnight Meow 九份小橘的深夜快递 · Hung-Wei Hsu
+
+**作者资料 · 作者校准九份街景的繁体中文指令与迭代记录**
+
+> 你把九份的實景照片跟你做的同角度畫面放在一起比較看看，找出差距
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2807)
+
+[查看案例](cases-community-5.zh-CN.md#case-midnight-meow-jiufen) · [English](cases-community-5.md#case-midnight-meow-jiufen) · [本辑目录](#community-5)
+
+<a name="prompt-yiming-echoes"></a>
+
+### 《一鸣千年》双音编钟记忆游戏 · Shawn Siao
+
+**作者资料 · 作者公开的编钟造型、声场与关卡制作指令**
+
+> 游戏是黄昏湖上悬挂四口 3D 青铜编钟，听音复奏记忆游戏。
+
+[查看原文 ↗](https://github.com/ShawnSiao/yiming-echoes/blob/main/PROMPTS.md)
+
+[查看案例](cases-community-5.zh-CN.md#case-yiming-echoes) · [English](cases-community-5.md#case-yiming-echoes) · [本辑目录](#community-5)
+
+<a name="prompt-last-lantern-storybook"></a>
+
+### The Last Lantern 可走入的立体绘本 · Buildwahab
+
+**反推提示词**
+
+~~~text
+做一本讲山谷送灯人的立体绘本，翻到夜行一页时，纸桥、树和木屋从书脊两侧依次立起。
+点击桥头的灯，让镜头降到纸面跟着人物过桥，读完这一段再退回书页。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-last-lantern-storybook) · [English](cases-community-5.md#case-last-lantern-storybook) · [本辑目录](#community-5)
+
+<a name="prompt-aerocontrol"></a>
+
+### AeroControl 机场运营模拟器 · Buildwahab
+
+**反推提示词**
+
+~~~text
+做一个俯视三维机场经营游戏，给每个到港航班分配登机口，并调度行李车、加油车和旅客登机。
+让同一辆服务车一次只能服务一架飞机，点开晚点航班能看见它在等哪道工序。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-aerocontrol) · [English](cases-community-5.md#case-aerocontrol) · [本辑目录](#community-5)
+
+<a name="prompt-lend-me-the-wind"></a>
+
+### Lend Me the Wind 收集与传递风 · Efraín Carreón Ortiz
+
+**作者资料 · 作者整理的西班牙语设计要求英译节选与事后编写的试玩练习（引文取自练习）**
+
+> Change one cue. Keep the dialogue intact. Run a keyboard attempt and a two-finger attempt.
+
+[查看原文 ↗](https://github.com/Transgenia/lend-me-the-wind-open/blob/main/docs/prompts/README.md)
+
+[查看案例](cases-community-5.zh-CN.md#case-lend-me-the-wind) · [English](cases-community-5.md#case-lend-me-the-wind) · [本辑目录](#community-5)
+
+<a name="prompt-tyrants-eye"></a>
+
+### 暴君之眼 · 第二人称决斗 · 相宁 @xiangning0
+
+**反推提示词**
+
+~~~text
+做一场第二人称决斗，把镜头固定在守门巨人的眼睛上，让玩家控制巨人面前的骑士。
+巨人抬手攻击前要有清晰的预备动作，镜头随头部转动但始终能看见骑士，方便玩家判断闪避方向。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-tyrants-eye) · [English](cases-community-5.md#case-tyrants-eye) · [本辑目录](#community-5)
+
+<a name="prompt-fluxmolt"></a>
+
+### FLUXMOLT 离线物理解谜 · Bit Easier
+
+**反推提示词**
+
+~~~text
+用 Kotlin 和 Jetpack Compose 做一款离线拼车解谜游戏，让 Planck.js 模拟车轮和关节。
+设计一道小车抵达悬崖前必须靠传感器刹车的关卡，允许玩家暂停、改装、重跑，并把零件和接线保存成可分享的蓝图。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-fluxmolt) · [English](cases-community-5.md#case-fluxmolt) · [本辑目录](#community-5)
+
+<a name="prompt-steel-crawlers"></a>
+
+### STEEL CRAWLERS 单文件机甲战斗 · Vib3Coded
+
+**反推提示词**
+
+~~~text
+用 Three.js 和 GLSL 在一个 HTML 文件里做机甲对战原型，先让轻型侦察机与重装机的转向、加速和后坐力明显不同。
+给掩体设置可见的破损阶段，打穿墙面后同步更新碰撞和敌方视线，再扩展地图与模式。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-steel-crawlers) · [English](cases-community-5.md#case-steel-crawlers) · [本辑目录](#community-5)
+
+<a name="prompt-chill-fieldwork"></a>
+
+### Chill Fieldwork · 1581 年的自然笔记 · 葦沢かもめ
+
+**作者资料 · 作者给出的原型开发及建模指令（页面英译）**
+
+> Please summarize the plan into a project proposal and proceed with the development of the prototype.
+
+[查看原文 ↗](https://note.com/ashizawakamome/n/n1461fa1d0ed7?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-chill-fieldwork) · [English](cases-community-5.md#case-chill-fieldwork) · [本辑目录](#community-5)
+
+<a name="prompt-rts-online"></a>
+
+### RTS Online · 多人即时战略 · nickandbro
+
+**作者资料 · 作者在讨论中说明的并行开发与测试过程**
+
+[查看原文 ↗](https://news.ycombinator.com/item?id=50890645)
+
+[查看案例](cases-community-5.zh-CN.md#case-rts-online) · [English](cases-community-5.md#case-rts-online) · [本辑目录](#community-5)
+
+<a name="prompt-mina-voice-companion"></a>
+
+### Mina · 听懂语音的沙盒伙伴 · 葦沢かもめ
+
+**作者资料 · 语音对话、任务识别与分块加载的技术复盘**
+
+[查看原文 ↗](https://note.com/ashizawakamome/n/n302d5ebb35b5?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-mina-voice-companion) · [English](cases-community-5.md#case-mina-voice-companion) · [本辑目录](#community-5)
+
+<a name="prompt-astra-fighter"></a>
+
+### Astra Fighter · 跨代格斗游戏对照 · すたぁ
+
+**作者资料 · 作者列出的任务要点、环境变化与两代实现对照**
+
+[查看原文 ↗](https://note.com/starmirage/n/n7065018f5b3f?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-astra-fighter) · [English](cases-community-5.md#case-astra-fighter) · [本辑目录](#community-5)
+
+<a name="prompt-temiro-beat"></a>
+
+### TEMIRO BEAT · 自动生成音游谱面 · Hakushi
+
+**作者资料 · 作者从分轨、生成谱面到实机演示的十步流程**
+
+[查看原文 ↗](https://note.com/fantasista_labo/n/ne1a72751c8e2)
+
+[查看案例](cases-community-5.zh-CN.md#case-temiro-beat) · [English](cases-community-5.md#case-temiro-beat) · [本辑目录](#community-5)
+
+<a name="prompt-saisei-kinshi"></a>
+
+### 《再生禁止》203 号房与夕凪隧道 · HokkoriTechLab
+
+**反推提示词**
+
+~~~text
+用 Three.js 做两段第一人称悬疑游戏，一段调查空房里的录音，另一段沿雨夜隧道寻找异常回声。
+让玩家决定是否回看取证画面，引向不同结局。
+支持触屏操作，并提供关闭闪烁和降低画质的选项。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-saisei-kinshi) · [English](cases-community-5.md#case-saisei-kinshi) · [本辑目录](#community-5)
+
+<a name="prompt-space-to-begin"></a>
+
+### SPACE TO BEGIN 从光点养成宇宙 · NOTTO GAMES
+
+**作者资料 · 开发者口述构思、原型制作与数值调整记录**
+
+[查看原文 ↗](https://note.com/nottogames/n/ne2bac167ceaa)
+
+[查看案例](cases-community-5.zh-CN.md#case-space-to-begin) · [English](cases-community-5.md#case-space-to-begin) · [本辑目录](#community-5)
+
+<a name="prompt-the-gleaners"></a>
+
+### 《拾穗者》麦田小游戏 · ニスィーベ
+
+**反推提示词**
+
+~~~text
+把秋收后的麦田做成一幅可以游玩的乡村风景。
+让玩家拖动再松开手指，控制拾穗人的移动方向与距离，弯腰时捡起够得着的麦穗。
+用篮子里逐渐堆满的麦穗显示进度。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-the-gleaners) · [English](cases-community-5.md#case-the-gleaners) · [本辑目录](#community-5)
+
+<a name="prompt-potato-epic-extraction"></a>
+
+### 《土豆史诗》搜打撤模式 · 土豆味小哲
+
+**反推提示词**
+
+~~~text
+给一款原创像素射击游戏加上限时搜集和撤离模式。
+在地图上放置物资箱与两个开放时间不同的出口，玩家要在继续搜寻和带着战利品撤退之间取舍。
+结算页分开列出已带回和遗失的物品。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-potato-epic-extraction) · [English](cases-community-5.md#case-potato-epic-extraction) · [本辑目录](#community-5)
+
+<a name="prompt-unity-stone-giant"></a>
+
+### Unity 奇幻 RPG 岩石巨人战 · psilocine
+
+**反推提示词**
+
+~~~text
+在 Unity 里做一场旅人与岩石巨人的山谷遭遇战。
+让巨人抬臂时露出肩部裂隙，玩家可从落石间闪避并抓住短暂的反击机会。
+用调试视图检查拳头落点、伤害范围和镜头遮挡。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-unity-stone-giant) · [English](cases-community-5.md#case-unity-stone-giant) · [本辑目录](#community-5)
+
+<a name="prompt-type-one-mmorpg"></a>
+
+### Type One 多人在线角色扮演游戏 · Bernie Oliveira
+
+**作者资料 · 开发者关于共享设计文档、按任务拆分会话和联机测试的说明**
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2833)
+
+[查看案例](cases-community-5.zh-CN.md#case-type-one-mmorpg) · [English](cases-community-5.md#case-type-one-mmorpg) · [本辑目录](#community-5)
+
+<a name="prompt-harbor-single-file-tps"></a>
+
+### 单文件 HTML 港区第三人称射击 · TA0.
+
+**反推提示词**
+
+~~~text
+根据所附原创设定图制作一名可操控的港区巡逻员，在集装箱之间布置移动靶。
+为急停、侧移和转身调整身体重心，让马尾稍晚于头部摆动。
+将场景、角色和第三人称操作打包成单个可离线运行的 HTML 文件。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-harbor-single-file-tps) · [English](cases-community-5.md#case-harbor-single-file-tps) · [本辑目录](#community-5)
+
+<a name="v5-interactive"></a>
+
+## 交互与创作 · Interactive & Creative
+
+<a name="prompt-image-model-blind-test"></a>
+
+### 图像模型盲评工具 · 角落里的AI世界
+
+**反推提示词**
+
+~~~text
+把同一提示词生成的几张图片随机并排展示，隐藏文件名和模型信息，让评审放大同一位置比较细节。
+提交选择后揭晓模型，按题目统计胜负和平票，支持导出匿名记录。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-image-model-blind-test) · [English](cases-community-5.md#case-image-model-blind-test) · [本辑目录](#community-5)
+
+<a name="prompt-hua-chang-zai"></a>
+
+### 话常在 · 长者语音助手 · 木风 lin39c
+
+**作者资料 · 作者保留的早期需求、技术调研与实施计划**
+
+[查看原文 ↗](https://github.com/lin39c5bb/HuaChangZai)
+
+[查看案例](cases-community-5.zh-CN.md#case-hua-chang-zai) · [English](cases-community-5.md#case-hua-chang-zai) · [本辑目录](#community-5)
+
+<a name="prompt-inkworks-one"></a>
+
+### Inkworks One 旋转机械臂绘图 · Buildwahab
+
+**反推提示词**
+
+~~~text
+在网页画布上记录手写轨迹，按弧长重采样，再用多根旋转连杆逼近这条曲线。
+把原线条留成浅灰色，显示末端笔尖实际画出的线，让用户调节连杆数量比较误差。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-inkworks-one) · [English](cases-community-5.md#case-inkworks-one) · [本辑目录](#community-5)
+
+<a name="prompt-quarter-turn"></a>
+
+### Quarter Turn 双视角文字雕塑 · @uhbnjii
+
+**作者资料 · 作者的场景简报与交给混元的几何求解指令节选**
+
+> No scaling, mesh morph or swapping at the reveal.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2754)
+
+[查看案例](cases-community-5.zh-CN.md#case-quarter-turn) · [English](cases-community-5.md#case-quarter-turn) · [本辑目录](#community-5)
+
+<a name="prompt-espgotchi"></a>
+
+### ESPgotchi 掌上电子宠物 · Raunaq Bose
+
+**作者资料 · 作者的设备测试反馈原文与多模型分工记录**
+
+> i think keep it simple. one swipe down should be curling down to sleep straight away.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2819)
+
+[查看案例](cases-community-5.zh-CN.md#case-espgotchi) · [English](cases-community-5.md#case-espgotchi) · [本辑目录](#community-5)
+
+<a name="prompt-umeda-underground"></a>
+
+### 梅田地下街三维导航 · スミヒロ（sumihiro）
+
+**作者资料 · 地下街建模依据、地标定位方法和地图局限**
+
+[查看原文 ↗](https://note.com/sumihiro/n/n9e54e61d77cc?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-umeda-underground) · [English](cases-community-5.md#case-umeda-underground) · [本辑目录](#community-5)
+
+<a name="prompt-the-star-weaver"></a>
+
+### THE STAR WEAVER · 星粒鲸鱼 · DAISAKA
+
+**作者资料 · 作者给 Astra 的开放式任务（页面英译）**
+
+> Hello, GPT-6.3 Astra! I want to see your true potential.
+
+[查看原文 ↗](https://note.com/daisaka9791/n/na0bb8a561c92?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-the-star-weaver) · [English](cases-community-5.md#case-the-star-weaver) · [本辑目录](#community-5)
+
+<a name="prompt-langcore-ink-landing"></a>
+
+### LangCore · 水墨企业首页 · 株式会社LangCore
+
+**作者资料 · 企业首页改版的起始要求与交互设计说明**
+
+[查看原文 ↗](https://note.com/langcore/n/nd42ecb6a14e8?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-langcore-ink-landing) · [English](cases-community-5.md#case-langcore-ink-landing) · [本辑目录](#community-5)
+
+<a name="prompt-textile-folding-guide"></a>
+
+### 日本板缔扎染折布教程 · AI KIKYU
+
+**作者资料 · 作者交给 Astra 的首轮视频审阅指令**
+
+> この動画を見てレビューをお願いします。そして修正案を提案してください。
+
+[查看原文 ↗](https://note.com/kimutaka_ai/n/n980edcf92d73?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-textile-folding-guide) · [English](cases-community-5.md#case-textile-folding-guide) · [本辑目录](#community-5)
+
+<a name="prompt-scroll-site-line-game"></a>
+
+### 滚动三维网页与 LINE 积分游戏 · Ren Tonozuka、田中啓之
+
+**作者资料 · 直播主讲人整理的滚动网页与 LINE 游戏技术说明**
+
+[查看原文 ↗](https://ai-kidou.jp/live-20261214-astra-3d-homepage/)
+
+[查看案例](cases-community-5.zh-CN.md#case-scroll-site-line-game) · [English](cases-community-5.md#case-scroll-site-line-game) · [本辑目录](#community-5)
+
+<a name="prompt-fressa-study-and-shrine"></a>
+
+### Fressa 的书房与六灯神社 · Goshawk
+
+**作者资料 · 作者选定首个书房方案后发出的日文指令，方案内容见原文上段**
+
+> じゃあフレッサに任せよう。1でやってみて。
+
+[查看原文 ↗](https://note.com/goshawk_aiagents/n/n3cef3e8e46ba)
+
+[查看案例](cases-community-5.zh-CN.md#case-fressa-study-and-shrine) · [English](cases-community-5.md#case-fressa-study-and-shrine) · [本辑目录](#community-5)
+
+<a name="prompt-novapen-avatar"></a>
+
+### 用 C++ 把四面图做成三维角色 · Novapen
+
+**作者资料 · 作者附原创立绘后给出的日文建模指令**
+
+> 添付した画像をもとに、C++で3Dアバターを制作してください
+
+[查看原文 ↗](https://note.com/novapen_create/n/n68c3b3a47619)
+
+[查看案例](cases-community-5.zh-CN.md#case-novapen-avatar) · [English](cases-community-5.md#case-novapen-avatar) · [本辑目录](#community-5)
+
+<a name="prompt-orbit-mac-control"></a>
+
+### Orbit 在 iOS 上管理多台 Mac · via MaHdI YP
+
+**反推提示词**
+
+~~~text
+为我自己的几台 Mac 设计一个 iOS 连接管理原型。
+用模拟数据展示设备名称、在线状态和上次连接时间，点开一台设备即可查看连接详情。
+分别检查浅色与深色主题下的断线提示和重试操作。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-orbit-mac-control) · [English](cases-community-5.md#case-orbit-mac-control) · [本辑目录](#community-5)
+
+<a name="prompt-card-binder-catalog"></a>
+
+### 从收藏册视频生成宝可梦卡片图鉴 · David Pawlan
+
+**作者资料 · 作者说明的收藏册视频输入、图鉴任务和识别统计**
+
+[查看原文 ↗](https://x.com/DavidPawlan/status/2136898746789347818)
+
+[查看案例](cases-community-5.zh-CN.md#case-card-binder-catalog) · [English](cases-community-5.md#case-card-binder-catalog) · [本辑目录](#community-5)
+
+<a name="prompt-ai-toolkit-eight-tests"></a>
+
+### AI 工具集的八项创作实测 · AI小集
+
+**作者资料 · 作者实测《木中雷》的微缩动画提示词节选**
+
+> 一截被雷劈开的树干里，藏着一场正在发生的干雷暴。
+
+[查看原文 ↗](https://kldh.com/gpt-6-3-astra-review/)
+
+[查看案例](cases-community-5.zh-CN.md#case-ai-toolkit-eight-tests) · [English](cases-community-5.md#case-ai-toolkit-eight-tests) · [本辑目录](#community-5)
+
+<a name="v5-films"></a>
+
+## 代码与短片 · Code & Short Films
+
+<a name="prompt-one-line-rain"></a>
+
+### 《一句话的雨夜》36 份代码作品盲测 · 小开 ALSKai
+
+**作者资料 · 作者公布的雨夜普通版画面描述与完整题面**
+
+> 雨夜的街道，雨一直在下，路灯和沿街店铺的光倒映在积水里。
+
+[查看原文 ↗](https://github.com/Albert-Lsk/one-line-rain)
+
+[查看案例](cases-community-5.zh-CN.md#case-one-line-rain) · [English](cases-community-5.md#case-one-line-rain) · [本辑目录](#community-5)
+
+<a name="prompt-threejs-fifty-second-films"></a>
+
+### 50 秒 Three.js 影片同题集 · satsuki-c6s
+
+**作者资料 · 作者的四组日文提示词、生成耗时与追加指令记录**
+
+[查看原文 ↗](https://github.com/satsuki-c6s/ai-3d-films)
+
+[查看案例](cases-community-5.zh-CN.md#case-threejs-fifty-second-films) · [English](cases-community-5.md#case-threejs-fifty-second-films) · [本辑目录](#community-5)
+
+<a name="prompt-arc-of-chengdu"></a>
+
+### 《一弧成都》38 镜头城市短片 · 宋子松 Pino
+
+**作者资料 · 作者对静态图、代码特效与转场制作的说明**
+
+[查看原文 ↗](https://x.com/songzisong0103/status/2132076782119764185)
+
+[查看案例](cases-community-5.zh-CN.md#case-arc-of-chengdu) · [English](cases-community-5.md#case-arc-of-chengdu) · [本辑目录](#community-5)
+
+<a name="prompt-jinjiang-in-a-minute"></a>
+
+### 《锦江一瞬》一分钟看成都百年 · 宋子松 Pino
+
+**反推提示词**
+
+~~~text
+在 Blender 里以锦江一处河湾为固定视点，用一分钟表现百年间的成都。
+按年代替换河岸建筑、桥梁和交通工具，用航船掠过镜头衔接时代，保留同一段河道作为参照。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-jinjiang-in-a-minute) · [English](cases-community-5.md#case-jinjiang-in-a-minute) · [本辑目录](#community-5)
+
+<a name="prompt-drag-and-dragon"></a>
+
+### Drag & Dragon 可随时接管的电影 · Rez
+
+**作者资料 · 作者公开的浏览器电影与交互设计指令**
+
+> The dragon follows your cursor, lunges toward it and shatters the glass separating its world from yours.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2811)
+
+[查看案例](cases-community-5.zh-CN.md#case-drag-and-dragon) · [English](cases-community-5.md#case-drag-and-dragon) · [本辑目录](#community-5)
+
+<a name="prompt-she-wants-pudding"></a>
+
+### She Wants Pudding 纸上角色与桌上布丁 · cb_storyteller
+
+**作者资料 · 作者从日语翻译并略作删节的首轮指令及后续修改记录**
+
+> Anything on the paper is a pencil drawing. Anything off the paper is real.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2753)
+
+[查看案例](cases-community-5.zh-CN.md#case-she-wants-pudding) · [English](cases-community-5.md#case-she-wants-pudding) · [本辑目录](#community-5)
+
+<a name="prompt-ieibu-trailer"></a>
+
+### 《遺影部》有限动画预告 · AIスタジオワンルーム
+
+**反推提示词**
+
+~~~text
+给一部讲校园摄影社的原创漫画做一支有限动画预告。
+把教室、人物和相机拆成前后景，只在快门按下、眼神变化和相纸显影时增加关键帧。
+用留白和停顿交代照片里的疑点。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-ieibu-trailer) · [English](cases-community-5.md#case-ieibu-trailer) · [本辑目录](#community-5)
+
+<a name="prompt-tuyo-launch"></a>
+
+### Tuyo 股票应用发布动效 · Owi
+
+**作者资料 · 作者关于视觉风格、节奏和预览渲染的制作复盘**
+
+[查看原文 ↗](https://x.com/owisixseven/status/2133903412328542355)
+
+[查看案例](cases-community-5.zh-CN.md#case-tuyo-launch) · [English](cases-community-5.md#case-tuyo-launch) · [本辑目录](#community-5)
+
+<a name="prompt-sounds-of-china"></a>
+
+### 声动中国 · AlunTalk
+
+**反推提示词**
+
+~~~text
+用檐下水滴、戏台开幕和演员亮相串起一支原创短片，先排出滴水、脚步和锣鼓的声音节奏。
+让下一幕的声音提前半拍进来，最后从戏台切回屋檐，留几秒雨声收尾。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-sounds-of-china) · [English](cases-community-5.md#case-sounds-of-china) · [本辑目录](#community-5)
+
+<a name="prompt-red-thread-folktale"></a>
+
+### 红线 · 中式志怪短片 · 爱神北海
+
+**反推提示词**
+
+~~~text
+写一个原创志怪故事，让一根红线在不同人手里留下矛盾的线索。
+把十二分钟的剧本拆成镜头，逐条注明场景、动作、红线的位置和进出画方向，再按悬念揭晓的顺序剪辑生成的片段。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-red-thread-folktale) · [English](cases-community-5.md#case-red-thread-folktale) · [本辑目录](#community-5)
+
+<a name="prompt-mug-rush"></a>
+
+### MUG RUSH · 七组参考变成游戏预告 · OMEe
+
+**作者资料 · 七组建模实验的输入、成果与失败分析**
+
+[查看原文 ↗](https://note.com/omee/n/n92b3b9cb1894?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-mug-rush) · [English](cases-community-5.md#case-mug-rush) · [本辑目录](#community-5)
+
+<a name="prompt-myu-kun-vrm"></a>
+
+### Myu-kun · 从一张立绘到 VRM 动画 · 八雲
+
+**作者资料 · 作者从 v1 到 v40 的网格优化、绑定与运镜记录**
+
+[查看原文 ↗](https://note.com/yakumo808/n/n9060d4597498?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-myu-kun-vrm) · [English](cases-community-5.md#case-myu-kun-vrm) · [本辑目录](#community-5)
+
+<a name="prompt-on-a-rainy-night"></a>
+
+### On a Rainy Night · 雨夜打字猫 · オクシロ
+
+**作者资料 · 作者记录的渲染方案选择、局部返工与网页压缩过程**
+
+[查看原文 ↗](https://note.com/okushiro/n/n6e9722eac64c?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-on-a-rainy-night) · [English](cases-community-5.md#case-on-a-rainy-night) · [本辑目录](#community-5)
+
+<a name="prompt-nuri-nuri-guru-guru"></a>
+
+### Nuri-Nuri Guru-Guru · 线稿变动画 · 秋吉雅史
+
+**作者资料 · 线稿拆分、动作迭代和音画同步评审记录**
+
+[查看原文 ↗](https://note.com/akiyoshisanbass/n/nc68bf409cc7c?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-nuri-nuri-guru-guru) · [English](cases-community-5.md#case-nuri-nuri-guru-guru) · [本辑目录](#community-5)
+
+<a name="prompt-fuyao-episode-three"></a>
+
+### 扶摇直上 · 第三集 · 橙Cc
+
+**反推提示词**
+
+~~~text
+为原创东方玄幻系列写一段第三集预告，从一枚坠入山谷的铜铃引出云海之上的浮岛。
+以逆风而上的镜头串起三处场景，让铜铃在最后一幕重新响起，留出片名出现的时间。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-fuyao-episode-three) · [English](cases-community-5.md#case-fuyao-episode-three) · [本辑目录](#community-5)
+
+<a name="prompt-saki-vector-animation"></a>
+
+### Saki · 矢量角色动画 · CreativeEdge CL+
+
+**作者资料 · 角色与背景数据、参数化动画及后期分工**
+
+[查看原文 ↗](https://note.com/creative_edge/n/nf535b6b0c80d?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-saki-vector-animation) · [English](cases-community-5.md#case-saki-vector-animation) · [本辑目录](#community-5)
+
+<a name="prompt-jukugonia-opening"></a>
+
+### 《死闘ジュクゴニア》小说动画片头 · しゅげんじゃ
+
+**作者资料 · 作者提供自作小说后的片头制作提问**
+
+> これの OP風動画つくれる？
+
+[查看原文 ↗](https://note.com/shugenja/n/n86757e5ed40a?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-jukugonia-opening) · [English](cases-community-5.md#case-jukugonia-opening) · [本辑目录](#community-5)
+
+<a name="prompt-himalayan-ridge-pov"></a>
+
+### 喜马拉雅山脊 · 第一人称登山 · Semichenko
+
+**作者资料 · 作者七阶段提示词的第三方存档**
+
+> animate a tired climber: one step per second, each boot landing in an existing footprint.
+
+[查看原文 ↗](https://www.evalcases.com/cases/himalayan-expedition-astra-blender)
+
+[查看案例](cases-community-5.zh-CN.md#case-himalayan-ridge-pov) · [English](cases-community-5.md#case-himalayan-ridge-pov) · [本辑目录](#community-5)
+
+<a name="prompt-train-across-the-stars"></a>
+
+### 星を渡る列車 · 从湖面到星空 · ai_omoshiro
+
+**作者资料 · 作者对全景图、程序化渲染与音效合成的制作说明**
+
+[查看原文 ↗](https://note.com/rich_emu5871/n/n58c92d4e61d0)
+
+[查看案例](cases-community-5.zh-CN.md#case-train-across-the-stars) · [English](cases-community-5.md#case-train-across-the-stars) · [本辑目录](#community-5)
+
+<a name="prompt-flying-car-one-take"></a>
+
+### 飞车追逐 · 十五秒长镜头 · 0xDipper
+
+**作者资料 · 作者的通用 Blender 镜头模板与试渲流程，非本片专用指令**
+
+[查看原文 ↗](https://github.com/DipperPol/3D-Studio-Astra-6.3)
+
+[查看案例](cases-community-5.zh-CN.md#case-flying-car-one-take) · [English](cases-community-5.md#case-flying-car-one-take) · [本辑目录](#community-5)
+
+<a name="prompt-previous-era-chronicle"></a>
+
+### 《崩坏3》前文明战记 · 同人视频 · 你哥二垂
+
+**反推提示词**
+
+~~~text
+为一段原创科幻文明史设计战局推演短片，把关键决策、撤退路线与前线变化排到同一条时间轴。
+用原创地图和阵营标记解释每次转折，切到个人视角时保留日期与地点，让观众能跟上战局。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-previous-era-chronicle) · [English](cases-community-5.md#case-previous-era-chronicle) · [本辑目录](#community-5)
+
+<a name="prompt-tanuki-family-shorts"></a>
+
+### たぬき家 · 四部原创动画 · たぬき / リノ
+
+**作者资料 · 四部动画与角色建模、服装和镜头设计的制作记录**
+
+[查看原文 ↗](https://note.com/jolly_stork6812/n/nfa1a3b165509)
+
+[查看案例](cases-community-5.zh-CN.md#case-tanuki-family-shorts) · [English](cases-community-5.md#case-tanuki-family-shorts) · [本辑目录](#community-5)
+
+<a name="prompt-creation-in-seven-days"></a>
+
+### 七日创世 · Jeremy
+
+**作者资料 · 作者概述的七日创世任务与制作耗时**
+
+[查看原文 ↗](https://x.com/Jeremybtc/status/2137253236428144711)
+
+[查看案例](cases-community-5.zh-CN.md#case-creation-in-seven-days) · [English](cases-community-5.md#case-creation-in-seven-days) · [本辑目录](#community-5)
+
+<a name="prompt-whitevale"></a>
+
+### Whitevale 脚步之间的四个世界 · 0xDipper
+
+**作者资料 · 作者提供的 Whitevale 分层显影追加指令，附逐帧时序**
+
+> Show frame 50 in clay, wireframe, base colour and final light.
+
+[查看原文 ↗](https://github.com/DipperPol/3D-Studio-Astra-6.3#how-i-used-it-in-whitevale)
+
+[查看案例](cases-community-5.zh-CN.md#case-whitevale) · [English](cases-community-5.md#case-whitevale) · [本辑目录](#community-5)
+
+<a name="prompt-the-last-domino"></a>
+
+### The Last Domino 从桌面到城市 · Artturi Jalli
+
+**作者资料 · 作者给出灰模视频后用于生成写实镜头的指令**
+
+> Make the real video with Seedance 2.6. Follow the blockout exactly, and use the image as the first frame.
+
+[查看原文 ↗](https://www.codingem.com/gpt-6-3-astra-c-prompts/)
+
+[查看案例](cases-community-5.zh-CN.md#case-the-last-domino) · [English](cases-community-5.md#case-the-last-domino) · [本辑目录](#community-5)
+
+<a name="prompt-space-rescue"></a>
+
+### Space Rescue 冰晶中的救援 · 0xDipper
+
+**作者资料 · 作者列出的撞击粒子、冰晶与角色模型规模**
+
+[查看原文 ↗](https://x.com/Dipper_pol/status/2137317275988308254)
+
+[查看案例](cases-community-5.zh-CN.md#case-space-rescue) · [English](cases-community-5.md#case-space-rescue) · [本辑目录](#community-5)
+
+<a name="prompt-toys-on-night-watch"></a>
+
+### 两只玩具的守夜行动 · 0xDipper
+
+**作者资料 · 作者披露的镜头拆分、生成次数和重制用量**
+
+[查看原文 ↗](https://x.com/Dipper_pol/status/2136888226787045785)
+
+[查看案例](cases-community-5.zh-CN.md#case-toys-on-night-watch) · [English](cases-community-5.md#case-toys-on-night-watch) · [本辑目录](#community-5)
+
+<a name="prompt-nebulatic-formula"></a>
+
+### Nebulatic Formula 逐根脱落的线缆 · kanachi
+
+**作者资料 · 飞行器线缆逐根脱落的制作复盘与着色器片段**
+
+[查看原文 ↗](https://note.com/kanach/n/na199526bc352)
+
+[查看案例](cases-community-5.zh-CN.md#case-nebulatic-formula) · [English](cases-community-5.md#case-nebulatic-formula) · [本辑目录](#community-5)
+
+<a name="prompt-millennium-dream"></a>
+
+### 《千禧幻梦》带着 AI 回到 2004 年 · Blackdg
+
+**反推提示词**
+
+~~~text
+写一集穿越短片，让带着未来 AI 的年轻人回到 2004 年的小城网吧。
+通过拨号声、旧显示器和按键手机交代年代，安排一次因网络条件受限而失败的尝试。
+结尾让同伴发现一条日期异常的消息。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-millennium-dream) · [English](cases-community-5.md#case-millennium-dream) · [本辑目录](#community-5)
+
+<a name="prompt-snowball-fan-animation"></a>
+
+### 《电锯人》同人动画 · 打雪仗 · NAMIsk
+
+**反推提示词**
+
+~~~text
+设计一场发生在山村雪地里的原创双人动画，让两个滑雪邮差边送信边打雪仗。
+以不同颜色的围巾和邮包区分两人，用远景交代路线，再用近景捕捉雪球擦过帽檐的反应。
+剪辑时保持抛物线和视线方向连续。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-snowball-fan-animation) · [English](cases-community-5.md#case-snowball-fan-animation) · [本辑目录](#community-5)
+
+<a name="prompt-github-miniatures"></a>
+
+### 21 个 GitHub 仓库的微缩世界 · 0xDipper
+
+**作者资料 · 作者披露的 Three.js 动画工具与花瓶变岛屿的转场时间**
+
+[查看原文 ↗](https://x.com/Dipper_pol/status/2134804200811057416)
+
+[查看案例](cases-community-5.zh-CN.md#case-github-miniatures) · [English](cases-community-5.md#case-github-miniatures) · [本辑目录](#community-5)
+
+<a name="prompt-flight-130"></a>
+
+### Flight 130 从一张飞船图到六个镜头 · 0xDipper
+
+**作者资料 · 作者为 Astra 编写的 ADA MODE 自主制作指令开头**
+
+> Operate as an autonomous production team with a single objective.
+
+[查看原文 ↗](https://x.com/Dipper_pol/status/2135073010310578646)
+
+[查看案例](cases-community-5.zh-CN.md#case-flight-130) · [English](cases-community-5.md#case-flight-130) · [本辑目录](#community-5)
+
+<a name="prompt-christmas-war"></a>
+
+### Christmas War 圣诞对决系列 · PixxiAi
+
+**反推提示词**
+
+~~~text
+策划四集原创冬日奇幻动画，让守钟人在午夜前逐一找回被风雪卷走的四根钟针。
+每集设计一位新对手，沿用同一张城镇地图和服装设定。
+用上一集遗留的物件引出下一场对决。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-christmas-war) · [English](cases-community-5.md#case-christmas-war) · [本辑目录](#community-5)
+
+<a name="prompt-python-duel-animation"></a>
+
+### 两场对决共用一套 Python 动画脚本 · Greg Colun
+
+**反推提示词**
+
+~~~text
+给两名原创竞技选手设计一段十秒钟的攻防动作，逐镜标出重心转移、足部接触和镜头距离。
+按关键姿态绘制角色，用 Python 编排每秒 24 帧的画面。
+把人物和动作时刻表做成可替换的输入，再测试一组新动作。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-python-duel-animation) · [English](cases-community-5.md#case-python-duel-animation) · [本辑目录](#community-5)
+
+<a name="prompt-curves-of-maoming"></a>
+
+### 《茂名的弧度》 · 企鹅AI指南
+
+**反推提示词**
+
+~~~text
+从我提供的茂名素材里找出海岸线、桥拱和街市摊位中的弧形。
+用相似的轮廓衔接三个地点，逐步从海上远景切到街头近景。
+导出短片时附一份镜头清单，注明实拍与生成素材的来源。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-curves-of-maoming) · [English](cases-community-5.md#case-curves-of-maoming) · [本辑目录](#community-5)
+
+<a name="prompt-octopus-513-attempts"></a>
+
+### 一只章鱼，513 次尝试 · Takuya Jodai
+
+**作者资料 · 作者给出的 Blender 制作约束、尝试次数与成片时长**
+
+[查看原文 ↗](https://x.com/takuyajodai/status/2136417420533477563)
+
+[查看案例](cases-community-5.zh-CN.md#case-octopus-513-attempts) · [English](cases-community-5.md#case-octopus-513-attempts) · [本辑目录](#community-5)
+
+<a name="prompt-selfie-rooftop-duel"></a>
+
+### 从自拍到屋顶对决 · Artturi Jalli
+
+**作者资料 · 作者交给 Astra 的四镜头动画策划指令开头，原文含平台推广**
+
+> This is my anime character. Plan a 35-second anime scene called "Rooftop Duel" in 4 shots
+
+[查看原文 ↗](https://higgsfield.ai/@drawingbear_beta/blogs/my-kling-4-5-ai-animation-workflow-prompts)
+
+[查看案例](cases-community-5.zh-CN.md#case-selfie-rooftop-duel) · [English](cases-community-5.md#case-selfie-rooftop-duel) · [本辑目录](#community-5)
+
+<a name="prompt-beijing-folding-fan"></a>
+
+### 北京的四季，藏在一把折扇里 · 一幕见人
+
+**反推提示词**
+
+~~~text
+用一把徐徐展开的折扇串起北京四季，从春柳过渡到圆明园荷花，再到香山红叶和落雪的胡同。
+每次开合都让扇骨遮住下一处景物的接缝，保留同一盏窗边侧光。
+最后合扇，留下一小片融雪。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-beijing-folding-fan) · [English](cases-community-5.md#case-beijing-folding-fan) · [本辑目录](#community-5)
+
+<a name="prompt-mianning-travel-film"></a>
+
+### 四川冕宁家乡宣传片 · 悉尼南极熊
+
+**反推提示词**
+
+~~~text
+把我提供的四川冕宁素材剪成一部家乡短片。
+按清晨、午后和日落排列山景、街市与日常劳作的镜头，用现场环境声衔接地点。
+逐项核对地名，缺少拍摄信息的镜头先标出供我确认。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-mianning-travel-film) · [English](cases-community-5.md#case-mianning-travel-film) · [本辑目录](#community-5)
+
+<a name="v5-science"></a>
+
+## 科学与实验 · Science & Experiments
+
+<a name="prompt-beating-neural-nets"></a>
+
+### 不用神经网络的图像分类与围棋实验 · 翁家翌 Jiayi Weng
+
+**作者资料 · 作者研究附录中的分类与围棋任务、技能文件和复现实验步骤**
+
+[查看原文 ↗](https://trinkle23897.github.io/beating-neural-nets/#en-appendix-prompts)
+
+[查看案例](cases-community-5.zh-CN.md#case-beating-neural-nets) · [English](cases-community-5.md#case-beating-neural-nets) · [本辑目录](#community-5)
+
+<a name="prompt-yingxian-pagoda"></a>
+
+### 应县木塔三轮建模对照 · youngkermit8-coder
+
+**作者资料 · 作者的三轮建模任务、测量结果与对比方法**
+
+[查看原文 ↗](https://github.com/youngkermit8-coder/yingxian-pagoda-comparison)
+
+[查看案例](cases-community-5.zh-CN.md#case-yingxian-pagoda) · [English](cases-community-5.md#case-yingxian-pagoda) · [本辑目录](#community-5)
+
+<a name="prompt-two-millennia-fluid-mechanics"></a>
+
+### 《流动的世界》流体力学两千年 · 北斗导航 Compass / 帅臣水力流体考研
+
+**反推提示词**
+
+~~~text
+把浮力、水流和空气阻力串成一段四分半钟的流体力学简史。
+每段先展示一个能在生活中观察到的现象，再用流线、受力箭头和年代标注解释它，区分示意动画与定量模拟。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-two-millennia-fluid-mechanics) · [English](cases-community-5.md#case-two-millennia-fluid-mechanics) · [本辑目录](#community-5)
+
+<a name="prompt-rooftop-chiller-piping"></a>
+
+### 楼顶制冷机组管线 · DianWang
+
+**反推提示词**
+
+~~~text
+按已有草图把楼顶机组、支架、阀门和弯管做成可旋转的三维示意图。
+用两种颜色区分供水和回水，点选管段时高亮连接的设备，缺失尺寸明确标为估计值。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-rooftop-chiller-piping) · [English](cases-community-5.md#case-rooftop-chiller-piping) · [本辑目录](#community-5)
+
+<a name="prompt-real-glass"></a>
+
+### Real Glass 可拆装的镜头实验室 · Ihor Kolosov
+
+**作者资料 · 作者公布的分阶段任务书，由 Claude 编写交给 Astra 执行**
+
+> Focus ring, aperture ring, choice of lens. Tap anything in the photograph to focus on it.
+
+[查看原文 ↗](https://astra-games.ycombinator.com/prompts/2820)
+
+[查看案例](cases-community-5.zh-CN.md#case-real-glass) · [English](cases-community-5.md#case-real-glass) · [本辑目录](#community-5)
+
+<a name="prompt-avatar-blender-cpp"></a>
+
+### 同一张原画的两条三维角色建模路线 · Hajime Tsui
+
+**作者资料 · 作者使用 Blender 和设计插件制作角色的首轮指令与流程**
+
+[查看原文 ↗](https://x.com/hajimetwi3/status/2131734608668700809)
+
+[查看案例](cases-community-5.zh-CN.md#case-avatar-blender-cpp) · [English](cases-community-5.md#case-avatar-blender-cpp) · [本辑目录](#community-5)
+
+<a name="prompt-blender-polygon-nurbs"></a>
+
+### Blender 多边形与 NURBS 对照 · owlet_notes99.9
+
+**作者资料 · 作者逐轮公开的 Blender 重建指令（页面英译）**
+
+> Please switch from polygon to NURBS modeling.
+
+[查看原文 ↗](https://note.com/owlet_notes/n/n6cadba872801?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-blender-polygon-nurbs) · [English](cases-community-5.md#case-blender-polygon-nurbs) · [本辑目录](#community-5)
+
+<a name="prompt-makari-three-3d-tests"></a>
+
+### 羊角角色与森林面包店 · 三项对照 · Makari
+
+**作者资料 · 角色、动画与微缩场景三组对照任务（页面英译）**
+
+> Make an animation where the character walks in, notices us, waves, and jumps happily.
+
+[查看原文 ↗](https://note.com/makari_5108010/n/n023ab976175f?hl=en)
+
+[查看案例](cases-community-5.zh-CN.md#case-makari-three-3d-tests) · [English](cases-community-5.md#case-makari-three-3d-tests) · [本辑目录](#community-5)
+
+<a name="prompt-shotalab-lake-torii"></a>
+
+### 朱の水鏡 · 同题湖景对照 · SHOTALAB
+
+**作者资料 · 作者的共用 Three.js 提示词与跨版本代码对照**
+
+> すべてのコードを「1つのHTMLファイル」にまとめて出力してください。
+
+[查看原文 ↗](https://shotalab.com/ai-threejs-lake-torii/)
+
+[查看案例](cases-community-5.zh-CN.md#case-shotalab-lake-torii) · [English](cases-community-5.md#case-shotalab-lake-torii) · [本辑目录](#community-5)
+
+<a name="prompt-mini-y-skirt-collision"></a>
+
+### Mini-Y · 舞蹈裙摆穿模修正 · 八雲
+
+**作者资料 · 裙摆碰撞实验、逐帧穿模统计与动作校正**
+
+[查看原文 ↗](https://note.com/yakumo808/n/n0baca45bd49a)
+
+[查看案例](cases-community-5.zh-CN.md#case-mini-y-skirt-collision) · [English](cases-community-5.md#case-mini-y-skirt-collision) · [本辑目录](#community-5)
+
+<a name="prompt-galactum-meridian-port"></a>
+
+### Galactum Meridian 从 Godot 迁移到虚幻引擎 · Hedra Games
+
+**反推提示词**
+
+~~~text
+为现有 Godot 太空策略游戏制定迁移到虚幻引擎的分阶段计划。
+先记录一局固定输入下的资源变化、舰队路径和战斗结果，逐模块移植到 C++ 后重放对照。
+把地形和界面差异单独列入待修清单。
+~~~
+
+[查看案例](cases-community-5.zh-CN.md#case-galactum-meridian-port) · [English](cases-community-5.md#case-galactum-meridian-port) · [本辑目录](#community-5)
 
 <a name="breakdowns"></a>
 

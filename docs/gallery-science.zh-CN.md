@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 23
+# 科学与实验 · 25
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[应县木塔三轮建模对照](cases-community-5.zh-CN.md#case-yingxian-pagoda)** | **[羊角角色与森林面包店 · 三项对照](cases-community-5.zh-CN.md#case-makari-three-3d-tests)** |
+| :---: | :---: |
+| [![应县木塔三轮建模对照 · 对照两座木塔的檐口与塔刹](../demos/yingxian-pagoda.webp)](../demos/yingxian-pagoda.mp4)<br>对照两座木塔的檐口与塔刹 | [![羊角角色与森林面包店 · 三项对照 · 小羊走入画面，转身挥手](../demos/makari-three-3d-tests.webp)](../demos/makari-three-3d-tests.mp4)<br>小羊走入画面，转身挥手 |
 
 | **[OPTIC FORMA 01 相机光路](cases-community-4.zh-CN.md#case-optic-forma)** |
 | :---: |

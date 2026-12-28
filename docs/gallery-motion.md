@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 43
+# Driving & Flight · 44
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Proxima Pilot](cases-community-5.md#case-proxima-pilot)** |
+| :---: |
+| [![Proxima Pilot · Low flight through a rocky valley](../demos/proxima-pilot.webp)](../demos/proxima-pilot.mp4)<br>Low flight through a rocky valley |
 
 | **[Monsoon Rescue](cases-community-4.md#case-monsoon-rescue)** | **[Night Apex Racing](cases-community-4.md#case-night-apex)** |
 | :---: | :---: |

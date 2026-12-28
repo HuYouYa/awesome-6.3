@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 15
+# Code & Short Films · 16
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Nuri-Nuri Guru-Guru · Animating Line Art](cases-community-5.md#case-nuri-nuri-guru-guru)** |
+| :---: |
+| [![Nuri-Nuri Guru-Guru · Animating Line Art · A pencil drawing comes to life in a swirl of color](../demos/nuri-nuri-guru-guru.webp)](../demos/nuri-nuri-guru-guru.mp4)<br>A pencil drawing comes to life in a swirl of color |
 
 | **[Beyond Infinity](cases-community-4.md#case-beyond-infinity)** |
 | :---: |

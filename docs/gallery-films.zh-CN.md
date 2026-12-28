@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 15
+# 代码与短片 · 16
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Nuri-Nuri Guru-Guru · 线稿变动画](cases-community-5.zh-CN.md#case-nuri-nuri-guru-guru)** |
+| :---: |
+| [![Nuri-Nuri Guru-Guru · 线稿变动画 · 线稿人物跳进彩色漩涡](../demos/nuri-nuri-guru-guru.webp)](../demos/nuri-nuri-guru-guru.mp4)<br>线稿人物跳进彩色漩涡 |
 
 | **[无限之门](cases-community-4.zh-CN.md#case-beyond-infinity)** |
 | :---: |
