@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 25
+# Science & Experiments · 28
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Astra Hand · Six Versions of a Hand](cases-community-6.md#case-astra-hand)** | **[Kinex · Two-Arm Control and Active Perception](cases-community-6.md#case-kinex-bimanual)** |
+| :---: | :---: |
+| [![Astra Hand · Six Versions of a Hand · Compare two grips on a soft sponge](../demos/astra-hand.webp)](../demos/astra-hand.mp4)<br>Compare two grips on a soft sponge | [![Kinex · Two-Arm Control and Active Perception · Four synchronized views of a simulated toast task](../demos/kinex-bimanual.webp)](../demos/kinex-bimanual.mp4)<br>Four synchronized views of a simulated toast task |
+
+| **[Poseidon's Kiss · Simulating Splashback](cases-community-6.md#case-poseidons-kiss)** |
+| :---: |
+| [![Poseidon's Kiss · Simulating Splashback · Comparing splashes in different cross sections](../demos/poseidons-kiss.webp)](../demos/poseidons-kiss.mp4)<br>Comparing splashes in different cross sections |
 
 | **[Yingxian Wooden Pagoda in Three Rounds](cases-community-5.md#case-yingxian-pagoda)** | **[Three 3D Tests · A Horned Character and a Woodland Bakery](cases-community-5.md#case-makari-three-3d-tests)** |
 | :---: | :---: |

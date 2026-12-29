@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 39
+# Worlds & Landscapes · 40
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Cloud Forest · Vivarium](cases-community-6.md#case-cloud-forest-vivarium)** |
+| :---: |
+| [![Cloud Forest · Vivarium · A blue morpho opens its wings above the forest floor](../demos/cloud-forest-vivarium.webp)](../demos/cloud-forest-vivarium.mp4)<br>A blue morpho opens its wings above the forest floor |
 
 | **[Gyeongbokgung in 1889](cases-community-5.md#case-gyeongbokgung-1889)** | **[NYC Overworld](cases-community-5.md#case-nyc-overworld)** |
 | :---: | :---: |

@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 33
+# 交互与创作 · 35
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[MagicPhotoAnimator 把照片折成纸鹤](cases-community-6.zh-CN.md#case-magic-photo-origami)** | **[CADground · 从房间扫描到可编辑平面图](cases-community-6.zh-CN.md#case-cadground-scaniverse)** |
+| :---: | :---: |
+| [![MagicPhotoAnimator 把照片折成纸鹤 · 照片沿折痕翻转，折出纸鹤](../demos/magic-photo-origami.webp)](../demos/magic-photo-origami.mp4)<br>照片沿折痕翻转，折出纸鹤 | [![CADground · 从房间扫描到可编辑平面图 · 房间扫描与标注尺寸的平面图](../demos/cadground-scaniverse.webp)](../demos/cadground-scaniverse.mp4)<br>房间扫描与标注尺寸的平面图 |
 
 | **[ATELIER Runway 实时布料秀](cases-community-4.zh-CN.md#case-atelier-runway)** | **[Nightglass 实时特效编辑器](cases-community-4.zh-CN.md#case-nightglass-afterstrike)** |
 | :---: | :---: |

@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 44
+# Driving & Flight · 45
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Dreaming of the Amazon](cases-community-6.md#case-dreaming-amazon)** |
+| :---: |
+| [![Dreaming of the Amazon · Follow the winding river into the sunset](../demos/dreaming-amazon.webp)](../demos/dreaming-amazon.mp4)<br>Follow the winding river into the sunset |
 
 | **[Proxima Pilot](cases-community-5.md#case-proxima-pilot)** |
 | :---: |

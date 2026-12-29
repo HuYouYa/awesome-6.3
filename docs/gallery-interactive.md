@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 33
+# Interactive & Creative · 35
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[MagicPhotoAnimator · Origami Crane](cases-community-6.md#case-magic-photo-origami)** | **[CADground · From Room Scan to Editable Plans](cases-community-6.md#case-cadground-scaniverse)** |
+| :---: | :---: |
+| [![MagicPhotoAnimator · Origami Crane · A photograph folds into a paper crane](../demos/magic-photo-origami.webp)](../demos/magic-photo-origami.mp4)<br>A photograph folds into a paper crane | [![CADground · From Room Scan to Editable Plans · From a 3D room scan to a dimensioned plan](../demos/cadground-scaniverse.webp)](../demos/cadground-scaniverse.mp4)<br>From a 3D room scan to a dimensioned plan |
 
 | **[ATELIER Runway](cases-community-4.md#case-atelier-runway)** | **[Nightglass · Afterstrike](cases-community-4.md#case-nightglass-afterstrike)** |
 | :---: | :---: |

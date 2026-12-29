@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 25
+# 科学与实验 · 28
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Astra Hand · 六版手部模型对照](cases-community-6.zh-CN.md#case-astra-hand)** | **[Kinex · 双臂控制与主动感知](cases-community-6.zh-CN.md#case-kinex-bimanual)** |
+| :---: | :---: |
+| [![Astra Hand · 六版手部模型对照 · 对照两只手挤压海绵的动作](../demos/astra-hand.webp)](../demos/astra-hand.mp4)<br>对照两只手挤压海绵的动作 | [![Kinex · 双臂控制与主动感知 · 四个视角同步观察仿真机械臂烤面包](../demos/kinex-bimanual.webp)](../demos/kinex-bimanual.mp4)<br>四个视角同步观察仿真机械臂烤面包 |
+
+| **[Poseidon's Kiss · 马桶防溅仿真](cases-community-6.zh-CN.md#case-poseidons-kiss)** |
+| :---: |
+| [![Poseidon's Kiss · 马桶防溅仿真 · 对照不同剖面中的水花](../demos/poseidons-kiss.webp)](../demos/poseidons-kiss.mp4)<br>对照不同剖面中的水花 |
 
 | **[应县木塔三轮建模对照](cases-community-5.zh-CN.md#case-yingxian-pagoda)** | **[羊角角色与森林面包店 · 三项对照](cases-community-5.zh-CN.md#case-makari-three-3d-tests)** |
 | :---: | :---: |
