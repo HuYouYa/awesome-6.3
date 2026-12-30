@@ -2,11 +2,19 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 28
+# 科学与实验 · 31
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[FlyMy.AI 三项单文件实验](cases-community-7.zh-CN.md#case-flymy-single-file-tests)** | **[DexHarness 灵巧手控制实验](cases-community-7.zh-CN.md#case-dexharness)** |
+| :---: | :---: |
+| [![FlyMy.AI 三项单文件实验 · 在行星沙盒中移近土星环](../demos/flymy-single-file-tests.webp)](../demos/flymy-single-file-tests.mp4)<br>在行星沙盒中移近土星环 | [![DexHarness 灵巧手控制实验 · 仿真机械手搬运盘子并拧紧螺栓](../demos/dexharness.webp)](../demos/dexharness.mp4)<br>仿真机械手搬运盘子并拧紧螺栓 |
+
+| **[symplect3d · 纯 CPU 渲染引擎](cases-community-7.zh-CN.md#case-symplect3d)** |
+| :---: |
+| [![symplect3d · 纯 CPU 渲染引擎 · 引擎示例中的滚石碰撞](../demos/symplect3d.webp)](../demos/symplect3d.mp4)<br>引擎示例中的滚石碰撞 |
 
 | **[Astra Hand · 六版手部模型对照](cases-community-6.zh-CN.md#case-astra-hand)** | **[Kinex · 双臂控制与主动感知](cases-community-6.zh-CN.md#case-kinex-bimanual)** |
 | :---: | :---: |

@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 41
+# Games & Narrative · 44
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Borrow the Moon](cases-community-7.md#case-borrow-the-moon)** | **[Blubber Blitz](cases-community-7.md#case-blubber-blitz)** |
+| :---: | :---: |
+| [![Borrow the Moon · A sluice gate changes the water level over a stone walkway](../demos/borrow-the-moon.webp)](../demos/borrow-the-moon.mp4)<br>A sluice gate changes the water level over a stone walkway | [![Blubber Blitz · Animal teams pass gates and face off on the snow](../demos/blubber-blitz.webp)](../demos/blubber-blitz.mp4)<br>Animal teams pass gates and face off on the snow |
+
+| **[Moonfall Chess](cases-community-7.md#case-moonfall-chess)** |
+| :---: |
+| [![Moonfall Chess · A capture becomes a pixel-art duel](../demos/moonfall-chess.webp)](../demos/moonfall-chess.mp4)<br>A capture becomes a pixel-art duel |
 
 | **[Wickfall · The Hollow Belfry](cases-community-3.md#case-wickfall-the-hollow-belfry)** | **[Fruit Blade](cases-community-3.md#case-fruit-blade)** |
 | :---: | :---: |

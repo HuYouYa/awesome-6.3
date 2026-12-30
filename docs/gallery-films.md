@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 16
+# Code & Short Films · 17
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Seeing Her Again](cases-community-7.md#case-seeing-her-again-koenji)** |
+| :---: |
+| [![Seeing Her Again · A sunset train pulls into the station](../demos/seeing-her-again-koenji.webp)](../demos/seeing-her-again-koenji.mp4)<br>A sunset train pulls into the station |
 
 | **[Nuri-Nuri Guru-Guru · Animating Line Art](cases-community-5.md#case-nuri-nuri-guru-guru)** |
 | :---: |

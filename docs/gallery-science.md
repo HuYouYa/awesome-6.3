@@ -2,11 +2,19 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 28
+# Science & Experiments · 31
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[FlyMy.AI · Three Single-File Tests](cases-community-7.md#case-flymy-single-file-tests)** | **[DexHarness](cases-community-7.md#case-dexharness)** |
+| :---: | :---: |
+| [![FlyMy.AI · Three Single-File Tests · Orbit past Saturn in a solar system sandbox](../demos/flymy-single-file-tests.webp)](../demos/flymy-single-file-tests.mp4)<br>Orbit past Saturn in a solar system sandbox | [![DexHarness · Simulated hands move a stack of plates and fasten bolts](../demos/dexharness.webp)](../demos/dexharness.mp4)<br>Simulated hands move a stack of plates and fasten bolts |
+
+| **[symplect3d · CPU Rendering](cases-community-7.md#case-symplect3d)** |
+| :---: |
+| [![symplect3d · CPU Rendering · A rolling rock collision test from the engine examples](../demos/symplect3d.webp)](../demos/symplect3d.mp4)<br>A rolling rock collision test from the engine examples |
 
 | **[Astra Hand · Six Versions of a Hand](cases-community-6.md#case-astra-hand)** | **[Kinex · Two-Arm Control and Active Perception](cases-community-6.md#case-kinex-bimanual)** |
 | :---: | :---: |
