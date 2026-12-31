@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　科学与实验　·　[English](gallery-science.md) · **简体中文**
 
-# 科学与实验 · 31
+# 科学与实验 · 32
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · **科学与实验**
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[ORCA Hand · 从指尖到主板](cases-community-8.zh-CN.md#case-orca-hand-explainer)** |
+| :---: |
+| [![ORCA Hand · 从指尖到主板 · 观察肌腱牵引与机械手抓握达摩的动作](../demos/orca-hand-explainer.webp)](../demos/orca-hand-explainer.mp4)<br>观察肌腱牵引与机械手抓握达摩的动作 |
 
 | **[FlyMy.AI 三项单文件实验](cases-community-7.zh-CN.md#case-flymy-single-file-tests)** | **[DexHarness 灵巧手控制实验](cases-community-7.zh-CN.md#case-dexharness)** |
 | :---: | :---: |

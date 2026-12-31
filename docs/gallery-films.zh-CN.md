@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 17
+# 代码与短片 · 19
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[八王子 · 最后一堂课之后](cases-community-8.zh-CN.md#case-hachioji-after-class)** | **[Afterglow · 把日落装进香水瓶](cases-community-8.zh-CN.md#case-afterglow-orkas)** |
+| :---: | :---: |
+| [![八王子 · 最后一堂课之后 · 透过水滴与倒影看校园落日](../demos/hachioji-after-class.webp)](../demos/hachioji-after-class.mp4)<br>透过水滴与倒影看校园落日 | [![Afterglow · 把日落装进香水瓶 · 镜头从玻璃瓶身拉远，露出品名](../demos/afterglow-orkas.webp)](../demos/afterglow-orkas.mp4)<br>镜头从玻璃瓶身拉远，露出品名 |
 
 | **[Seeing Her Again 黄昏站台的重逢](cases-community-7.zh-CN.md#case-seeing-her-again-koenji)** |
 | :---: |

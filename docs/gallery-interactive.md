@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 35
+# Interactive & Creative · 37
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Green Payphone](cases-community-8.md#case-green-payphone)** | **[Guide to the Snowy Mountains](cases-community-8.md#case-snow-mountain-guide)** |
+| :---: | :---: |
+| [![Green Payphone · The cover lifts and the front swings open to show the wiring](../demos/green-payphone.webp)](../demos/green-payphone.mp4)<br>The cover lifts and the front swings open to show the wiring | [![Guide to the Snowy Mountains · Hair and cape move as the mountain guide turns her head](../demos/snow-mountain-guide.webp)](../demos/snow-mountain-guide.mp4)<br>Hair and cape move as the mountain guide turns her head |
 
 | **[MagicPhotoAnimator · Origami Crane](cases-community-6.md#case-magic-photo-origami)** | **[CADground · From Room Scan to Editable Plans](cases-community-6.md#case-cadground-scaniverse)** |
 | :---: | :---: |

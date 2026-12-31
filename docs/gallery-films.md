@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 17
+# Code & Short Films · 19
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Hachioji After the Last Class](cases-community-8.md#case-hachioji-after-class)** | **[Afterglow · A Sunset in a Bottle](cases-community-8.md#case-afterglow-orkas)** |
+| :---: | :---: |
+| [![Hachioji After the Last Class · Sunset on campus seen through raindrops and reflections](../demos/hachioji-after-class.webp)](../demos/hachioji-after-class.mp4)<br>Sunset on campus seen through raindrops and reflections | [![Afterglow · A Sunset in a Bottle · The camera pulls back from the glass bottle to the product title](../demos/afterglow-orkas.webp)](../demos/afterglow-orkas.mp4)<br>The camera pulls back from the glass bottle to the product title |
 
 | **[Seeing Her Again](cases-community-7.md#case-seeing-her-again-koenji)** |
 | :---: |

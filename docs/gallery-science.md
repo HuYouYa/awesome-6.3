@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 31
+# Science & Experiments · 32
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[ORCA Hand · Fingertips to Circuit Board](cases-community-8.md#case-orca-hand-explainer)** |
+| :---: |
+| [![ORCA Hand · Fingertips to Circuit Board · Tendons pull as a robotic hand grips a daruma doll](../demos/orca-hand-explainer.webp)](../demos/orca-hand-explainer.mp4)<br>Tendons pull as a robotic hand grips a daruma doll |
 
 | **[FlyMy.AI · Three Single-File Tests](cases-community-7.md#case-flymy-single-file-tests)** | **[DexHarness](cases-community-7.md#case-dexharness)** |
 | :---: | :---: |

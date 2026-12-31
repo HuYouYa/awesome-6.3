@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 35
+# 交互与创作 · 37
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Green Payphone · 绿色公用电话的开盖动画](cases-community-8.zh-CN.md#case-green-payphone)** | **[雪山的向导 · 狼耳角色建模](cases-community-8.zh-CN.md#case-snow-mountain-guide)** |
+| :---: | :---: |
+| [![Green Payphone · 绿色公用电话的开盖动画 · 顶盖升起，前门打开露出内部排线](../demos/green-payphone.webp)](../demos/green-payphone.mp4)<br>顶盖升起，前门打开露出内部排线 | [![雪山的向导 · 狼耳角色建模 · 向导低头再抬头，观察发梢与披肩](../demos/snow-mountain-guide.webp)](../demos/snow-mountain-guide.mp4)<br>向导低头再抬头，观察发梢与披肩 |
 
 | **[MagicPhotoAnimator 把照片折成纸鹤](cases-community-6.zh-CN.md#case-magic-photo-origami)** | **[CADground · 从房间扫描到可编辑平面图](cases-community-6.zh-CN.md#case-cadground-scaniverse)** |
 | :---: | :---: |
