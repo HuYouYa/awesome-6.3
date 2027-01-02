@@ -2,7 +2,7 @@
 
 [English](cases-community-5.md) | **简体中文**
 
-[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [社区第二辑 100](cases-community-2.zh-CN.md) · [社区第三辑 189](cases-community-3.zh-CN.md) · [社区第四辑 123](cases-community-4.zh-CN.md) · [提示词索引](prompts.md#community-5) · [社区案例 · 第六辑 (183)](cases-community-6.zh-CN.md) · [社区案例 · 第七辑 (228)](cases-community-7.zh-CN.md) · [社区案例 · 第八辑 (258)](cases-community-8.zh-CN.md)
+[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [社区第二辑 100](cases-community-2.zh-CN.md) · [社区第三辑 189](cases-community-3.zh-CN.md) · [社区第四辑 123](cases-community-4.zh-CN.md) · [提示词索引](prompts.md#community-5) · [社区案例 · 第六辑 (183)](cases-community-6.zh-CN.md) · [社区案例 · 第七辑 (228)](cases-community-7.zh-CN.md) · [社区案例 · 第八辑 (258)](cases-community-8.zh-CN.md) · [社区案例 · 第九辑 (336)](cases-community-9.zh-CN.md)
 
 <a name="contents"></a>
 
@@ -104,7 +104,7 @@
 | <a name="case-scroll-site-line-game"></a>**滚动三维网页与 LINE 积分游戏** · Ren Tonozuka、田中啓之 | [直播回放](https://www.youtube.com/watch?v=K3cmHIkh3yc) | 同场直播里，Ren Tonozuka 用 Astra、Three.js 和生成图像制作随滚动变化的企业网页。田中啓之演示了与 LINE 官方账号联动的三维积分游戏，未见独立试玩入口。 [技术记录](https://ai-kidou.jp/live-20261214-astra-3d-homepage/) · [作者资料](prompts.md#prompt-scroll-site-line-game) |
 | <a name="case-fressa-study-and-shrine"></a>**Fressa 的书房与六灯神社** · Goshawk | [详细技术复盘](https://note.com/goshawk_aiagents/n/n3cef3e8e46ba) | 在 Three.js 书房里点杯咖啡，Fressa 用 16.2 秒按预设动作送到桌前。作者还记录了 Astra Max 如何调整握书姿势，以及在 Blender 神社中修剪穿过屋顶的树枝。 [原文节选](prompts.md#prompt-fressa-study-and-shrine) |
 | <a name="case-novapen-avatar"></a>**用 C++ 把四面图做成三维角色** · Novapen | [作者复盘](https://note.com/novapen_create/n/n68c3b3a47619) | Novapen 把原创立绘和四面图交给 Astra，用 C++ 生成带骨骼的 GLB，在离线查看器里调节表情和视线。复盘展示了眼球遮挡、眨眼后无法睁眼等问题的修复过程。 [原文节选](prompts.md#prompt-novapen-avatar) |
-| <a name="case-orbit-mac-control"></a>**Orbit 在 iOS 上管理多台 Mac** · via MaHdI YP | [转引演示](https://x.com/hunterchi20/status/2137281886724710797) | 据 MaHdI YP 转引，开发者让 Astra 隔夜制作了这款 iOS 应用。演示展示多台 Mac 的连接列表和深浅主题，未核实应用下载或源码地址。 [案例索引](https://www.evalcases.com/cases/orbit-ios-mac-control-app-astra) · [反推提示词](prompts.md#prompt-orbit-mac-control) |
+| <a name="case-orbit-mac-control"></a>**Orbit 在 iOS 上管理多台 Mac** · Ash Hart | [作者演示](https://x.com/ashhart/status/2137112994353905997) | Ash Hart 说他把开发任务交给 Astra 过夜，次日拿到了可运行的应用和演示。视频展示多台 Mac 的连接列表与深浅主题。现有 iPhone 和 iPad 版本支持与 Mac、Linux 电脑共享屏幕及传输文件。 [MIT 源码](https://github.com/ashhart/Orbit) · [此前转引](https://x.com/hunterchi20/status/2137281886724710797) · [反推提示词](prompts.md#prompt-orbit-mac-control) |
 | <a name="case-card-binder-catalog"></a>**从收藏册视频生成宝可梦卡片图鉴** · David Pawlan | [原帖](https://x.com/DavidPawlan/status/2136898746789347818) | Pawlan 将翻阅收藏册的视频交给 Astra，生成可实时搜索的图鉴与进化关系图。作者报告识别出 211 个物种、120 个家族，未独立核验识别准确率。 [作者资料](prompts.md#prompt-card-binder-catalog) |
 | <a name="case-ai-toolkit-eight-tests"></a>**AI 工具集的八项创作实测** · AI小集 | [视频展示及提示词](https://kldh.com/gpt-6-3-astra-review/) | AI小集为八项测试附上提示词和效果展示，包括可旋转的雨夜便利店、用 Blender 重建的《马拉之死》室内场景、Three.js 短片《木中雷》和互动游戏《塞壬之歌》。 [原文节选](prompts.md#prompt-ai-toolkit-eight-tests) |
 

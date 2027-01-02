@@ -1,0 +1,54 @@
+Community Vol. 9 · Preview credits / 第九辑演示素材署名
+
+These silent WebP and MP4 previews are resized excerpts or conversions of the linked creator demos. The original works remain with their respective creators.
+以下静音预览由所列原始演示截取或转码、缩放而成。原作归各自创作者所有。
+
+VividWorld · Zhengyuan Lin et al.
+https://zylinh.github.io/VividWorld/media/film/film_small.mp4?v=33
+
+https://zylinh.github.io/VividWorld/
+
+VividWorld · Edinburgh, 00:05–00:19 · Zhengyuan Lin et al.
+https://arxiv.org/html/2612.46643v1
+
+Fireworks over the Ferry Building · Ina Yosun Chang
+https://raw.githubusercontent.com/ai3d-dev/worldneverends-fireworks-ferry-building-sf-demo/main/media/fireworks-and-weather.mp4
+
+https://github.com/ai3d-dev/worldneverends-fireworks-ferry-building-sf-demo
+
+Fireworks and weather, 00:10–00:22 · https://ai3d-dev.github.io/worldneverends-fireworks-ferry-building-sf-demo/
+
+AeroDrill · Mountain course · Qaiser Mehmood
+https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/nzw0la3iwtkk5889gv7n.gif
+
+https://dev.to/qmmughal/i-gave-gpt-63-astra-a-simple-instruction-4f5b
+
+Die on Your Mark · One Long Night Games
+https://img.itch.zone/aW1nLzM0NTU5MTMxLmdpZg==/original/wZxYjo.gif
+
+https://itch.io/t/7876686/die-on-your-mark-a-physics-comedy-where-you-keep-an-actor-dead-for-the-shot
+
+Wrath of Olympus · FZF Dev
+https://img.itch.zone/aW1nLzMzOTgzNjg5LmdpZg==/original/tmXiKy.gif
+
+https://fzf-dev.itch.io/wrath-of-olympus
+
+Stunt Double · Ray / raylitebull
+https://raw.githubusercontent.com/raylitebull/stunt-double/main/docs/preview.gif
+
+https://github.com/raylitebull/stunt-double
+
+VERRÉA · An imaginary perfume brand · みずまると暮らす
+https://assets.st-note.com/production/uploads/images/349600547/picture_pc_fabbfb68adff12a0bc835574c2fa4bf8.gif?width=1200
+
+https://note.com/mizumaru_days/n/ncf3d2e285ab5
+
+Rain and Reef · Seamless Canvas Loops · AI 生活实验室
+https://ailifelab.co/images/blog/gpt63-astra-animation/rain-crossing.mp4
+
+https://ailifelab.co/blog/gpt63-astra-animation/
+
+An emperor penguin in motion · cx20
+https://scrapbox.io/files/6b22397a201af7449728bc97.gif
+
+https://qiita.com/cx20/items/523ae801eb3d27ea7790

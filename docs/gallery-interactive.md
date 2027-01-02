@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Interactive & Creative　·　**English** · [简体中文](gallery-interactive.zh-CN.md)
 
-# Interactive & Creative · 37
+# Interactive & Creative · 39
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · **Interactive & Creative** · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Stunt Double](cases-community-9.md#case-stunt-double-ray)** | **[VERRÉA · An imaginary perfume brand](cases-community-9.md#case-verrea-perfume)** |
+| :---: | :---: |
+| [![Stunt Double · A different passenger name changes the boarding pass result](../demos/stunt-double-ray.webp)](../demos/stunt-double-ray.mp4)<br>A different passenger name changes the boarding pass result | [![VERRÉA · An imaginary perfume brand · A perfume bottle turns between close-ups of the label and golden ripples](../demos/verrea-perfume.webp)](../demos/verrea-perfume.mp4)<br>A perfume bottle turns between close-ups of the label and golden ripples |
 
 | **[Green Payphone](cases-community-8.md#case-green-payphone)** | **[Guide to the Snowy Mountains](cases-community-8.md#case-snow-mountain-guide)** |
 | :---: | :---: |

@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Worlds & Landscapes　·　**English** · [简体中文](gallery-worlds.zh-CN.md)
 
-# Worlds & Landscapes · 41
+# Worlds & Landscapes · 43
 
 **Worlds & Landscapes** · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[VividWorld](cases-community-9.md#case-vividworld)** | **[Fireworks over the Ferry Building](cases-community-9.md#case-ferry-building-fireworks)** |
+| :---: | :---: |
+| [![VividWorld · A street-level view of Edinburgh after rain](../demos/vividworld.webp)](../demos/vividworld.mp4)<br>A street-level view of Edinburgh after rain | [![Fireworks over the Ferry Building · From the palm-lined waterfront to fireworks above the bay](../demos/ferry-building-fireworks.webp)](../demos/ferry-building-fireworks.mp4)<br>From the palm-lined waterfront to fireworks above the bay |
 
 | **[Port Azure](cases-community-8.md#case-port-azure)** |
 | :---: |

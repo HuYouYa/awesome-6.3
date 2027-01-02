@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　城市与风景　·　[English](gallery-worlds.md) · **简体中文**
 
-# 城市与风景 · 41
+# 城市与风景 · 43
 
 **城市与风景** · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[VividWorld 雨后老城的动态重建](cases-community-9.zh-CN.md#case-vividworld)** | **[旧金山渡轮大楼上空的跨年烟花](cases-community-9.zh-CN.md#case-ferry-building-fireworks)** |
+| :---: | :---: |
+| [![VividWorld 雨后老城的动态重建 · 从街面观察雨后的爱丁堡老城](../demos/vividworld.webp)](../demos/vividworld.mp4)<br>从街面观察雨后的爱丁堡老城 | [![旧金山渡轮大楼上空的跨年烟花 · 从滨水棕榈大道转向海湾上空的烟花](../demos/ferry-building-fireworks.webp)](../demos/ferry-building-fireworks.mp4)<br>从滨水棕榈大道转向海湾上空的烟花 |
 
 | **[Port Azure · 电车沿运河驶过](cases-community-8.zh-CN.md#case-port-azure)** |
 | :---: |

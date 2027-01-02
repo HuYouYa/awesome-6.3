@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Games & Narrative　·　**English** · [简体中文](gallery-games.zh-CN.md)
 
-# Games & Narrative · 44
+# Games & Narrative · 46
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · **Games & Narrative** · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Die on Your Mark](cases-community-9.md#case-die-on-your-mark)** | **[Wrath of Olympus](cases-community-9.md#case-wrath-of-olympus)** |
+| :---: | :---: |
+| [![Die on Your Mark · An actor reaches the pose just before the title card appears](../demos/die-on-your-mark.webp)](../demos/die-on-your-mark.mp4)<br>An actor reaches the pose just before the title card appears | [![Wrath of Olympus · Dodge a sweeping attack in the tiled arena](../demos/wrath-of-olympus.webp)](../demos/wrath-of-olympus.mp4)<br>Dodge a sweeping attack in the tiled arena |
 
 | **[Borrow the Moon](cases-community-7.md#case-borrow-the-moon)** | **[Blubber Blitz](cases-community-7.md#case-blubber-blitz)** |
 | :---: | :---: |

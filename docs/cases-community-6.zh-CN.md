@@ -2,7 +2,7 @@
 
 [English](cases-community-6.md) | **简体中文**
 
-[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [社区第二辑 100](cases-community-2.zh-CN.md) · [社区第三辑 189](cases-community-3.zh-CN.md) · [社区第四辑 123](cases-community-4.zh-CN.md) · [社区第五辑 110](cases-community-5.zh-CN.md) · [提示词索引](prompts.md#community-6) · [社区案例 · 第七辑 (228)](cases-community-7.zh-CN.md) · [社区案例 · 第八辑 (258)](cases-community-8.zh-CN.md)
+[首页](../README.zh-CN.md) · [分类画廊](../README.zh-CN.md#gallery) · [社区第一辑 91](cases-community.zh-CN.md) · [社区第二辑 100](cases-community-2.zh-CN.md) · [社区第三辑 189](cases-community-3.zh-CN.md) · [社区第四辑 123](cases-community-4.zh-CN.md) · [社区第五辑 110](cases-community-5.zh-CN.md) · [提示词索引](prompts.md#community-6) · [社区案例 · 第七辑 (228)](cases-community-7.zh-CN.md) · [社区案例 · 第八辑 (258)](cases-community-8.zh-CN.md) · [社区案例 · 第九辑 (336)](cases-community-9.zh-CN.md)
 
 <a name="contents"></a>
 

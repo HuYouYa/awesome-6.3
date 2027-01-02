@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Driving & Flight　·　**English** · [简体中文](gallery-motion.zh-CN.md)
 
-# Driving & Flight · 46
+# Driving & Flight · 47
 
 [Worlds & Landscapes](gallery-worlds.md) · **Driving & Flight** · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[AeroDrill · Mountain course](cases-community-9.md#case-aerodrill-mountain-course)** |
+| :---: |
+| [![AeroDrill · Mountain course · A drone threads the mountain course through colored hoops](../demos/aerodrill-mountain-course.webp)](../demos/aerodrill-mountain-course.mp4)<br>A drone threads the mountain course through colored hoops |
 
 | **[Ultimate Retro Racing](cases-community-8.md#case-ultimate-retro-racing)** |
 | :---: |

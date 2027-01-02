@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　游戏与叙事　·　[English](gallery-games.md) · **简体中文**
 
-# 游戏与叙事 · 44
+# 游戏与叙事 · 46
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · **游戏与叙事** · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Die on Your Mark · 别在镜头前穿帮](cases-community-9.zh-CN.md#case-die-on-your-mark)** | **[Wrath of Olympus · 像素首领战](cases-community-9.zh-CN.md#case-wrath-of-olympus)** |
+| :---: | :---: |
+| [![Die on Your Mark · 别在镜头前穿帮 · 演员摆好姿势，画面随即定格成片名卡](../demos/die-on-your-mark.webp)](../demos/die-on-your-mark.mp4)<br>演员摆好姿势，画面随即定格成片名卡 | [![Wrath of Olympus · 像素首领战 · 在铺砖的竞技场中躲过横扫攻击](../demos/wrath-of-olympus.webp)](../demos/wrath-of-olympus.mp4)<br>在铺砖的竞技场中躲过横扫攻击 |
 
 | **[Borrow the Moon 拖动月亮改变潮汐](cases-community-7.zh-CN.md#case-borrow-the-moon)** | **[Blubber Blitz 动物数据跑酷](cases-community-7.zh-CN.md#case-blubber-blitz)** |
 | :---: | :---: |

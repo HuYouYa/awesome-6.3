@@ -6,17 +6,17 @@
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b><br><a href="#gallery">画廊</a> · <a href="#casebooks">索引</a> · <a href="#play">试玩</a> · <a href="#community-picks">社区</a> · <a href="docs/prompts.md">提示词</a> · <a href="#case-notes">拆解</a></p>
 
-<p align="center"><a href="docs/cases-community-8.zh-CN.md"><b>12 月 31 日更新 · 社区第八辑 258 例</b></a> · 1402 条案例，219 个动态演示</p>
+<p align="center"><a href="docs/cases-community-9.zh-CN.md"><b>1 月 1 日更新 · 社区第九辑 336 例</b></a> · 1738 条案例，228 个动态演示</p>
 
 <a name="gallery"></a>
 
-## 分类画廊 · 219 个动态演示
+## 分类画廊 · 228 个动态演示
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 41</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 46</a></th>
-<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 44</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.zh-CN.md">城市与风景 · 43</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.zh-CN.md">驾驶与飞行 · 47</a></th>
+<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.zh-CN.md">游戏与叙事 · 46</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-worlds.zh-CN.md"><img src="demos/chicago.webp" width="448" alt="芝加哥漫游 · 从日落时的湖岸飞到入夜的芝加哥河"></a><br><a href="docs/cases-featured.zh-CN.md#case-chicago">芝加哥漫游</a></td>
@@ -24,9 +24,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.zh-CN.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · 切换五种职业查看造型与技能"></a><br><a href="docs/cases-featured.zh-CN.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 37</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 19</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 32</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.zh-CN.md">交互与创作 · 39</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.zh-CN.md">代码与短片 · 20</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.zh-CN.md">科学与实验 · 33</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.zh-CN.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre 一平方米 · 拨动晾衣绳下的草叶"></a><br><a href="docs/cases-community.zh-CN.md#case-square-metre">一平方米</a></td>
@@ -43,6 +43,7 @@
 | --- | :---: | --- |
 | **[精选案例](docs/cases-featured.zh-CN.md)** | 37 | [日月潭](docs/cases-featured.zh-CN.md#case-sun-moon-lake) · [Starglade](docs/cases-featured.zh-CN.md#case-starglade) · [Open Grand](docs/cases-featured.zh-CN.md#case-open-grand) |
 | **[扩展合集](docs/cases-collection.zh-CN.md)** | 52 | [Le Pli](docs/cases-collection.zh-CN.md#case-le-pli) · [Swingverse](docs/cases-collection.zh-CN.md#case-swingverse) · [Pelagia](docs/cases-collection.zh-CN.md#case-pelagia) |
+| **[社区案例 · 第九辑](docs/cases-community-9.zh-CN.md)** | 336 | [VividWorld 雨后老城的动态重建](docs/cases-community-9.zh-CN.md#case-vividworld) · [旧金山渡轮大楼上空的跨年烟花](docs/cases-community-9.zh-CN.md#case-ferry-building-fireworks) · [帝企鹅的骨骼与运动](docs/cases-community-9.zh-CN.md#case-cx20-emperor-penguin) |
 | **[社区案例 · 第八辑](docs/cases-community-8.zh-CN.md)** | 258 | [Port Azure · 电车沿运河驶过](docs/cases-community-8.zh-CN.md#case-port-azure) · [Tokyo Rain Drive · 东京雨夜出租车](docs/cases-community-8.zh-CN.md#case-tokyo-rain-drive) · [After You 冰河上的选择](docs/cases-community-8.zh-CN.md#case-after-you-river) |
 | **[社区案例 · 第七辑](docs/cases-community-7.zh-CN.md)** | 228 | [Borrow the Moon 拖动月亮改变潮汐](docs/cases-community-7.zh-CN.md#case-borrow-the-moon) · [MORPH · R–07 跑车变形演示](docs/cases-community-7.zh-CN.md#case-morph-r07) · [应县木塔 · 1056](docs/cases-community-7.zh-CN.md#case-yingxian-1056) |
 | **[社区案例 · 第六辑](docs/cases-community-6.zh-CN.md)** | 183 | [十二夜灯火 · 莱顿运河的纸船](docs/cases-community-6.zh-CN.md#case-leiden-twelve-nights) · [飞越亚马孙河谷](docs/cases-community-6.zh-CN.md#case-dreaming-amazon) · [Astra Hand · 六版手部模型对照](docs/cases-community-6.zh-CN.md#case-astra-hand) |
@@ -70,6 +71,12 @@
 推荐上手试玩：[Le Pli（按 F 折叠街道）](https://reivorien.github.io/le-pli/) · [Pelagia（按 M 开启声音交互）](https://pelagia.caseyjhand.com/)
 
 [查看全部 52 个案例及视频](docs/cases-collection.zh-CN.md) · [高圆寺站台百年切换实录](demos/koenji.mp4) · [Afterlight 彩窗泳池拆解](#afterlight)
+
+#### [社区案例 · 第九辑 (336)](docs/cases-community-9.zh-CN.md)
+
+[城市与风景 32](docs/cases-community-9.zh-CN.md#worlds) · [驾驶与飞行 29](docs/cases-community-9.zh-CN.md#motion) · [游戏与叙事 92](docs/cases-community-9.zh-CN.md#games) · [交互与创作 77](docs/cases-community-9.zh-CN.md#interactive) · [代码与短片 76](docs/cases-community-9.zh-CN.md#films) · [科学与实验 30](docs/cases-community-9.zh-CN.md#science)
+
+[VOIE 6.3 · 开往 2031 的夜车](docs/cases-community-9.zh-CN.md#case-voie-63) · [Bread or Alive 追赶最后一只羊角面包](docs/cases-community-9.zh-CN.md#case-bread-or-alive) · [六线谱 · 冬宫手稿](docs/cases-community-9.zh-CN.md#case-six-lines-winter-palace) · [球飞出画面后还能测速吗](docs/cases-community-9.zh-CN.md#case-best-hockey-speed)
 
 #### [社区案例 · 第八辑 (258)](docs/cases-community-8.zh-CN.md)
 

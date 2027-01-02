@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　交互与创作　·　[English](gallery-interactive.md) · **简体中文**
 
-# 交互与创作 · 37
+# 交互与创作 · 39
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · **交互与创作** · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[Stunt Double · 用虚构数据回放测试](cases-community-9.zh-CN.md#case-stunt-double-ray)** | **[VERRÉA · 虚构香水品牌](cases-community-9.zh-CN.md#case-verrea-perfume)** |
+| :---: | :---: |
+| [![Stunt Double · 用虚构数据回放测试 · 更换乘客姓名后，登机牌的测试结果随之变化](../demos/stunt-double-ray.webp)](../demos/stunt-double-ray.mp4)<br>更换乘客姓名后，登机牌的测试结果随之变化 | [![VERRÉA · 虚构香水品牌 · 旋转瓶身、标签特写与金色涟漪](../demos/verrea-perfume.webp)](../demos/verrea-perfume.mp4)<br>旋转瓶身、标签特写与金色涟漪 |
 
 | **[Green Payphone · 绿色公用电话的开盖动画](cases-community-8.zh-CN.md#case-green-payphone)** | **[雪山的向导 · 狼耳角色建模](cases-community-8.zh-CN.md#case-snow-mountain-guide)** |
 | :---: | :---: |

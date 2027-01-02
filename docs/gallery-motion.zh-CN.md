@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　驾驶与飞行　·　[English](gallery-motion.md) · **简体中文**
 
-# 驾驶与飞行 · 46
+# 驾驶与飞行 · 47
 
 [城市与风景](gallery-worlds.zh-CN.md) · **驾驶与飞行** · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · [代码与短片](gallery-films.zh-CN.md) · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[AeroDrill · 山谷飞行训练](cases-community-9.zh-CN.md#case-aerodrill-mountain-course)** |
+| :---: |
+| [![AeroDrill · 山谷飞行训练 · 飞行器沿山谷穿过彩色圆环](../demos/aerodrill-mountain-course.webp)](../demos/aerodrill-mountain-course.mp4)<br>飞行器沿山谷穿过彩色圆环 |
 
 | **[Ultimate Retro Racing 离线街机赛车](cases-community-8.zh-CN.md#case-ultimate-retro-racing)** |
 | :---: |

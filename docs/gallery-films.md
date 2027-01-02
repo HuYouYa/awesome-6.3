@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Code & Short Films　·　**English** · [简体中文](gallery-films.zh-CN.md)
 
-# Code & Short Films · 19
+# Code & Short Films · 20
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · **Code & Short Films** · [Science & Experiments](gallery-science.md)
 
 Open an image for the demo or the title for project details and source links.
+
+| **[Rain and Reef · Seamless Canvas Loops](cases-community-9.md#case-rain-and-reef-loops)** |
+| :---: |
+| [![Rain and Reef · Seamless Canvas Loops · Headlights sweep across a rain-soaked crossing](../demos/rain-and-reef-loops.webp)](../demos/rain-and-reef-loops.mp4)<br>Headlights sweep across a rain-soaked crossing |
 
 | **[Hachioji After the Last Class](cases-community-8.md#case-hachioji-after-class)** | **[Afterglow · A Sunset in a Bottle](cases-community-8.md#case-afterglow-orkas)** |
 | :---: | :---: |

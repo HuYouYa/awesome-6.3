@@ -6,17 +6,17 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a><br><a href="#gallery">Galleries</a> · <a href="#casebooks">Casebooks</a> · <a href="#play">Play online</a> · <a href="#community-picks">Community picks</a> · <a href="docs/prompts.md">Prompts</a> · <a href="#case-notes">Deep dives</a></p>
 
-<p align="center"><a href="docs/cases-community-8.md"><b>Dec 31 · Community Vol. 8 · 258 projects</b></a> · 1402 projects and 219 animated previews</p>
+<p align="center"><a href="docs/cases-community-9.md"><b>Jan 1 · Community Vol. 9 · 336 projects</b></a> · 1738 projects and 228 animated previews</p>
 
 <a name="gallery"></a>
 
-## Galleries · 219 animated previews
+## Galleries · 228 animated previews
 
 <table>
 <tr>
-<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.md">Worlds & Landscapes · 41</a></th>
-<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 46</a></th>
-<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.md">Games & Narrative · 44</a></th>
+<th align="center" width="33%"><a name="preview-worlds"></a><a href="docs/gallery-worlds.md">Worlds & Landscapes · 43</a></th>
+<th align="center" width="33%"><a name="preview-motion"></a><a href="docs/gallery-motion.md">Driving & Flight · 47</a></th>
+<th align="center" width="33%"><a name="preview-games"></a><a href="docs/gallery-games.md">Games & Narrative · 46</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-worlds.md"><img src="demos/chicago.webp" width="448" alt="Chicago Cityscape · From the lakeshore at sunset to the river at twilight"></a><br><a href="docs/cases-featured.md#case-chicago">Chicago Cityscape</a></td>
@@ -24,9 +24,9 @@
 <td align="center" width="33%"><a href="docs/gallery-games.md"><img src="demos/asterwind.webp" width="448" alt="Asterwind Online · Compare five classes and their abilities"></a><br><a href="docs/cases-featured.md#case-asterwind">Asterwind Online</a></td>
 </tr>
 <tr>
-<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 37</a></th>
-<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 19</a></th>
-<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 32</a></th>
+<th align="center" width="33%"><a name="preview-interactive"></a><a href="docs/gallery-interactive.md">Interactive & Creative · 39</a></th>
+<th align="center" width="33%"><a name="preview-films"></a><a href="docs/gallery-films.md">Code & Short Films · 20</a></th>
+<th align="center" width="33%"><a name="preview-science"></a><a href="docs/gallery-science.md">Science & Experiments · 33</a></th>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="docs/gallery-interactive.md"><img src="demos/square-metre.webp" width="448" alt="One Square Metre · Brush through grass under a clothesline"></a><br><a href="docs/cases-community.md#case-square-metre">One Square Metre</a></td>
@@ -43,6 +43,7 @@
 | --- | :---: | --- |
 | **[Featured](docs/cases-featured.md)** | 37 | [Sun Moon Lake](docs/cases-featured.md#case-sun-moon-lake) · [Starglade](docs/cases-featured.md#case-starglade) · [Open Grand](docs/cases-featured.md#case-open-grand) |
 | **[Extended](docs/cases-collection.md)** | 52 | [Le Pli](docs/cases-collection.md#case-le-pli) · [Swingverse](docs/cases-collection.md#case-swingverse) · [Pelagia](docs/cases-collection.md#case-pelagia) |
+| **[Community · Vol. 9](docs/cases-community-9.md)** | 336 | [VividWorld](docs/cases-community-9.md#case-vividworld) · [Fireworks over the Ferry Building](docs/cases-community-9.md#case-ferry-building-fireworks) · [An emperor penguin in motion](docs/cases-community-9.md#case-cx20-emperor-penguin) |
 | **[Community · Vol. 8](docs/cases-community-8.md)** | 258 | [Port Azure](docs/cases-community-8.md#case-port-azure) · [Tokyo Rain Drive](docs/cases-community-8.md#case-tokyo-rain-drive) · [After You](docs/cases-community-8.md#case-after-you-river) |
 | **[Community · Vol. 7](docs/cases-community-7.md)** | 228 | [Borrow the Moon](docs/cases-community-7.md#case-borrow-the-moon) · [MORPH · R–07](docs/cases-community-7.md#case-morph-r07) · [Yingxian · 1056](docs/cases-community-7.md#case-yingxian-1056) |
 | **[Community · Vol. 6](docs/cases-community-6.md)** | 183 | [12 Nights of Light · Canals of Leiden](docs/cases-community-6.md#case-leiden-twelve-nights) · [Dreaming of the Amazon](docs/cases-community-6.md#case-dreaming-amazon) · [Astra Hand · Six Versions of a Hand](docs/cases-community-6.md#case-astra-hand) |
@@ -70,6 +71,12 @@
 Jump right in: [Le Pli (press F to fold Paris)](https://reivorien.github.io/le-pli/) · [Pelagia (press M for spatial audio)](https://pelagia.caseyjhand.com/)
 
 [Browse All 52 Cases & Videos](docs/cases-collection.md) · [Koenji Station 100-Year Time-Shift Demo](demos/koenji.mp4) · [Afterlight Stained-Glass Pool Breakdown](#afterlight)
+
+#### [Community · Vol. 9 (336)](docs/cases-community-9.md)
+
+[Worlds & Landscapes 32](docs/cases-community-9.md#worlds) · [Driving & Flight 29](docs/cases-community-9.md#motion) · [Games & Narrative 92](docs/cases-community-9.md#games) · [Interactive & Creative 77](docs/cases-community-9.md#interactive) · [Code & Short Films 76](docs/cases-community-9.md#films) · [Science & Experiments 30](docs/cases-community-9.md#science)
+
+[VOIE 6.3 · A One-Way Ticket to 2031](docs/cases-community-9.md#case-voie-63) · [Bread or Alive](docs/cases-community-9.md#case-bread-or-alive) · [Six Lines · The Winter Palace](docs/cases-community-9.md#case-six-lines-winter-palace) · [Timing a hockey shot after it leaves the frame](docs/cases-community-9.md#case-best-hockey-speed)
 
 #### [Community · Vol. 8 (258)](docs/cases-community-8.md)
 

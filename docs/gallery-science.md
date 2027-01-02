@@ -2,11 +2,15 @@
 
 [All galleries](../README.md#gallery)　/　Science & Experiments　·　**English** · [简体中文](gallery-science.zh-CN.md)
 
-# Science & Experiments · 32
+# Science & Experiments · 33
 
 [Worlds & Landscapes](gallery-worlds.md) · [Driving & Flight](gallery-motion.md) · [Games & Narrative](gallery-games.md) · [Interactive & Creative](gallery-interactive.md) · [Code & Short Films](gallery-films.md) · **Science & Experiments**
 
 Open an image for the demo or the title for project details and source links.
+
+| **[An emperor penguin in motion](cases-community-9.md#case-cx20-emperor-penguin)** |
+| :---: |
+| [![An emperor penguin in motion · Watch the penguin swim underwater and walk on ice](../demos/cx20-emperor-penguin.webp)](../demos/cx20-emperor-penguin.mp4)<br>Watch the penguin swim underwater and walk on ice |
 
 | **[ORCA Hand · Fingertips to Circuit Board](cases-community-8.md#case-orca-hand-explainer)** |
 | :---: |

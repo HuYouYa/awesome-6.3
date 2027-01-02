@@ -2,11 +2,15 @@
 
 [全部画廊](../README.zh-CN.md#gallery)　/　代码与短片　·　[English](gallery-films.md) · **简体中文**
 
-# 代码与短片 · 19
+# 代码与短片 · 20
 
 [城市与风景](gallery-worlds.zh-CN.md) · [驾驶与飞行](gallery-motion.zh-CN.md) · [游戏与叙事](gallery-games.zh-CN.md) · [交互与创作](gallery-interactive.zh-CN.md) · **代码与短片** · [科学与实验](gallery-science.zh-CN.md)
 
 点击画面观看演示，点击作品名查看介绍、体验入口和源码。
+
+| **[雨夜路口与珊瑚礁 · 无缝循环测试](cases-community-9.zh-CN.md#case-rain-and-reef-loops)** |
+| :---: |
+| [![雨夜路口与珊瑚礁 · 无缝循环测试 · 车灯滑过被雨水打湿的路口](../demos/rain-and-reef-loops.webp)](../demos/rain-and-reef-loops.mp4)<br>车灯滑过被雨水打湿的路口 |
 
 | **[八王子 · 最后一堂课之后](cases-community-8.zh-CN.md#case-hachioji-after-class)** | **[Afterglow · 把日落装进香水瓶](cases-community-8.zh-CN.md#case-afterglow-orkas)** |
 | :---: | :---: |
